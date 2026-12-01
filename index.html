@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Who will be Johannesburg’s next mayor? Watch the live odds as a moving skyline.">
+<meta name="description" content="A daily tracker of Johannesburg mayor Herman Mashaba’s promises, so you can see whether he delivers.">
 <meta property="og:title" content="Mayor Meter">
-<meta property="og:description" content="Who will be Johannesburg’s next mayor? Watch the live odds as a moving skyline.">
+<meta property="og:description" content="A daily tracker of Johannesburg mayor Herman Mashaba’s promises, so you can see whether he delivers.">
 <meta property="og:type" content="website">
-<title>Mayor Meter: who will be Johannesburg’s next mayor?</title>
+<title>Mayor Meter: tracking Mayor Mashaba’s promises, day by day</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Luckiest+Guy&display=swap" rel="stylesheet">
 <style>
@@ -89,14 +89,54 @@ a{color:#0b5cad;font-weight:700}
 .pop .it:hover{background:var(--yellow)}.pop .it:focus-visible{outline:3px solid #0a6cff;outline-offset:2px}
 .pop .cp{grid-column:1/-1;background:var(--green)}
 .pop .x{display:block;margin:10px auto 0;background:none;border:0;font:700 14px Fredoka,system-ui,sans-serif;color:var(--muted);cursor:pointer;text-decoration:underline}
+.result{margin-top:26px;padding:18px;border:3px solid var(--ink);border-radius:22px;background:#fff;box-shadow:0 6px 0 var(--ink)}
+.result .pill{display:inline-block;background:var(--yellow);border:3px solid var(--ink);border-radius:999px;padding:4px 12px;font-weight:700;font-size:13px}
+.result h2{margin:12px 0 8px;font:400 clamp(26px,5vw,38px)/1.05 'Luckiest Guy',Impact,sans-serif}
+.result p{margin:0 0 12px;font-size:16px;line-height:1.5}
+.seats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.seats span{background:var(--c);border:3px solid var(--ink);border-radius:14px;padding:6px 12px;font-weight:700;box-shadow:0 3px 0 var(--ink)}
+.seats b{font:400 24px/1 'Luckiest Guy',Impact,sans-serif;margin-right:4px}
+.result .src{font-size:13px;color:var(--muted);margin:0}
+.winner .plate{background:var(--yellow)}.winner .plate span:before{content:"★ "}.winner .plate b{color:var(--ink)}
+.winner .medal{box-shadow:0 0 0 3px var(--ink),0 0 0 10px var(--yellow),0 0 0 13px var(--ink)}
+.daybar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:center;margin:0 auto 22px;max-width:920px;padding:14px 18px;border:3px solid var(--ink);border-radius:22px;background:#fff;box-shadow:0 5px 0 var(--ink)}
+.daynum{display:flex;align-items:baseline;gap:8px}.daynum span{font-weight:700;font-size:18px}
+.daynum b{font:400 56px/1 'Luckiest Guy',Impact,sans-serif;color:var(--yellow);-webkit-text-stroke:.08em var(--ink);paint-order:stroke fill;filter:drop-shadow(2px 3px 0 var(--ink))}
+.daytext strong{display:block;font-size:18px}.daytext span{font-size:14px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chip{display:inline-block;border:3px solid var(--ink);border-radius:999px;padding:3px 12px;font-weight:700;font-size:14px;background:#fff;color:var(--ink)}
+.st-started{background:var(--yellow)}.st-waiting{background:#dff1ff}.st-delivered{background:var(--green)}.st-missed{background:#ff9aa5}
+.tracker h2,.logsec h2{font:400 clamp(28px,5vw,40px)/1.05 'Luckiest Guy',Impact,sans-serif;margin:34px 0 10px}
+.lede{margin:0 0 14px;max-width:720px;color:var(--muted);font-size:16px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.filters button{font:700 14px Fredoka,system-ui,sans-serif;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff}
+.filters button:focus-visible,details summary:focus-visible{outline:3px solid #0a6cff;outline-offset:3px}
+.pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.pcard{border:3px solid var(--ink);border-radius:20px;background:#fff;padding:16px;box-shadow:0 5px 0 var(--ink);display:flex;flex-direction:column;gap:8px}
+.pcard .cat{font-size:13px;font-weight:700;color:var(--muted)}
+.pcard h3{margin:0;font:700 19px/1.3 Fredoka,system-ui,sans-serif}
+.pcard .meta{font-size:14px;color:var(--muted)}.pcard .note{margin:0;font-size:14px}
+.pcard .due{font-weight:700;font-size:14px}
+.pcard ul{margin:0;padding-left:18px;font-size:14px}
+.pcard .none{font-size:14px;color:var(--muted)}
+.pcard .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.entry{border:3px solid var(--ink);border-radius:18px;background:#fff;padding:14px 16px;margin:0 0 12px;box-shadow:0 4px 0 var(--ink)}
+.entry h3{margin:0 0 6px;font:400 22px/1.1 'Luckiest Guy',Impact,sans-serif}
+.entry p{margin:0 0 6px}.entry ul{margin:0;padding-left:18px;font-size:14px}
+.how{margin-top:26px;border:3px solid var(--ink);border-radius:18px;background:#fff;padding:12px 16px}
+.how summary{cursor:pointer;font-weight:700;font-size:17px}.how ul{margin:10px 0 0;padding-left:20px;line-height:1.55}.how .result{margin-top:14px;box-shadow:none}
+.notp{margin-top:16px;padding:12px 16px;border:3px dashed var(--ink);border-radius:16px;font-size:15px}
+.tracker a,.logsec a,.pcard a,.entry a{color:#0b5cad;font-weight:700}
 @media(max-width:480px){.pop{top:128px}}
 @media(max-width:640px){.logo{font-size:min(26vw,112px)}.wd{display:block}.hero{border-radius:22px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.cloud{left:calc(var(--t)*3)}.plane{transform:translateX(18cqw)}.plane+.plane{transform:translateX(62cqw)}}
 </style></head><body>
 <main class="wrap">
 <h1 class="logo" id="logo" aria-label="Mayor Meter">Mayor Meter</h1>
-<p class="tag">Who’s getting the keys to the mayor’s office in Johannesburg? Traders put their money on it, and the skyline moves with them.</p>
-<section class="hero" aria-label="Skyline of Johannesburg where each building’s height shows a candidate’s odds">
+<p class="tag">Johannesburg’s mayor made promises. Mayor Meter tracks every one of them from day 1, so you can follow whether he delivers.</p>
+<section class="daybar" id="daybar" aria-live="polite"></section>
+<section class="hero" aria-label="Skyline of Johannesburg: Hillbrow Tower is Mayor Mashaba’s, with the other candidates from the race around it">
 <div class="tools"><button class="btn share" id="share" type="button" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="#101a33" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg>Share</button><a class="btn play" href="games.html"><span aria-hidden="true">🎮</span> TAKE THE POLITICAL IQ TEST</a></div>
 <div class="pop" id="pop" role="dialog" aria-label="Share Mayor Meter" hidden></div>
 <div class="sun"></div><div class="far"></div>
@@ -105,19 +145,36 @@ a{color:#0b5cad;font-weight:700}
 <div class="plane" style="--t:150px;--w:170px;--s:31s;--dl:-21s"></div>
 <div class="city" id="city"></div><div class="ground"></div>
 </section>
-<div class="hud">
-<div class="live"><span class="dot" id="dot"></span><div><strong id="st" aria-live="polite">Loading odds…</strong><span id="sb"></span></div></div>
-<div class="acts"><a href="https://polymarket.com/event/next-mayor-of-johannesburg-20260609220245506" target="_blank" rel="noreferrer">Open the market</a><button class="btn" id="refresh">Update odds</button></div>
-</div>
-<p class="note">A playful picture of Polymarket trading prices, not an official poll or forecast. Prices move fast and don’t decide who becomes mayor. Candidate photos are the ones listed on Polymarket.</p>
+<section class="tracker" id="tracker-wrap">
+<h2>Promise tracker</h2>
+<p class="lede">Every promise below is something Mayor Mashaba said in public, with a link to where he said it. A status changes only when a dated public source shows it.</p>
+<div class="filters" id="filters" role="group" aria-label="Filter promises by status"></div>
+<div class="pcards" id="pcards"></div>
+<div id="notpromised"></div>
+</section>
+<section class="logsec"><h2>Daily log</h2><div id="log"></div></section>
+<details class="how"><summary>How we score promises</summary><ul>
+<li><b>Waiting:</b> no step reported yet, or the promise is not due yet.</li>
+<li><b>Started:</b> a concrete step is documented, such as a site visit, a tabled report or a signed contract.</li>
+<li><b>Delivered:</b> a dated public source shows the promise was done.</li>
+<li><b>Missed or reversed:</b> the deadline passed without delivery, or the step was undone.</li>
+<li>Wins and setbacks are logged the same way, each with a source link. Mayor Meter is independent and not affiliated with any party or official.</li></ul></details>
+<details class="how"><summary>How he got the job: the council vote</summary><section class="result" aria-label="Final result">
+<span class="pill">Final result</span>
+<h2>Herman Mashaba (ActionSA) is Johannesburg’s mayor</h2>
+<p>The council elected him on 27 November 2026, 170 votes to the DA’s Helen Zille’s 97. No party won the 136 of 270 seats needed for a majority, so the vote followed coalition talks. He is backed by an ActionSA, ANC and EFF coalition, with the MK Party also reported in the bloc.</p>
+<div class="seats" aria-label="Council seats won"><span style="--c:#63c9ea"><b>91</b> DA</span><span style="--c:#35d07f"><b>64</b> ANC</span><span style="--c:#ffd23f"><b>43</b> ActionSA</span><span style="--c:#ff8a3d"><b>17</b> EFF</span></div>
+<p class="src">Sources: <a href="https://www.sabcnews.com/sabcnews/herman-mashaba-elected-mayor-of-johannesburg/" target="_blank" rel="noopener noreferrer">SABC News</a>, <a href="https://www.enca.com/news-top-stories/mashaba-back-joburg-mayor" target="_blank" rel="noopener noreferrer">eNCA</a>, <a href="https://businesstech.co.za/news/government/885687/herman-mashaba-defeats-helen-zille-to-be-elected-mayor-of-johannesburg/" target="_blank" rel="noopener noreferrer">BusinessTech</a></p>
+</section></details>
+<p class="note">Mayor Meter is an independent project. Seat counts and the council vote are as reported by SABC News, eNCA and BusinessTech. Candidate photos load from public sources.</p>
 <footer class="credit">An Angasisye Innovation</footer>
 <noscript><p class="note">This page needs JavaScript to draw the skyline and load live odds.</p></noscript>
 </main>
+<script src="tracker-data.js"></script>
 <script>
-const SLUG='next-mayor-of-johannesburg-20260609220245506',S3='https://polymarket-upload.s3.us-east-2.amazonaws.com/';
+const S3='https://polymarket-upload.s3.us-east-2.amazonaws.com/';
 const PHOTO={'helen-zille':'zille-5726390324.jpg','david-makhura':'will-david-makhura-be-the-next-mayor-of-johannesburg-VdOOIdTe4BoB.jpg','frank-chikane':'will-frank-chikane-be-the-next-mayor-of-johannesburg-rPLJl0K_qLq7.jpg','lukhona-mnguni':'za-570a160e1e.jpg','kenny-kunene':'ken-ebb7f39ad2.jpg','loyiso-masuku':'loy-ca7fbf089b.jpg','dada-morero':'samayor-dada-morero-547d115e75.jpg','herman-mashaba':'herman-5f55312340.jpg'};
 const slug=n=>n.toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
-const SNAPSHOT=[['Helen Zille',55,55216],['David Makhura',15.8,4510],['Frank Chikane',7.8,30836],['Herman Mashaba',7,17404],['Lukhona Mnguni',6,1010],['Loyiso Masuku',3,20823],['Kenny Kunene',2,3825],['Dada Morero',1,1530]].map(([name,p,v])=>({name,key:slug(name),p,v}));
 const STY=['ponte','carlton','sandton','stepped','sandton2','carlton','ponte'];
 const PAL=[['#6d2f9c','#e0508a'],['#f0642b','#ffc247'],['#0e8f7c','#62d3b0'],['#b0306f','#f58a4a'],['#3c4fb0','#c35bd0'],['#2f9e44','#e9d84a'],['#d6453d','#ffa94d']];
 const CROWN='<svg class="crown" viewBox="0 0 120 190" aria-hidden="true"><path d="M60 0L63 50H57z" fill="#7a3b9e"/><ellipse cx="60" cy="18" rx="5" ry="3" fill="#e0508a"/><ellipse cx="60" cy="30" rx="7.5" ry="3.5" fill="#e0508a"/><circle class="tip" cx="60" cy="10" r="2.2" fill="#ff4d5a"/><circle cx="60" cy="63" r="13" fill="#7a3b9e"/><ellipse cx="60" cy="63" rx="20" ry="4.5" fill="#e0508a"/><rect x="55" y="75" width="10" height="22" fill="#7a3b9e"/><ellipse cx="60" cy="97" rx="25" ry="5" fill="#e0508a"/><rect x="36" y="97" width="48" height="60" rx="4" fill="#7a3b9e"/><rect x="42" y="107" width="36" height="34" rx="2" fill="#ffd1e3"/><path d="M54 107v34M66 107v34M42 124h36" stroke="#7a3b9e" stroke-width="2"/><ellipse cx="60" cy="158" rx="27" ry="5.5" fill="#e0508a"/><path d="M47 160H73L74 192H46z" fill="#7a3b9e"/></svg>';
@@ -140,45 +197,23 @@ const list=['photos/'+c.key+'.jpg','photos/'+c.key+'.png',c.image,PHOTO[c.key]&&
 function make(c,pos){const b=document.createElement('div');b.className='bld '+c.cls;b.dataset.cls=c.cls;b.style.setProperty('--k',pos);b.style.setProperty('--h','0px');if(c.cls!=='hill'){const p=PAL[pos%PAL.length];b.style.setProperty('--a',p[0]);b.style.setProperty('--b',p[1])}
 b.innerHTML='<div class="body"><i></i></div>'+(c.cls==='hill'?CROWN:'')+'<div class="medal" role="img" aria-label="'+c.name+'"></div><div class="plate"><span>'+c.name+'</span><b>0%</b><em></em></div>';
 loadPhoto(c,b.querySelector('.medal'));city.append(b);b.offsetHeight;return b}
-function tween(el,to,fmt){const from=+el.dataset.v||0;el.dataset.v=to;const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/900),e=1-Math.pow(1-k,3);el.textContent=fmt(from+(to-from)*e);if(k<1)requestAnimationFrame(f)})(t0)}
-function draw(list){list=[...list].sort((a,b)=>b.p-a.p).slice(0,8);
-list.forEach((c,i)=>c.rank=i);
-const main=list.find(c=>/zille/i.test(c.name))||list[0],rest=list.filter(c=>c!==main),L=[],R=[],keep=new Set();
-rest.forEach((c,i)=>{c.cls=STY[i%STY.length];i%2?R.push(c):L.unshift(c)});main.cls='hill';
-[...L,main,...R].forEach((c,pos)=>{keep.add(c.key);let b=cards.get(c.key);
-if(b&&b.dataset.cls!==c.cls){b.remove();b=null}
-if(!b){b=make(c,pos);cards.set(c.key,b)}
-b.style.order=pos;const M=300-24*c.rank;b.style.setProperty('--h',(c===main?390:M-16)+'px');b.style.setProperty('--m',M);
-tween(b.querySelector('b'),c.p,v=>v.toFixed(1)+'%');const em=b.querySelector('em');if(c.v>0){em.hidden=false;em.title='US$'+Math.round(c.v).toLocaleString('en-US')+' traded';tween(em,c.v,v=>money(v)+' traded')}else em.hidden=true});
-cards.forEach((b,k)=>{if(!keep.has(k)){b.remove();cards.delete(k)}})}
-const J=v=>typeof v==='string'?JSON.parse(v):(v||[]);
-function parse(ev){return(ev.markets||[]).filter(m=>!m.closed&&m.active!==false).map(m=>{const pr=J(m.outcomePrices),out=J(m.outcomes);let i=out.findIndex(o=>/^yes$/i.test(o));if(i<0)i=0;
-const name=(m.groupItemTitle||(m.question||'').replace(/^Will\s+|\s+(be|win)\b.*$/gi,'')).trim();
-return{name,key:slug(name),p:+pr[i]*100,v:+(m.volumeNum??m.volume)||0,image:m.image||m.icon}}).filter(c=>c.name&&isFinite(c.p)&&!/^(person|other|candidate)\b/i.test(c.name))}
-async function getEvent(){for(const u of['https://gamma-api.polymarket.com/events?slug='+SLUG,'/api/odds']){try{const r=await fetch(u,{cache:'no-store',signal:AbortSignal.timeout(9000)});if(!r.ok)continue;let d=await r.json();d=Array.isArray(d)?d[0]:d;if(d&&d.markets)return d}catch(e){}}throw Error('no feed')}
-let rate=0,fxT=0;try{rate=+localStorage.getItem('mmfx')||0;fxT=+localStorage.getItem('mmfxt')||0}catch(e){}
-const short=x=>x>=1e6?(x/1e6).toFixed(1)+'M':x>=1e3?Math.round(x/1e3)+'K':Math.round(x)+'';
-const money=v=>rate?'R'+Math.round(v*rate).toLocaleString('en-ZA'):'$'+Math.round(v).toLocaleString('en-US');
-const compact=v=>rate?'R'+short(v*rate):'$'+short(v);
-async function fx(){if(rate&&Date.now()-fxT<18e5)return;
-for(const u of['https://api.frankfurter.dev/v1/latest?base=USD&symbols=ZAR','https://open.er-api.com/v6/latest/USD']){try{const r=await fetch(u,{signal:AbortSignal.timeout(6000)});if(!r.ok)continue;const z=+(await r.json()).rates.ZAR;
-if(z>0){rate=z;fxT=Date.now();try{localStorage.setItem('mmfx',z);localStorage.setItem('mmfxt',fxT)}catch(e){}document.querySelectorAll('.plate em').forEach(e=>{if(!e.hidden)e.textContent=money(+e.dataset.v)+' traded'});return}}catch(e){}}}
-let mode='load',last=0,vol=0;const dot=$('#dot'),st=$('#st'),sb=$('#sb');
-function status(){const a=Math.max(0,Math.round((Date.now()-last)/1000));
-if(mode==='live'){dot.className='dot live';st.textContent='Live from Polymarket';sb.textContent='Updated '+(a<5?'just now':a+'s ago')+(vol?', '+compact(vol)+' traded'+(rate?' (US$1 = R'+rate.toFixed(2)+')':''):'')}
-else if(mode==='saved'){dot.className='dot warn';st.textContent='Polymarket isn’t responding';sb.textContent='Showing the last odds saved at '+new Date(last).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}
-else if(mode==='snapshot'){dot.className='dot';st.textContent='Saved snapshot, not live';sb.textContent='Couldn’t reach Polymarket. These are the prices from 27 Oct 2026. Press Update odds to retry.'}}
-async function load(){try{const[ev]=await Promise.all([getEvent(),fx()]),list=parse(ev);if(!list.length)throw 0;draw(list);last=Date.now();mode='live';
-vol=+ev.volume||0;
-try{localStorage.setItem('mm',JSON.stringify({t:last,list,vol}))}catch(e){}}
-catch(e){if(mode==='live'||mode==='saved')mode='saved';else{let s=null;try{s=JSON.parse(localStorage.getItem('mm'))}catch(x){}
-if(s&&s.list){await fx();draw(s.list);last=s.t;vol=+s.vol||0;mode='saved'}else{await fx();draw(SNAPSHOT);mode='snapshot'}}}
-status()}
-$('#refresh').addEventListener('click',load);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>30000)load()});
-setInterval(load,30000);setInterval(status,1000);load();
-
-(()=>{const btn=$('#share'),pop=$('#pop'),TXT='Who will be Johannesburg’s next mayor? Watch the live odds on Mayor Meter.';
+const FIELD=[
+ {name:'Herman Mashaba',votes:170,note:'elected mayor'},
+ {name:'Helen Zille',votes:97,note:'DA candidate'},
+ {name:'Frank Chikane'},{name:'Kenny Kunene'},{name:'David Makhura'},{name:'Loyiso Masuku'},{name:'Lukhona Mnguni'},{name:'Dada Morero'}
+].map((c,i)=>({...c,key:slug(c.name),rank:i}));
+(function draw(){
+ const main=FIELD.find(c=>/mashaba/i.test(c.name)),rest=FIELD.filter(c=>c!==main),L=[],R=[];
+ rest.forEach((c,i)=>{c.cls=STY[i%STY.length];i%2?R.push(c):L.unshift(c)});main.cls='hill';
+ [...L,main,...R].forEach((c,pos)=>{const b=make(c,pos),M=300-24*c.rank;
+  b.style.order=pos;b.style.setProperty('--h',(c===main?390:M-16)+'px');b.style.setProperty('--m',M);
+  b.querySelector('b').textContent=c.votes?String(c.votes):'—';
+  const em=b.querySelector('em');em.textContent=c.votes?'votes, '+c.note:'not in the final vote';
+  if(c.rank===0)b.classList.add('winner')});
+ const mid=()=>{const h=city.querySelector('.hill'),w=city.querySelector('.winner');if(h&&w){const c=(h.offsetLeft+h.offsetWidth/2+w.offsetLeft+w.offsetWidth/2)/2;city.scrollLeft=c-city.clientWidth/2}};
+ requestAnimationFrame(mid);setTimeout(mid,600);
+})();
+(()=>{const btn=$('#share'),pop=$('#pop'),TXT='Follow whether Johannesburg’s mayor delivers on his promises. Day-by-day tracker on Mayor Meter.';
 const url=()=>/^https?:/.test(location.protocol)?location.origin+location.pathname:location.href,q=encodeURIComponent;
 const L=[['WhatsApp',()=>'https://wa.me/?text='+q(TXT+' '+url())],['X',()=>'https://twitter.com/intent/tweet?text='+q(TXT)+'&url='+q(url())],['Facebook',()=>'https://www.facebook.com/sharer/sharer.php?u='+q(url())],['Telegram',()=>'https://t.me/share/url?url='+q(url())+'&text='+q(TXT)],['Email',()=>'mailto:?subject='+q('Mayor Meter')+'&body='+q(TXT+'\n\n'+url())]];
 pop.innerHTML='<h2>Share Mayor Meter</h2><div class="g">'+L.map(([n],i)=>'<a class="it" data-i="'+i+'" target="_blank" rel="noopener noreferrer">'+n+'</a>').join('')+'<button class="it cp" type="button">Copy link</button></div><button class="x" type="button">Close</button>';
@@ -192,5 +227,26 @@ cp.textContent='Link copied!';setTimeout(()=>cp.textContent='Copy link',1800)});
 pop.querySelector('.x').addEventListener('click',()=>close(true));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
 document.addEventListener('click',e=>{if(!pop.hidden&&!pop.contains(e.target)&&!btn.contains(e.target))close(false)});
+})();
+
+(()=>{const T=window.TRACKER,bar=$('#daybar'),cards=$('#pcards'),filt=$('#filters'),log=$('#log'),np=$('#notpromised');
+if(!T){bar.textContent='The tracker data could not be loaded. Please refresh.';return}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ms=d=>{const[a,b,c]=d.split('-').map(Number);return Date.UTC(a,b-1,c)},days=(a,b)=>Math.round((ms(b)-ms(a))/864e5);
+const add=(d,n)=>new Date(ms(d)+n*864e5).toISOString().slice(0,10);
+const fmt=d=>new Date(ms(d)).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+const link=s=>s&&s.url?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.title)+'</a>':esc(s&&s.title||'');
+const today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Johannesburg'}),day=Math.max(1,days(T.termStart,today)+1),d100=add(T.termStart,99),left=days(today,d100);
+const ST=T.statuses,ICON={waiting:'○',started:'◐',delivered:'●',missed:'✕'},cnt={};Object.keys(ST).forEach(k=>cnt[k]=T.promises.filter(p=>p.status===k).length);
+bar.innerHTML='<div class="daynum"><span>Day</span><b>'+day+'</b></div><div class="daytext"><strong>of Mayor '+esc(T.mayor)+'’s term</strong><span>Day 100 is '+fmt(d100)+(left>0?' ('+left+' days to go)':'')+'. Last updated '+fmt(T.updated)+'.</span></div><div class="chips"><span class="chip">'+T.promises.length+' promises</span>'+Object.keys(ST).map(k=>'<span class="chip st-'+k+'">'+ICON[k]+' '+cnt[k]+' '+esc(ST[k].label.toLowerCase())+'</span>').join('')+'</div>';
+let f='all';
+function dueTxt(p){if(!p.due)return'';if(p.status==='delivered')return'Due '+fmt(p.due);const n=days(today,p.due);return'Due '+fmt(p.due)+(n>0?' ('+n+' days left)':n===0?' (today)':' (overdue)')}
+function draw(){filt.innerHTML=['all',...Object.keys(ST)].map(k=>'<button type="button" data-k="'+k+'" aria-pressed="'+(f===k)+'">'+(k==='all'?'All':esc(ST[k].label))+' ('+(k==='all'?T.promises.length:cnt[k])+')</button>').join('');
+ const list=T.promises.filter(p=>f==='all'||p.status===f);
+ cards.innerHTML=list.length?list.map(p=>'<article class="pcard"><div class="top"><span class="cat">'+esc(p.category)+'</span><span class="chip st-'+p.status+'" title="'+esc(ST[p.status].hint)+'">'+ICON[p.status]+' '+esc(ST[p.status].label)+'</span></div><h3>'+esc(p.text)+'</h3><div class="meta">First reported '+fmt(p.reported)+'. Source: '+link(p.source)+'</div>'+(p.due?'<div class="due">'+dueTxt(p)+'</div>':'')+'<p class="note">'+esc(p.note)+'</p>'+(p.evidence&&p.evidence.length?'<ul>'+p.evidence.map(e=>'<li><b>'+fmt(e.date)+':</b> '+esc(e.text)+' '+link(e.source)+'</li>').join('')+'</ul>':'<div class="none">No evidence logged yet.</div>')+'</article>').join(''):'<p class="none">No promises with this status yet.</p>';
+ filt.querySelectorAll('button').forEach(b=>b.onclick=()=>{f=b.dataset.k;draw();filt.querySelector('[data-k="'+f+'"]').focus()})}
+draw();
+log.innerHTML=[...T.log].sort((a,b)=>b.date.localeCompare(a.date)).map(e=>'<article class="entry"><h3>Day '+(days(T.termStart,e.date)+1)+', '+fmt(e.date)+'</h3><p>'+esc(e.summary)+'</p>'+(e.items&&e.items.length?'<ul>'+e.items.map(i=>'<li>'+esc(i.text)+' '+link(i.source)+'</li>').join('')+'</ul>':'')+'</article>').join('');
+np.innerHTML=(T.notPromised||[]).length?'<div class="notp"><b>What he declined to promise:</b> '+T.notPromised.map(n=>esc(n.text)+' '+link(n.source)).join(' ')+'</div>':'';
 })();
 </script></body></html>
