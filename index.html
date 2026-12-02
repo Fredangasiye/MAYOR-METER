@@ -7,12 +7,13 @@
 <meta property="og:type" content="website">
 <title>Mayor Meter: tracking Mayor Mashaba’s promises, day by day</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Luckiest+Guy&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Luckiest+Guy&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#101a33;--green:#35d07f;--yellow:#ffd23f;--muted:#4a5878}
+:root{--ink:#101a33;--green:#35d07f;--yellow:#ffd23f;--muted:#44516f;--sky:#eaf8ff;--f:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--d:'Luckiest Guy',Impact,'Arial Black',sans-serif}
 *{box-sizing:border-box}
-body{margin:0;background:#eaf8ff;color:var(--ink);font:500 16px/1.4 Fredoka,ui-rounded,system-ui,sans-serif}
-.wrap{max-width:1200px;margin:auto;padding:14px 18px 30px}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
+.wrap{max-width:1100px;margin:auto;padding:12px 14px 34px}
 .logo{margin:6px 0 0;text-align:center;font:400 clamp(60px,12.5vw,150px)/.98 'Luckiest Guy',Impact,'Arial Black',sans-serif;letter-spacing:.01em;transform:rotate(-2deg)}
 .wd{display:inline-block;white-space:nowrap;margin:0 .1em}
 .logo .wd>span{display:inline-block;color:var(--c);-webkit-text-stroke:.12em var(--ink);paint-order:stroke fill;filter:drop-shadow(.03em .05em 0 var(--ink)) drop-shadow(.06em .1em 0 var(--ink)) drop-shadow(.09em .15em 0 var(--ink));transform:rotate(var(--r));animation:drop .8s cubic-bezier(.3,1.7,.5,1) backwards,hop 2.8s ease-in-out infinite;animation-delay:calc(var(--i)*.07s),calc(1.3s + var(--i)*.11s)}
@@ -22,10 +23,24 @@ body{margin:0;background:#eaf8ff;color:var(--ink);font:500 16px/1.4 Fredoka,ui-r
 @keyframes drop{from{translate:0 -1.6em;opacity:0}}
 @keyframes hop{0%,55%,100%{scale:1.04 .94}25%{translate:0 -.14em;scale:.96 1.06}}
 @keyframes swing{from{rotate:-62deg}to{rotate:62deg}}
-.tag{margin:14px auto 22px;text-align:center;font-size:clamp(16px,2.4vw,21px);font-weight:700;color:var(--muted);max-width:640px}
-.hero{position:relative;height:620px;border:4px solid var(--ink);border-radius:28px;overflow:hidden;background:linear-gradient(#7fd3ff,#e2f7ff 78%);box-shadow:0 9px 0 var(--ink);container-type:inline-size}
-.sun{position:absolute;right:7%;top:26px;width:84px;height:84px;border-radius:50%;background:var(--yellow);border:4px solid var(--ink);box-shadow:0 0 0 12px #ffd23f55}
-.far{position:absolute;left:0;right:0;bottom:36px;height:48%;background:#b9e6f7;clip-path:polygon(0 100%,0 70%,4% 70%,4% 52%,8% 52%,8% 64%,12% 64%,12% 40%,15% 40%,15% 58%,20% 58%,20% 46%,24% 46%,24% 66%,29% 66%,29% 34%,32% 30%,35% 34%,35% 60%,41% 60%,41% 50%,46% 50%,46% 68%,52% 68%,52% 42%,56% 42%,56% 62%,62% 62%,62% 48%,66% 48%,66% 56%,72% 56%,72% 36%,75% 36%,75% 60%,81% 60%,81% 52%,86% 52%,86% 66%,92% 66%,92% 44%,96% 44%,96% 62%,100% 62%,100% 100%)}
+
+.tag{margin:14px auto 16px;text-align:center;font:600 clamp(16px,4.2vw,20px)/1.4 var(--f);color:var(--muted);max-width:620px}
+.tools{position:relative;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:0 0 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;font:800 15px/1.2 var(--f);color:var(--ink);background:var(--yellow);border:3px solid var(--ink);border-radius:14px;padding:8px 16px;box-shadow:0 4px 0 var(--ink);cursor:pointer;text-decoration:none}
+.btn:active{translate:0 3px;box-shadow:0 1px 0 var(--ink)}
+.play{background:var(--green);flex:1 1 230px;max-width:360px;letter-spacing:.01em}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0a6cff;outline-offset:3px}
+.pop{position:absolute;left:50%;transform:translateX(-50%);top:calc(100% + 6px);z-index:30;width:min(300px,calc(100vw - 28px));background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:0 6px 0 var(--ink);padding:12px}
+.pop h2{margin:0 0 10px;font:400 22px var(--d);letter-spacing:.03em}
+.pop .g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pop .it{display:flex;align-items:center;justify-content:center;min-height:44px;text-align:center;text-decoration:none;font:700 15px var(--f);color:var(--ink);background:var(--sky);border:3px solid var(--ink);border-radius:12px;padding:6px;cursor:pointer}
+.pop .it:hover{background:var(--yellow)}
+.pop .cp{grid-column:1/-1;background:var(--green)}
+.pop .x{display:block;margin:8px auto 0;min-height:44px;background:none;border:0;font:700 15px var(--f);color:var(--muted);cursor:pointer;text-decoration:underline}
+[hidden]{display:none!important}
+/* hero */
+.hero{position:relative;height:520px;border:4px solid var(--ink);border-radius:24px;overflow:hidden;background:linear-gradient(#7fd3ff,#e2f7ff 78%);box-shadow:0 8px 0 var(--ink);container-type:inline-size}
+.far{position:absolute;left:0;right:0;bottom:36px;height:46%;background:#b9e6f7;clip-path:polygon(0 100%,0 70%,4% 70%,4% 52%,8% 52%,8% 64%,12% 64%,12% 40%,15% 40%,15% 58%,20% 58%,20% 46%,24% 46%,24% 66%,29% 66%,29% 34%,32% 30%,35% 34%,35% 60%,41% 60%,41% 50%,46% 50%,46% 68%,52% 68%,52% 42%,56% 42%,56% 62%,62% 62%,62% 48%,66% 48%,66% 56%,72% 56%,72% 36%,75% 36%,75% 60%,81% 60%,81% 52%,86% 52%,86% 66%,92% 66%,92% 44%,96% 44%,96% 62%,100% 62%,100% 100%)}
 .cloud{position:absolute;top:var(--t);left:0;width:110px;height:26px;background:#fff;border:3px solid var(--ink);border-radius:99px;animation:drift var(--s) linear infinite;animation-delay:var(--dl);scale:var(--z,1)}
 .cloud:before,.cloud:after{content:"";position:absolute;background:#fff;border:3px solid var(--ink);border-bottom:0;border-radius:50% 50% 0 0}
 .cloud:before{width:38px;height:28px;left:16px;top:-20px}.cloud:after{width:46px;height:34px;left:50px;top:-26px}
@@ -35,130 +50,165 @@ body{margin:0;background:#eaf8ff;color:var(--ink);font:500 16px/1.4 Fredoka,ui-r
 .plane:before{content:"";position:absolute;right:96%;top:46%;width:260px;height:7px;border-radius:7px;background:linear-gradient(270deg,#fffe,#fff0)}
 @keyframes fly{from{transform:translateX(-320px)}to{transform:translateX(calc(100cqw + 60px))}}
 @keyframes pitch{from{translate:0 -6px;rotate:-1.5deg}to{translate:0 7px;rotate:1.5deg}}
-.city{position:absolute;left:0;right:0;top:0;bottom:36px;z-index:2;display:flex;align-items:flex-end;justify-content:safe center;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;padding:0 10px}
+
+.city{position:absolute;left:0;right:0;top:0;bottom:36px;z-index:2;display:flex;align-items:flex-end;justify-content:safe center;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;padding:0 6px}
 .ground{position:absolute;left:0;right:0;bottom:0;height:40px;background:var(--green);border-top:4px solid var(--ink);z-index:1}
-.ground:after{content:"JOZI";position:absolute;right:22px;top:-2px;font:400 26px 'Luckiest Guy',Impact,sans-serif;letter-spacing:.14em;color:#fff;-webkit-text-stroke:5px var(--ink);paint-order:stroke fill}
-.bld{position:relative;flex:none;width:var(--w,104px);height:var(--h,0);margin:0 clamp(3px,.9vw,12px);transition:height 1.2s cubic-bezier(.3,1.35,.5,1)}
+.ground:after{content:"JOZI";position:absolute;right:16px;top:-2px;font:400 24px var(--d);letter-spacing:.14em;color:#fff;-webkit-text-stroke:5px var(--ink);paint-order:stroke fill}
+.bld{position:relative;flex:none;width:var(--w);height:var(--h,0);margin:0 clamp(2px,.9cqw,12px);transition:height 1.2s cubic-bezier(.3,1.35,.5,1);--w:min(104px,17.2cqw);--ms:min(74px,15.6cqw)}
+.bld.hill{--w:min(92px,16.4cqw);--ms:min(80px,16.4cqw)}
 .body{position:absolute;inset:0}
 .body i{position:absolute;inset:0;background:var(--win),var(--a)}
-.hill{--w:92px;--a:#7a3b9e;--b:#e0508a}
+.hill{--a:#7a3b9e;--b:#e0508a}
 .hill i{background:var(--a);clip-path:polygon(35% 0,65% 0,100% 100%,0 100%)}
-.crown{position:absolute;left:50%;bottom:calc(100% - 2px);width:120px;height:190px;margin-left:-60px;overflow:visible}
+.crown{position:absolute;left:50%;bottom:calc(100% - 2px);width:calc(var(--w)*1.3);height:auto;margin-left:calc(var(--w)*-.65);overflow:visible}
 .tip{animation:blink 1.2s steps(2) infinite}
 @keyframes blink{50%{fill:#fff}}
-.ponte{--w:98px;--win:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='18'%3E%3Crect x='3' y='2' width='4' height='14' fill='white' fill-opacity='.85'/%3E%3C/svg%3E")}
+.ponte{--win:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='18'%3E%3Crect x='3' y='2' width='4' height='14' fill='white' fill-opacity='.85'/%3E%3C/svg%3E")}
 .ponte i{border-radius:50% 50% 0 0/14px 14px 0 0}
 .ponte i:before{content:"";position:absolute;left:0;right:0;top:-9px;height:18px;border-radius:50%;background:#1a0b2e;border:3px solid var(--b)}
 .ponte i:after{content:"";position:absolute;left:0;right:0;top:22px;height:14px;background:var(--b)}
-.carlton{--w:112px;--win:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='16'%3E%3Crect x='2' y='4' width='9' height='6' fill='white' fill-opacity='.85'/%3E%3C/svg%3E");margin:0 clamp(16px,3vw,32px)}
+.carlton{--win:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='16'%3E%3Crect x='2' y='4' width='9' height='6' fill='white' fill-opacity='.85'/%3E%3C/svg%3E")}
 .carlton i:before,.carlton i:after{content:"";position:absolute;bottom:0;width:30%;height:28%;background:var(--win),var(--b)}
 .carlton i:before{right:100%}.carlton i:after{left:100%}
 .carlton:before{content:"";position:absolute;left:18%;right:18%;top:-14px;height:15px;background:var(--b)}
-.sandton,.sandton2,.stepped{--w:100px;--win:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='10'%3E%3Crect x='1' y='3' width='6' height='3' fill='white' fill-opacity='.85'/%3E%3C/svg%3E")}
+.sandton,.sandton2,.stepped{--win:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='10'%3E%3Crect x='1' y='3' width='6' height='3' fill='white' fill-opacity='.85'/%3E%3C/svg%3E")}
 .sandton i{clip-path:polygon(0 16%,100% 0,100% 100%,0 100%)}
 .sandton2 i{clip-path:polygon(0 12%,34% 12%,34% 0,66% 0,66% 12%,100% 12%,100% 100%,0 100%)}
 .stepped i{clip-path:polygon(0 100%,0 34%,14% 34%,14% 20%,28% 20%,28% 8%,72% 8%,72% 20%,86% 20%,86% 34%,100% 34%,100% 100%)}
-.medal{position:absolute;left:50%;bottom:calc(100% + 16px);width:74px;height:74px;margin-left:-37px;border:4px solid #fff;border-radius:50%;background:#cfe9f7 center 22%/cover;box-shadow:0 0 0 3px var(--ink),0 7px 0 3px #101a3338;z-index:2;animation:bob 3.4s ease-in-out infinite alternate;animation-delay:calc(var(--k)*-.6s)}
-@keyframes bob{to{translate:0 -6px}}
-.hill .medal{width:78px;height:78px;margin-left:-39px;bottom:calc(var(--m)*1px);animation:none;transition:bottom 1.2s cubic-bezier(.3,1.35,.5,1)}
-.plate{position:absolute;left:50%;bottom:14px;width:max-content;min-width:100px;max-width:132px;transform:translateX(-50%);background:#fff;border:3px solid var(--ink);border-radius:12px;padding:5px 6px 3px;text-align:center;font-weight:700;font-size:13px;line-height:1.1;box-shadow:0 4px 0 #101a3340;z-index:2}
-.plate b{display:block;margin-top:2px;font:400 25px/1 'Luckiest Guy',Impact,sans-serif}
-.hill .plate b{color:#0d9a55}
-.plate em{display:block;margin-top:3px;font:500 11px/1.2 Fredoka,system-ui,sans-serif;font-style:normal;color:var(--muted)}
-[hidden]{display:none!important}
-.hud{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;justify-content:space-between;margin-top:26px}
-.live{display:flex;align-items:center;gap:12px}
-.dot{width:14px;height:14px;border-radius:50%;border:3px solid var(--ink);background:#9aa6bd;flex:none}
-.dot.live{background:#ff3b4e;animation:pulse 1.4s ease-out infinite}.dot.warn{background:var(--yellow)}
-@keyframes pulse{0%{box-shadow:0 0 0 0 #ff3b4e99}100%{box-shadow:0 0 0 12px #ff3b4e00}}
-#st{font-weight:700;font-size:18px;display:block}#sb{font-size:14px;color:var(--muted)}
-.acts{display:flex;gap:14px;align-items:center}
-.btn{font:700 15px Fredoka,system-ui,sans-serif;color:var(--ink);background:var(--yellow);border:3px solid var(--ink);border-radius:14px;padding:10px 16px;box-shadow:0 4px 0 var(--ink);cursor:pointer}
-.btn:active{translate:0 3px;box-shadow:0 1px 0 var(--ink)}
-.btn:focus-visible,a:focus-visible{outline:3px solid #0a6cff;outline-offset:3px}
-a{color:#0b5cad;font-weight:700}
-.note{margin:18px 0 0;max-width:780px;font-size:13px;line-height:1.55;color:var(--muted)}
-.credit{margin:26px 0 0;text-align:center;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted)}
-.tools{position:absolute;left:16px;top:16px;z-index:6;display:flex;gap:10px;flex-wrap:wrap}
-.share,.play{display:flex;align-items:center;gap:8px;font-size:16px;text-decoration:none}
-.play{background:var(--green)}
-.pop{position:absolute;left:16px;top:72px;z-index:6;width:min(290px,calc(100% - 32px));background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:0 6px 0 var(--ink);padding:12px}
-.pop h2{margin:0 0 10px;font:400 22px 'Luckiest Guy',Impact,sans-serif;letter-spacing:.03em}
-.pop .g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.pop .it{display:block;text-align:center;text-decoration:none;font:700 15px Fredoka,system-ui,sans-serif;color:var(--ink);background:#eaf8ff;border:3px solid var(--ink);border-radius:12px;padding:9px 6px;cursor:pointer}
-.pop .it:hover{background:var(--yellow)}.pop .it:focus-visible{outline:3px solid #0a6cff;outline-offset:2px}
-.pop .cp{grid-column:1/-1;background:var(--green)}
-.pop .x{display:block;margin:10px auto 0;background:none;border:0;font:700 14px Fredoka,system-ui,sans-serif;color:var(--muted);cursor:pointer;text-decoration:underline}
-.result{margin-top:26px;padding:18px;border:3px solid var(--ink);border-radius:22px;background:#fff;box-shadow:0 6px 0 var(--ink)}
-.result .pill{display:inline-block;background:var(--yellow);border:3px solid var(--ink);border-radius:999px;padding:4px 12px;font-weight:700;font-size:13px}
-.result h2{margin:12px 0 8px;font:400 clamp(26px,5vw,38px)/1.05 'Luckiest Guy',Impact,sans-serif}
-.result p{margin:0 0 12px;font-size:16px;line-height:1.5}
-.seats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
-.seats span{background:var(--c);border:3px solid var(--ink);border-radius:14px;padding:6px 12px;font-weight:700;box-shadow:0 3px 0 var(--ink)}
-.seats b{font:400 24px/1 'Luckiest Guy',Impact,sans-serif;margin-right:4px}
-.result .src{font-size:13px;color:var(--muted);margin:0}
-.winner .plate{background:var(--yellow)}.winner .plate span:before{content:"★ "}.winner .plate b{color:var(--ink)}
-.winner .medal{box-shadow:0 0 0 3px var(--ink),0 0 0 10px var(--yellow),0 0 0 13px var(--ink)}
-.daybar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:center;margin:0 auto 22px;max-width:920px;padding:14px 18px;border:3px solid var(--ink);border-radius:22px;background:#fff;box-shadow:0 5px 0 var(--ink)}
-.daynum{display:flex;align-items:baseline;gap:8px}.daynum span{font-weight:700;font-size:18px}
-.daynum b{font:400 56px/1 'Luckiest Guy',Impact,sans-serif;color:var(--yellow);-webkit-text-stroke:.08em var(--ink);paint-order:stroke fill;filter:drop-shadow(2px 3px 0 var(--ink))}
-.daytext strong{display:block;font-size:18px}.daytext span{font-size:14px;color:var(--muted)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
-.chip{display:inline-block;border:3px solid var(--ink);border-radius:999px;padding:3px 12px;font-weight:700;font-size:14px;background:#fff;color:var(--ink)}
-.st-started{background:var(--yellow)}.st-waiting{background:#dff1ff}.st-delivered{background:var(--green)}.st-missed{background:#ff9aa5}
-.tracker h2,.logsec h2{font:400 clamp(28px,5vw,40px)/1.05 'Luckiest Guy',Impact,sans-serif;margin:34px 0 10px}
-.lede{margin:0 0 14px;max-width:720px;color:var(--muted);font-size:16px}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
-.filters button{font:700 14px Fredoka,system-ui,sans-serif;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer}
+
+.medal{position:absolute;left:50%;bottom:calc(100% + 10px);width:var(--ms);height:var(--ms);margin-left:calc(var(--ms)/-2);border:3px solid #fff;border-radius:50%;background:#cfe9f7 center 22%/cover;box-shadow:0 0 0 3px var(--ink),0 6px 0 3px #101a3338;z-index:2;animation:bob 3.4s ease-in-out infinite alternate;animation-delay:calc(var(--k)*-.6s)}
+@keyframes bob{to{translate:0 -5px}}
+.hill .medal{bottom:66%;animation:none}
+.plate{position:absolute;left:50%;bottom:10px;width:calc(100% + 8px);transform:translateX(-50%);background:#fff;border:3px solid var(--ink);border-radius:10px;padding:4px 2px 3px;text-align:center;box-shadow:0 3px 0 #101a3340;z-index:2;font-size:clamp(10.5px,3.1cqw,14px);line-height:1.15}
+.plate .nm{display:block;font-weight:800;white-space:nowrap}
+.plate .pt{display:inline-block;margin-top:3px;padding:1px 6px;border-radius:99px;background:var(--ink);color:#fff;font:700 .86em/1.25 var(--f)}
+.hill .plate{background:var(--yellow)}
+/* Helen as the sun */
+.sunw{position:absolute;right:4px;top:6px;width:132px;height:176px;z-index:3;pointer-events:none}
+.rays{position:absolute;left:0;top:-2px;width:132px;height:132px;border-radius:50%;background:repeating-conic-gradient(var(--yellow) 0 9deg,transparent 9deg 18deg);animation:spin 40s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.face{position:absolute;left:50%;top:64px;width:78px;height:78px;margin:-39px 0 0 -39px;border-radius:50%;border:4px solid var(--ink);background:#cfe9f7 center 20%/cover;box-shadow:0 0 0 5px var(--yellow)}
+.eyes{position:absolute;left:4px;top:96px;font-size:26px;rotate:-14deg;animation:peek 2.6s ease-in-out infinite alternate}
+@keyframes peek{to{translate:5px 0}}
+.scap{position:absolute;left:0;right:0;top:132px;margin:0;padding:3px 6px;background:#fff;border:3px solid var(--ink);border-radius:10px;font:700 12px/1.25 var(--f);text-align:center;color:var(--ink)}
+/* who's who */
+.who{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.who li{display:flex;gap:10px;align-items:flex-start;background:#fff;border:3px solid var(--ink);border-radius:14px;padding:10px 12px}
+.who .pt{flex:none;margin-top:2px;padding:2px 9px;border-radius:99px;background:var(--ink);color:#fff;font:800 13px/1.3 var(--f)}
+.who b{display:block;font-size:16px;line-height:1.3}.who span{display:block;font-size:14px;color:var(--muted);line-height:1.4}
+.who .unc{font-weight:700}
+/* summary */
+.today{display:flex;gap:14px;align-items:stretch;margin:22px 0 0}
+.dn{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:104px;padding:8px 12px;background:var(--ink);color:#fff;border-radius:18px}
+.dn span{font:800 13px var(--f);letter-spacing:.14em}
+.dn b{font:400 64px/1 var(--d);color:var(--yellow);-webkit-text-stroke:.05em var(--ink);paint-order:stroke fill}
+.nx{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:10px 14px;box-shadow:0 4px 0 var(--ink)}
+.nx .k{font:800 12px/1.3 var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.nx strong{font:800 clamp(18px,5vw,22px)/1.25 var(--f)}
+.nx .w{font-size:15px;font-weight:600}
+.term{margin:10px 2px 0;font-size:14px;color:var(--muted)}
+.seg{display:flex;height:34px;margin:14px 0 8px;border:3px solid var(--ink);border-radius:12px;overflow:hidden;background:#fff}
+.seg span{display:flex;align-items:center;justify-content:center;font:800 14px var(--f);min-width:0}
+.seg span+span{border-left:3px solid var(--ink)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0;padding:0;list-style:none;font-size:14px;font-weight:600}
+.leg i{display:inline-block;width:14px;height:14px;border:2px solid var(--ink);border-radius:4px;vertical-align:-2px;margin-right:6px;background:var(--bg)}
+.chk{margin:10px 2px 0;font-size:14px;color:var(--muted)}
+.warn{margin:12px 0 0;padding:10px 12px;border:3px solid var(--ink);border-radius:12px;background:#ffe9a8;font-weight:600;font-size:15px}
+.s-waiting{--bg:#dff1ff}.s-started{--bg:var(--yellow)}.s-delivered{--bg:var(--green)}.s-missed,.s-past{--bg:#ff9aa5}
+/* sections */
+.sec h2{font:400 clamp(30px,8vw,42px)/1.05 var(--d);margin:34px 0 8px;letter-spacing:.01em}
+.lede{margin:0 0 14px;max-width:680px;color:var(--muted);font-size:16px}
+.filters{display:flex;gap:8px;overflow-x:auto;margin:0 -14px 14px;padding:4px 14px 10px;scroll-snap-type:x proximity;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters button{flex:none;scroll-snap-align:start;min-height:44px;font:700 15px var(--f);color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:999px;padding:0 16px;cursor:pointer;white-space:nowrap}
 .filters button[aria-pressed=true]{background:var(--ink);color:#fff}
-.filters button:focus-visible,details summary:focus-visible{outline:3px solid #0a6cff;outline-offset:3px}
-.pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
-.pcard{border:3px solid var(--ink);border-radius:20px;background:#fff;padding:16px;box-shadow:0 5px 0 var(--ink);display:flex;flex-direction:column;gap:8px}
-.pcard .cat{font-size:13px;font-weight:700;color:var(--muted)}
-.pcard h3{margin:0;font:700 19px/1.3 Fredoka,system-ui,sans-serif}
-.pcard .meta{font-size:14px;color:var(--muted)}.pcard .note{margin:0;font-size:14px}
-.pcard .due{font-weight:700;font-size:14px}
-.pcard ul{margin:0;padding-left:18px;font-size:14px}
-.pcard .none{font-size:14px;color:var(--muted)}
-.pcard .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.entry{border:3px solid var(--ink);border-radius:18px;background:#fff;padding:14px 16px;margin:0 0 12px;box-shadow:0 4px 0 var(--ink)}
-.entry h3{margin:0 0 6px;font:400 22px/1.1 'Luckiest Guy',Impact,sans-serif}
-.entry p{margin:0 0 6px}.entry ul{margin:0;padding-left:18px;font-size:14px}
-.how{margin-top:26px;border:3px solid var(--ink);border-radius:18px;background:#fff;padding:12px 16px}
-.how summary{cursor:pointer;font-weight:700;font-size:17px}.how ul{margin:10px 0 0;padding-left:20px;line-height:1.55}.how .result{margin-top:14px;box-shadow:none}
-.notp{margin-top:16px;padding:12px 16px;border:3px dashed var(--ink);border-radius:16px;font-size:15px}
-.tracker a,.logsec a,.pcard a,.entry a{color:#0b5cad;font-weight:700}
-@media(max-width:480px){.pop{top:128px}}
-@media(max-width:640px){.logo{font-size:min(26vw,112px)}.wd{display:block}.hero{border-radius:22px}}
+.pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
+.pc{display:flex;flex-direction:column;background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:0 5px 0 var(--ink);overflow:hidden}
+.band{display:flex;justify-content:space-between;align-items:center;gap:4px 10px;flex-wrap:wrap;padding:10px 14px;border-bottom:3px solid var(--ink);background:var(--bg);font:800 13px/1.3 var(--f);letter-spacing:.07em;text-transform:uppercase}
+.bl{display:inline-flex;align-items:center;gap:7px}.band .due{font:700 14px/1.3 var(--f);letter-spacing:0;text-transform:none}
+.pc .in{display:flex;flex-direction:column;gap:10px;padding:14px 16px 16px;flex:1}
+.cat{font:700 12.5px/1.3 var(--f);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.pc h3{margin:0;font:800 clamp(21px,5.6vw,23px)/1.2 var(--f);letter-spacing:-.01em}
+.sofar{margin:0;padding:10px 12px;background:#f1f6fb;border-left:6px solid var(--ink);border-radius:6px;font-size:16px;line-height:1.45}
+.sofar b{display:block;margin-bottom:2px;font:800 12px var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.sofar ul{margin:6px 0 0;padding-left:18px;font-size:15px}.sofar li{margin:4px 0}
+.promise{margin:0;font-size:15px;line-height:1.5;color:var(--muted)}
+.promise b{color:var(--ink)}
+.src{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);font:700 14px var(--f);text-decoration:none}
+.src:hover{background:var(--yellow)}
+.src:after{content:"\2197";font-weight:800}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:auto;font-size:14px;color:var(--muted)}
+.none{color:var(--muted);font-size:15px}
+.notp{margin-top:18px;padding:12px 14px;border:3px dashed var(--ink);border-radius:14px;background:#fff;font-size:15px}
+.notp .src{margin-top:6px}
+/* news */
+.nl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.nl li{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:10px 14px}
+.nl a{display:block;color:var(--ink);font:700 17px/1.35 var(--f);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;padding:2px 0}
+.nl small{display:block;margin-top:2px;font-size:14px;color:var(--muted)}
+.disc{margin:10px 2px 0;font-size:14px;color:var(--muted)}
+/* log */
+.tl{position:relative;margin:0;padding:0 0 0 30px;list-style:none}
+.tl:before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:4px;background:var(--ink);border-radius:2px}
+.tl>li{position:relative;margin:0 0 16px}
+.tl>li:before{content:"";position:absolute;left:-30px;top:12px;width:22px;height:22px;border-radius:50%;background:var(--yellow);border:4px solid var(--ink)}
+.tl>li.auto:before{background:#fff}
+.en{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:12px 14px;box-shadow:0 4px 0 var(--ink)}
+.eh{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:6px}
+.eh b{font:400 24px/1 var(--d);letter-spacing:.02em}.eh span{font-size:14px;font-weight:700;color:var(--muted)}
+.eh em{font:800 12px var(--f);font-style:normal;letter-spacing:.08em;text-transform:uppercase;background:var(--green);border:2px solid var(--ink);border-radius:99px;padding:1px 8px}
+.en p{margin:0 0 6px;font-size:16px}
+.en ul{margin:6px 0 0;padding:0;list-style:none}.en li{margin:6px 0;font-size:15px}
+/* misc */
+.how{margin-top:22px;border:3px solid var(--ink);border-radius:16px;background:#fff;padding:0 16px}
+.how summary{cursor:pointer;font-weight:800;font-size:17px;min-height:48px;display:flex;align-items:center}
+.how ul{margin:0 0 14px;padding-left:20px;line-height:1.6;font-size:16px}
+.result{margin:0 0 16px}.result .pill{display:inline-block;background:var(--yellow);border:3px solid var(--ink);border-radius:999px;padding:3px 12px;font-weight:800;font-size:13px}
+.result h2{margin:10px 0 8px;font:400 clamp(24px,6vw,34px)/1.1 var(--d)}.result p{margin:0 0 12px}
+.seats{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.seats span{background:var(--c);border:3px solid var(--ink);border-radius:12px;padding:5px 10px;font-weight:800;box-shadow:0 3px 0 var(--ink)}
+.seats b{font:400 22px/1 var(--d);margin-right:4px}
+.result .src{font-size:14px}.result .srcs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;color:var(--muted)}
+.note{margin:22px 0 0;max-width:760px;font-size:14px;line-height:1.55;color:var(--muted)}
+.credit{margin:22px 0 0;text-align:center;font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+@media(max-width:480px){.wrap{padding:10px 12px 30px}.filters{margin:0 -12px 14px;padding:4px 12px 10px}.dn{min-width:88px}.dn b{font-size:54px}}
+@media(min-width:700px){.hero{height:580px}.bld{--ms:min(74px,10cqw)}.sunw{right:16px;top:12px}}
+@media(max-width:640px){.logo{font-size:min(21vw,96px)}.wd{display:block}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.cloud{left:calc(var(--t)*3)}.plane{transform:translateX(18cqw)}.plane+.plane{transform:translateX(62cqw)}}
 </style></head><body>
 <main class="wrap">
 <h1 class="logo" id="logo" aria-label="Mayor Meter">Mayor Meter</h1>
-<p class="tag">Johannesburg’s mayor made promises. Mayor Meter tracks every one of them from day 1, so you can follow whether he delivers.</p>
-<section class="daybar" id="daybar" aria-live="polite"></section>
-<section class="hero" aria-label="Skyline of Johannesburg: Hillbrow Tower is Mayor Mashaba’s, with the other candidates from the race around it">
-<div class="tools"><button class="btn share" id="share" type="button" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="#101a33" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg>Share</button><a class="btn play" href="games.html"><span aria-hidden="true">🎮</span> TAKE THE POLITICAL IQ TEST</a></div>
-<div class="pop" id="pop" role="dialog" aria-label="Share Mayor Meter" hidden></div>
-<div class="sun"></div><div class="far"></div>
+<p class="tag">Johannesburg’s mayor made promises. Mayor Meter tracks each one from day 1, so you can see whether he delivers.</p>
+<div class="tools"><button class="btn share" id="share" type="button" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="#101a33" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg>Share</button><a class="btn play" href="games.html"><span aria-hidden="true">🎮</span> TAKE THE POLITICAL IQ TEST</a><div class="pop" id="pop" role="dialog" aria-label="Share Mayor Meter" hidden></div></div>
+<section class="hero" aria-label="Skyline of Johannesburg: Hillbrow Tower is Mayor Mashaba’s, flanked by the leaders of the four other coalition parties. Helen Zille watches from the sky">
+<div class="far"></div>
 <div class="cloud" style="--t:46px;--s:95s;--dl:-30s;--z:1.3"></div><div class="cloud" style="--t:120px;--s:130s;--dl:-95s;--z:.9"></div><div class="cloud" style="--t:200px;--s:110s;--dl:-60s;--z:1.6"></div><div class="cloud" style="--t:90px;--s:150s;--dl:-120s;--z:1.1"></div><div class="cloud" style="--t:260px;--s:140s;--dl:-20s;--z:1.2"></div><div class="cloud" style="--t:30px;--s:170s;--dl:-140s;--z:.8"></div><div class="cloud" style="--t:160px;--s:100s;--dl:-80s;--z:1.4"></div>
 <div class="plane" style="--t:38px;--w:250px;--s:22s;--dl:-8s"></div>
 <div class="plane" style="--t:150px;--w:170px;--s:31s;--dl:-21s"></div>
+<div class="sunw" aria-label="Helen Zille of the DA, watching over the city from the opposition"><div class="rays"></div><div class="face" id="hface" role="img" aria-label="Helen Zille"></div><span class="eyes" aria-hidden="true">👀</span><p class="scap" id="scap"></p></div>
 <div class="city" id="city"></div><div class="ground"></div>
 </section>
-<section class="tracker" id="tracker-wrap">
+<details class="how who-d"><summary>Who’s who on the skyline</summary><ul class="who" id="who"></ul></details>
+<section class="today" aria-live="polite"><div class="dn"><span>DAY</span><b id="dnum">1</b></div><div class="nx" id="nx"></div></section>
+<p class="term" id="term"></p>
+<div id="seg"></div>
+<div id="stale"></div>
+<section class="sec" id="tracker-wrap">
 <h2>Promise tracker</h2>
-<p class="lede">Every promise below is something Mayor Mashaba said in public, with a link to where he said it. A status changes only when a dated public source shows it.</p>
+<p class="lede">Each card is something Mayor Mashaba said in public. A status changes only when a dated public source shows it.</p>
 <div class="filters" id="filters" role="group" aria-label="Filter promises by status"></div>
 <div class="pcards" id="pcards"></div>
 <div id="notpromised"></div>
 </section>
-<section class="logsec"><h2>Daily log</h2><div id="log"></div></section>
+<section class="sec"><h2>Latest headlines</h2><p class="lede">Pulled in automatically from Google News about the mayor and Johannesburg.</p><ul class="nl" id="news"><li>Loading headlines…</li></ul><p class="disc">Automatic and unverified. Mayor Meter has not checked or scored these. Statuses above change only with a dated public source.</p></section>
+<section class="sec"><h2>Daily log</h2><ol class="tl" id="log"></ol></section>
 <details class="how"><summary>How we score promises</summary><ul>
 <li><b>Waiting:</b> no step reported yet, or the promise is not due yet.</li>
 <li><b>Started:</b> a concrete step is documented, such as a site visit, a tabled report or a signed contract.</li>
 <li><b>Delivered:</b> a dated public source shows the promise was done.</li>
 <li><b>Missed or reversed:</b> the deadline passed without delivery, or the step was undone.</li>
-<li>Wins and setbacks are logged the same way, each with a source link. Mayor Meter is independent and not affiliated with any party or official.</li></ul></details>
+<li><b>Past due:</b> shown automatically when a deadline has passed and no delivery has been reported yet. It is not a final verdict.</li>
+<li>Mayor Meter is independent and not affiliated with any party or official.</li></ul></details>
 <details class="how"><summary>How he got the job: the council vote</summary><section class="result" aria-label="Final result">
 <span class="pill">Final result</span>
 <h2>Herman Mashaba (ActionSA) is Johannesburg’s mayor</h2>
@@ -166,51 +216,41 @@ a{color:#0b5cad;font-weight:700}
 <div class="seats" aria-label="Council seats won"><span style="--c:#63c9ea"><b>91</b> DA</span><span style="--c:#35d07f"><b>64</b> ANC</span><span style="--c:#ffd23f"><b>43</b> ActionSA</span><span style="--c:#ff8a3d"><b>17</b> EFF</span></div>
 <p class="src">Sources: <a href="https://www.sabcnews.com/sabcnews/herman-mashaba-elected-mayor-of-johannesburg/" target="_blank" rel="noopener noreferrer">SABC News</a>, <a href="https://www.enca.com/news-top-stories/mashaba-back-joburg-mayor" target="_blank" rel="noopener noreferrer">eNCA</a>, <a href="https://businesstech.co.za/news/government/885687/herman-mashaba-defeats-helen-zille-to-be-elected-mayor-of-johannesburg/" target="_blank" rel="noopener noreferrer">BusinessTech</a></p>
 </section></details>
-<p class="note">Mayor Meter is an independent project. Seat counts and the council vote are as reported by SABC News, eNCA and BusinessTech. Candidate photos load from public sources.</p>
+<p class="note">Mayor Meter is an independent project. Seat counts and the council vote are as reported by SABC News, eNCA and BusinessTech. Skyline photos are added by the site owner.</p>
 <footer class="credit">An Angasisye Innovation</footer>
-<noscript><p class="note">This page needs JavaScript to draw the skyline and load live odds.</p></noscript>
+<noscript><p class="note">This page needs JavaScript to draw the skyline and the tracker.</p></noscript>
 </main>
 <script src="tracker-data.js"></script>
 <script>
-const S3='https://polymarket-upload.s3.us-east-2.amazonaws.com/';
-const PHOTO={'helen-zille':'zille-5726390324.jpg','david-makhura':'will-david-makhura-be-the-next-mayor-of-johannesburg-VdOOIdTe4BoB.jpg','frank-chikane':'will-frank-chikane-be-the-next-mayor-of-johannesburg-rPLJl0K_qLq7.jpg','lukhona-mnguni':'za-570a160e1e.jpg','kenny-kunene':'ken-ebb7f39ad2.jpg','loyiso-masuku':'loy-ca7fbf089b.jpg','dada-morero':'samayor-dada-morero-547d115e75.jpg','herman-mashaba':'herman-5f55312340.jpg'};
-const slug=n=>n.toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
-const STY=['ponte','carlton','sandton','stepped','sandton2','carlton','ponte'];
-const PAL=[['#6d2f9c','#e0508a'],['#f0642b','#ffc247'],['#0e8f7c','#62d3b0'],['#b0306f','#f58a4a'],['#3c4fb0','#c35bd0'],['#2f9e44','#e9d84a'],['#d6453d','#ffa94d']];
+const slug=n=>String(n).toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
 const CROWN='<svg class="crown" viewBox="0 0 120 190" aria-hidden="true"><path d="M60 0L63 50H57z" fill="#7a3b9e"/><ellipse cx="60" cy="18" rx="5" ry="3" fill="#e0508a"/><ellipse cx="60" cy="30" rx="7.5" ry="3.5" fill="#e0508a"/><circle class="tip" cx="60" cy="10" r="2.2" fill="#ff4d5a"/><circle cx="60" cy="63" r="13" fill="#7a3b9e"/><ellipse cx="60" cy="63" rx="20" ry="4.5" fill="#e0508a"/><rect x="55" y="75" width="10" height="22" fill="#7a3b9e"/><ellipse cx="60" cy="97" rx="25" ry="5" fill="#e0508a"/><rect x="36" y="97" width="48" height="60" rx="4" fill="#7a3b9e"/><rect x="42" y="107" width="36" height="34" rx="2" fill="#ffd1e3"/><path d="M54 107v34M66 107v34M42 124h36" stroke="#7a3b9e" stroke-width="2"/><ellipse cx="60" cy="158" rx="27" ry="5.5" fill="#e0508a"/><path d="M47 160H73L74 192H46z" fill="#7a3b9e"/></svg>';
 const SIL='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#cfe9f7"/><circle cx="50" cy="38" r="18" fill="#101a33"/><path d="M14 100c2-24 16-36 36-36s34 12 36 36z" fill="#101a33"/></svg>');
 const DIAL='<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#fff" stroke="#101a33" stroke-width="9"/><path d="M19 64A34 34 0 0 1 50 16" stroke="#35d07f" stroke-width="11" fill="none"/><path d="M50 16A34 34 0 0 1 81 64" stroke="#ff5a67" stroke-width="11" fill="none"/><g class="needle"><path d="M50 52V20" stroke="#101a33" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="52" r="9" fill="#ffd23f" stroke="#101a33" stroke-width="4"/></g></svg>';
 const GRN={f:'#35c26c',p:'#27a35a',l:'#11703a'},BLK={f:'#14171e',p:'#262b36',l:'#05070a'};
 const PLANE=c=>'<svg viewBox="0 0 250 84" aria-hidden="true"><g stroke="'+c.l+'" stroke-width="2.5" stroke-linejoin="round"><path d="M20 34L6 4h30l26 30z" fill="'+c.p+'"/><path d="M12 40Q12 31 28 31H200Q246 33 248 46Q244 58 204 58H28Q12 58 12 49z" fill="'+c.f+'"/><path d="M116 52h46l-52 26H84z" fill="'+c.p+'"/><ellipse cx="146" cy="64" rx="17" ry="8" fill="'+c.p+'"/></g><ellipse cx="160" cy="64" rx="4" ry="6.5" fill="'+c.l+'"/><path d="M208 35h24q8 2 10 7h-34z" fill="#bfe9ff" stroke="'+c.l+'" stroke-width="1.5"/><path d="M62 44H196" stroke="#fff" stroke-width="3.5" stroke-dasharray="3.5 6" stroke-linecap="round"/><text x="68" y="39" font-family="Fredoka,Arial,sans-serif" font-weight="700" font-size="11" letter-spacing=".5" fill="#fff">flysafair</text></svg>';
-const $=s=>document.querySelector(s),city=$('#city'),cards=new Map();
+const $=s=>document.querySelector(s);
 document.querySelectorAll('.plane').forEach((p,i)=>p.innerHTML=PLANE(i?BLK:GRN));
 (()=>{const lg=$('#logo'),pal=['#35d07f','#ffd23f','#fff','#ff8a3d'];lg.textContent='';let n=0;
 'MAYOR METER'.split(' ').forEach((w,wi)=>{const wd=document.createElement('span');wd.className='wd';
 [...w].forEach(ch=>{const s=document.createElement('span');s.style.setProperty('--i',n);s.style.setProperty('--c',pal[n%4]);s.style.setProperty('--r',((n%2?-1:1)*(2+(n%3)*2.5))+'deg');
 if(ch==='O'&&wi===0){s.className='dial';s.innerHTML=DIAL}else s.textContent=ch;wd.append(s);n++});
 lg.append(wd,wi?'':' ')})})();
-const resolved={};
-function loadPhoto(c,el){const set=u=>el.style.backgroundImage='url("'+u+'")';
-if(resolved[c.key])return set(resolved[c.key]);
-const list=['photos/'+c.key+'.jpg','photos/'+c.key+'.png',c.image,PHOTO[c.key]&&S3+PHOTO[c.key]].filter(Boolean);
-(function next(i){if(i>=list.length)return set(SIL);const im=new Image();im.referrerPolicy='no-referrer';im.onload=()=>{resolved[c.key]=list[i];set(list[i])};im.onerror=()=>next(i+1);im.src=list[i]})(0)}
-function make(c,pos){const b=document.createElement('div');b.className='bld '+c.cls;b.dataset.cls=c.cls;b.style.setProperty('--k',pos);b.style.setProperty('--h','0px');if(c.cls!=='hill'){const p=PAL[pos%PAL.length];b.style.setProperty('--a',p[0]);b.style.setProperty('--b',p[1])}
-b.innerHTML='<div class="body"><i></i></div>'+(c.cls==='hill'?CROWN:'')+'<div class="medal" role="img" aria-label="'+c.name+'"></div><div class="plate"><span>'+c.name+'</span><b>0%</b><em></em></div>';
-loadPhoto(c,b.querySelector('.medal'));city.append(b);b.offsetHeight;return b}
-const FIELD=[
- {name:'Herman Mashaba',votes:170,note:'elected mayor'},
- {name:'Helen Zille',votes:97,note:'DA candidate'},
- {name:'Frank Chikane'},{name:'Kenny Kunene'},{name:'David Makhura'},{name:'Loyiso Masuku'},{name:'Lukhona Mnguni'},{name:'Dada Morero'}
-].map((c,i)=>({...c,key:slug(c.name),rank:i}));
-(function draw(){
- const main=FIELD.find(c=>/mashaba/i.test(c.name)),rest=FIELD.filter(c=>c!==main),L=[],R=[];
- rest.forEach((c,i)=>{c.cls=STY[i%STY.length];i%2?R.push(c):L.unshift(c)});main.cls='hill';
- [...L,main,...R].forEach((c,pos)=>{const b=make(c,pos),M=300-24*c.rank;
-  b.style.order=pos;b.style.setProperty('--h',(c===main?390:M-16)+'px');b.style.setProperty('--m',M);
-  b.querySelector('b').textContent=c.votes?String(c.votes):'—';
-  const em=b.querySelector('em');em.textContent=c.votes?'votes, '+c.note:'not in the final vote';
-  if(c.rank===0)b.classList.add('winner')});
- const mid=()=>{const h=city.querySelector('.hill'),w=city.querySelector('.winner');if(h&&w){const c=(h.offsetLeft+h.offsetWidth/2+w.offsetLeft+w.offsetWidth/2)/2;city.scrollLeft=c-city.clientWidth/2}};
+
+const STY={ActionSA:'hill',ANC:'carlton',EFF:'ponte',MK:'sandton',IFP:'stepped'},PAL={ANC:['#2f9e44','#ffd23f'],EFF:['#d6453d','#ffa94d'],MK:['#b0306f','#f58a4a'],IFP:['#3c4fb0','#c35bd0']};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function loadPhoto(key,el){const set=u=>el.style.backgroundImage='url("'+u+'")';
+ const list=['photos/'+key+'.jpg','photos/'+key+'.png','photos/'+key+'.webp'];
+ (function next(i){if(i>=list.length)return set(SIL);const im=new Image();im.onload=()=>set(list[i]);im.onerror=()=>next(i+1);im.src=list[i]})(0)}
+(()=>{const T=window.TRACKER,city=$('#city');if(!T)return;
+ const C=T.coalition,L=[],R=[],main=C[0];
+ C.slice(1).forEach((c,i)=>i%2?R.push(c):L.unshift(c));
+ [...L,main,...R].forEach((c,pos)=>{const b=document.createElement('div'),cls=STY[c.party];b.className='bld '+cls;b.style.setProperty('--k',pos);b.style.setProperty('--h','0px');
+  if(PAL[c.party]){b.style.setProperty('--a',PAL[c.party][0]);b.style.setProperty('--b',PAL[c.party][1])}
+  b.innerHTML='<div class="body"><i></i></div>'+(cls==='hill'?CROWN:'')+'<div class="medal" role="img" aria-label="'+esc(c.name||c.role)+'"></div><div class="plate"><span class="nm">'+esc(c.plate)+'</span><span class="pt">'+esc(c.party)+'</span></div>';
+  loadPhoto(c.key,b.querySelector('.medal'));city.append(b);b.offsetHeight;b.style.setProperty('--h',c.h+'px')});
+ const O=T.opposition;loadPhoto(O.key,$('#hface'));$('#scap').textContent=O.name+' ('+O.party+') is watching';
+ $('#who').innerHTML=[...C,O].map(c=>'<li><i class="pt">'+esc(c.party)+'</i><div><b>'+esc(c.name||'Name to be confirmed')+'</b><span>'+esc(c.role)+'</span>'+(c.check?'<span class="unc">Not yet confirmed by a source</span>':'')+'</div></li>').join('');
+ const mid=()=>{const h=city.querySelector('.hill');if(h)city.scrollLeft=h.offsetLeft+h.offsetWidth/2-city.clientWidth/2};
  requestAnimationFrame(mid);setTimeout(mid,600);
 })();
 (()=>{const btn=$('#share'),pop=$('#pop'),TXT='Follow whether Johannesburg’s mayor delivers on his promises. Day-by-day tracker on Mayor Meter.';
@@ -229,24 +269,49 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
 document.addEventListener('click',e=>{if(!pop.hidden&&!pop.contains(e.target)&&!btn.contains(e.target))close(false)});
 })();
 
-(()=>{const T=window.TRACKER,bar=$('#daybar'),cards=$('#pcards'),filt=$('#filters'),log=$('#log'),np=$('#notpromised');
-if(!T){bar.textContent='The tracker data could not be loaded. Please refresh.';return}
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+(()=>{const T=window.TRACKER,cards=$('#pcards'),filt=$('#filters'),log=$('#log'),np=$('#notpromised');
+if(!T){$('#nx').textContent='The tracker data could not be loaded. Please refresh.';return}
 const ms=d=>{const[a,b,c]=d.split('-').map(Number);return Date.UTC(a,b-1,c)},days=(a,b)=>Math.round((ms(b)-ms(a))/864e5);
 const add=(d,n)=>new Date(ms(d)+n*864e5).toISOString().slice(0,10);
 const fmt=d=>new Date(ms(d)).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
-const link=s=>s&&s.url?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.title)+'</a>':esc(s&&s.title||'');
-const today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Johannesburg'}),day=Math.max(1,days(T.termStart,today)+1),d100=add(T.termStart,99),left=days(today,d100);
-const ST=T.statuses,ICON={waiting:'○',started:'◐',delivered:'●',missed:'✕'},cnt={};Object.keys(ST).forEach(k=>cnt[k]=T.promises.filter(p=>p.status===k).length);
-bar.innerHTML='<div class="daynum"><span>Day</span><b>'+day+'</b></div><div class="daytext"><strong>of Mayor '+esc(T.mayor)+'’s term</strong><span>Day 100 is '+fmt(d100)+(left>0?' ('+left+' days to go)':'')+'. Last updated '+fmt(T.updated)+'.</span></div><div class="chips"><span class="chip">'+T.promises.length+' promises</span>'+Object.keys(ST).map(k=>'<span class="chip st-'+k+'">'+ICON[k]+' '+cnt[k]+' '+esc(ST[k].label.toLowerCase())+'</span>').join('')+'</div>';
+const fmtS=d=>new Date(ms(d)).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
+const rel=n=>n===0?'today':n===1?'tomorrow':n===-1?'yesterday':n>0?'in '+n+' days':Math.abs(n)+' days ago';
+const srcName=s=>String(s&&s.title||'').split(' — ')[0];
+const src=s=>s&&s.url?'<a class="src" href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(srcName(s))+'</a>':'';
+const today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Johannesburg'}),day=Math.max(1,days(T.termStart,today)+1),d100=add(T.termStart,99);
+const ST=T.statuses,SV=b=>'<svg class="ic" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="#101a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+b+'</svg>',ICON={waiting:SV('<circle cx="8" cy="8" r="6"/>'),started:SV('<circle cx="8" cy="8" r="6"/><path d="M8 2a6 6 0 0 1 0 12z" fill="#101a33"/>'),delivered:SV('<circle cx="8" cy="8" r="6" fill="#101a33"/><path d="M5 8.2l2 2 4-4.2" stroke="#fff"/>'),missed:SV('<path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/>'),past:SV('<path d="M8 2L14.5 13.5H1.5z"/><path d="M8 6.5v3.2M8 11.6v.1"/>')};
+const past=p=>p.due&&days(today,p.due)<0&&(p.status==='waiting'||p.status==='started');
+const key=p=>past(p)?'past':p.status;
+const cnt={};Object.keys(ST).forEach(k=>cnt[k]=T.promises.filter(p=>p.status===k).length);
+const nPast=T.promises.filter(past).length;
+$('#dnum').textContent=day;
+const nxt=T.promises.filter(p=>p.due&&p.status!=='delivered'&&p.status!=='missed'&&days(today,p.due)>=0).sort((a,b)=>a.due.localeCompare(b.due))[0];
+$('#nx').innerHTML=nxt?'<span class="k">Next deadline</span><strong>'+esc(nxt.headline)+'</strong><span class="w">'+fmtS(nxt.due)+' · '+rel(days(today,nxt.due))+'</span>':'<span class="k">Next deadline</span><strong>No dated deadlines left</strong>';
+const left=days(today,d100);
+$('#term').textContent='Day '+day+' of Mayor '+T.mayor+'’s term. Day 100 is '+fmtS(d100)+' '+d100.slice(0,4)+(left>0?' ('+left+' days to go).':'.');
+const tot=T.promises.length;
+$('#seg').innerHTML='<div class="seg" role="img" aria-label="'+tot+' promises: '+Object.keys(ST).map(k=>cnt[k]+' '+ST[k].label.toLowerCase()).join(', ')+'">'+Object.keys(ST).filter(k=>cnt[k]).map(k=>'<span class="s-'+k+'" style="flex:'+cnt[k]+';background:var(--bg)">'+cnt[k]+'</span>').join('')+'</div><ul class="leg">'+Object.keys(ST).map(k=>'<li><i class="s-'+k+'"></i>'+esc(ST[k].label)+' '+cnt[k]+'</li>').join('')+(nPast?'<li><i class="s-past"></i>Past due '+nPast+'</li>':'')+'</ul><p class="chk">'+tot+' promises. Promises and log last checked '+fmt(T.checked||T.updated)+'. The day count, deadlines and headlines update by themselves.</p>';
+const age=days(T.checked||T.updated,today);
+if(age>=2)$('#stale').innerHTML='<p class="warn">Heads up: the promises and log were last checked '+age+' days ago, so a status below may be out of date. The day count, deadlines and headlines are still live.</p>';
 let f='all';
-function dueTxt(p){if(!p.due)return'';if(p.status==='delivered')return'Due '+fmt(p.due);const n=days(today,p.due);return'Due '+fmt(p.due)+(n>0?' ('+n+' days left)':n===0?' (today)':' (overdue)')}
-function draw(){filt.innerHTML=['all',...Object.keys(ST)].map(k=>'<button type="button" data-k="'+k+'" aria-pressed="'+(f===k)+'">'+(k==='all'?'All':esc(ST[k].label))+' ('+(k==='all'?T.promises.length:cnt[k])+')</button>').join('');
- const list=T.promises.filter(p=>f==='all'||p.status===f);
- cards.innerHTML=list.length?list.map(p=>'<article class="pcard"><div class="top"><span class="cat">'+esc(p.category)+'</span><span class="chip st-'+p.status+'" title="'+esc(ST[p.status].hint)+'">'+ICON[p.status]+' '+esc(ST[p.status].label)+'</span></div><h3>'+esc(p.text)+'</h3><div class="meta">First reported '+fmt(p.reported)+'. Source: '+link(p.source)+'</div>'+(p.due?'<div class="due">'+dueTxt(p)+'</div>':'')+'<p class="note">'+esc(p.note)+'</p>'+(p.evidence&&p.evidence.length?'<ul>'+p.evidence.map(e=>'<li><b>'+fmt(e.date)+':</b> '+esc(e.text)+' '+link(e.source)+'</li>').join('')+'</ul>':'<div class="none">No evidence logged yet.</div>')+'</article>').join(''):'<p class="none">No promises with this status yet.</p>';
+const rank=p=>p.status==='delivered'||p.status==='missed'?3:past(p)?0:p.due?1:2;
+function card(p){const k=key(p),lab=k==='past'?'Past due':ST[k].label;
+ const due=p.due?(past(p)?'Was due '+fmtS(p.due)+' · '+rel(days(today,p.due)):'Due '+fmtS(p.due)+' · '+rel(days(today,p.due))):'No date given';
+ const ev=p.evidence&&p.evidence.length?'<ul>'+p.evidence.map(e=>'<li><b>'+fmtS(e.date)+':</b> '+esc(e.text)+'<br>'+src(e.source)+'</li>').join('')+'</ul>':'';
+ const sf=past(p)?'Deadline passed and no delivery has been reported yet. '+esc(p.sofar):esc(p.sofar);
+ return '<article class="pc s-'+k+'"><div class="band"><span class="bl">'+ICON[k]+esc(lab)+'</span><span class="due">'+esc(due)+'</span></div><div class="in"><span class="cat">'+esc(p.category)+'</span><h3>'+esc(p.headline)+'</h3><p class="sofar"><b>So far</b>'+sf+ev+'</p><p class="promise"><b>The promise:</b> '+esc(p.text)+'</p><div class="row">First reported '+fmt(p.reported)+' '+src(p.source)+'</div></div></article>'}
+function draw(){const opts=['all',...Object.keys(ST)];if(nPast)opts.push('past');
+ filt.innerHTML=opts.map(k=>'<button type="button" data-k="'+k+'" aria-pressed="'+(f===k)+'">'+(k==='all'?'All ('+tot+')':k==='past'?'Past due ('+nPast+')':esc(ST[k].label)+' ('+cnt[k]+')')+'</button>').join('');
+ const list=T.promises.filter(p=>f==='all'||(f==='past'?past(p):p.status===f)).sort((a,b)=>rank(a)-rank(b)||(a.due||'9').localeCompare(b.due||'9'));
+ cards.innerHTML=list.length?list.map(card).join(''):'<p class="none">No promises with this status yet.</p>';
  filt.querySelectorAll('button').forEach(b=>b.onclick=()=>{f=b.dataset.k;draw();filt.querySelector('[data-k="'+f+'"]').focus()})}
 draw();
-log.innerHTML=[...T.log].sort((a,b)=>b.date.localeCompare(a.date)).map(e=>'<article class="entry"><h3>Day '+(days(T.termStart,e.date)+1)+', '+fmt(e.date)+'</h3><p>'+esc(e.summary)+'</p>'+(e.items&&e.items.length?'<ul>'+e.items.map(i=>'<li>'+esc(i.text)+' '+link(i.source)+'</li>').join('')+'</ul>':'')+'</article>').join('');
-np.innerHTML=(T.notPromised||[]).length?'<div class="notp"><b>What he declined to promise:</b> '+T.notPromised.map(n=>esc(n.text)+' '+link(n.source)).join(' ')+'</div>':'';
+const rows=[...T.log].sort((a,b)=>b.date.localeCompare(a.date)).map(e=>'<li><div class="en"><div class="eh"><b>Day '+(days(T.termStart,e.date)+1)+'</b><span>'+fmtS(e.date)+' '+e.date.slice(0,4)+'</span></div><p>'+esc(e.summary)+'</p>'+(e.items&&e.items.length?'<ul>'+e.items.map(i=>'<li>'+esc(i.text)+'<br>'+src(i.source)+'</li>').join('')+'</ul>':'')+'</div></li>');
+if(!T.log.some(e=>e.date===today))rows.unshift('<li class="auto"><div class="en"><div class="eh"><b>Day '+day+'</b><span>'+fmtS(today)+' '+today.slice(0,4)+'</span><em>Today</em></div><p>No curated entry for today yet. Check the latest headlines above. A promise changes status only when a dated public source shows it.</p></div></li>');
+log.innerHTML=rows.join('');
+np.innerHTML=(T.notPromised||[]).length?'<div class="notp"><b>What he declined to promise:</b> '+T.notPromised.map(n=>esc(n.text)+'<br>'+src(n.source)).join('<br>')+'</div>':'';
+const nl=$('#news'),ago=iso=>{const m=Math.round((Date.now()-Date.parse(iso))/6e4);return m<60?Math.max(m,1)+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
+fetch('api/news').then(r=>r.ok?r.json():Promise.reject()).then(d=>{const it=(d.items||[]).filter(i=>/^https:\/\//.test(i.link));
+ nl.innerHTML=it.length?it.map(i=>'<li><a href="'+esc(i.link)+'" target="_blank" rel="noopener noreferrer">'+esc(i.title)+'</a><small>'+esc(i.source||'News')+(i.date?' · '+ago(i.date):'')+'</small></li>').join(''):'<li>No headlines found for the last 14 days.</li>'}).catch(()=>{nl.innerHTML='<li>Headlines are unavailable right now. They load automatically when the site is online.</li>'});
 })();
 </script></body></html>

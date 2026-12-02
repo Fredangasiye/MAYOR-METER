@@ -1,4 +1,4 @@
-/* Mayor Meter tracker data. Update this file daily: statuses change only when a dated public source shows it. */
+/* Mayor Meter tracker data. Update this file daily (set "checked" to today when you review the news): statuses change only when a dated public source shows it. */
 window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
@@ -35,7 +35,9 @@ window.TRACKER={
    "due": "2026-12-04",
    "status": "waiting",
    "note": "The plan is due on Friday 4 December 2026.",
-   "evidence": []
+   "evidence": [],
+   "headline": "Publish a 100-day action plan",
+   "sofar": "Not published yet."
   },
   {
    "id": "p02",
@@ -58,7 +60,9 @@ window.TRACKER={
       "url": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/"
      }
     }
-   ]
+   ],
+   "headline": "Lead the water crisis plan himself",
+   "sofar": "Site visits only. No results reported yet."
   },
   {
    "id": "p03",
@@ -81,7 +85,9 @@ window.TRACKER={
       "url": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/"
      }
     }
-   ]
+   ],
+   "headline": "Fix water and power outages first",
+   "sofar": "Site visits only. No restored supply reported yet."
   },
   {
    "id": "p04",
@@ -95,7 +101,9 @@ window.TRACKER={
    "due": "2027-03-06",
    "status": "waiting",
    "note": "Due by Day 100.",
-   "evidence": []
+   "evidence": [],
+   "headline": "Put hijacked buildings up for bids",
+   "sofar": "No buildings on the market yet."
   },
   {
    "id": "p05",
@@ -109,7 +117,9 @@ window.TRACKER={
    "due": null,
    "status": "waiting",
    "note": "He assessed inner-city conditions on 28–29 November; the plan has not been formally revived yet.",
-   "evidence": []
+   "evidence": [],
+   "headline": "Revive the Inner-City Rejuvenation Plan",
+   "sofar": "Inner-city conditions assessed. Plan not revived yet."
   },
   {
    "id": "p06",
@@ -123,7 +133,9 @@ window.TRACKER={
    "due": "2027-02-24",
    "status": "waiting",
    "note": "Due by Day 90.",
-   "evidence": []
+   "evidence": [],
+   "headline": "Audit staff skills, starting at the top",
+   "sofar": "No audit reported yet."
   },
   {
    "id": "p07",
@@ -137,7 +149,9 @@ window.TRACKER={
    "due": "2027-02-28",
    "status": "waiting",
    "note": "Due in February 2027. Sunday World also reported a pledge to introduce a funded budget within 100 days.",
-   "evidence": []
+   "evidence": [],
+   "headline": "Table a funded adjustment budget",
+   "sofar": "Budget not tabled yet."
   },
   {
    "id": "p08",
@@ -151,7 +165,9 @@ window.TRACKER={
    "due": "2027-02-28",
    "status": "waiting",
    "note": "Linked to the February adjustment budget.",
-   "evidence": []
+   "evidence": [],
+   "headline": "Budget for 500 more police officers",
+   "sofar": "Waiting on the February adjustment budget."
   },
   {
    "id": "p09",
@@ -165,7 +181,9 @@ window.TRACKER={
    "due": "2027-03-06",
    "status": "waiting",
    "note": "Due by Day 100.",
-   "evidence": []
+   "evidence": [],
+   "headline": "Report on scrapping city entities",
+   "sofar": "No report to council yet."
   },
   {
    "id": "p10",
@@ -179,7 +197,9 @@ window.TRACKER={
    "due": null,
    "status": "waiting",
    "note": "No date given.",
-   "evidence": []
+   "evidence": [],
+   "headline": "Introduce an open tender system",
+   "sofar": "No date given. Nothing reported yet."
   },
   {
    "id": "p11",
@@ -193,7 +213,9 @@ window.TRACKER={
    "due": null,
    "status": "waiting",
    "note": "No date given.",
-   "evidence": []
+   "evidence": [],
+   "headline": "Audit RDP homes",
+   "sofar": "No date given. Nothing reported yet."
   },
   {
    "id": "p12",
@@ -207,7 +229,9 @@ window.TRACKER={
    "due": null,
    "status": "waiting",
    "note": "Reported wording. The tracker will update this entry once the plan is published.",
-   "evidence": []
+   "evidence": [],
+   "headline": "Deliver a 400-day action plan",
+   "sofar": "No plan published yet."
   },
   {
    "id": "p13",
@@ -221,7 +245,9 @@ window.TRACKER={
    "due": "2027-03-06",
    "status": "waiting",
    "note": "Immigration is mainly a national government function, so this tracker logs the specific steps the City itself takes.",
-   "evidence": []
+   "evidence": [],
+   "headline": "Step up immigration enforcement",
+   "sofar": "No City steps reported yet."
   }
  ],
  "notPromised": [
@@ -293,5 +319,59 @@ window.TRACKER={
     }
    ]
   }
- ]
+ ],
+ "checked": "2026-12-02",
+ "coalition": [
+  {
+   "key": "herman-mashaba",
+   "name": "Herman Mashaba",
+   "plate": "Mashaba",
+   "party": "ActionSA",
+   "role": "Executive Mayor",
+   "h": 310,
+   "check": false
+  },
+  {
+   "key": "tapelo-radebe",
+   "name": "Tapelo Radebe",
+   "plate": "Radebe",
+   "party": "ANC",
+   "role": "Deputy Mayor",
+   "h": 232,
+   "check": true
+  },
+  {
+   "key": "eff-johannesburg",
+   "name": "Tlaleng Mofokeng",
+   "plate": "Mofokeng",
+   "party": "EFF",
+   "role": "EFF leader in Johannesburg",
+   "h": 200,
+   "check": true
+  },
+  {
+   "key": "mk-johannesburg",
+   "name": "",
+   "plate": "MK rep",
+   "party": "MK",
+   "role": "MK Party representative in Johannesburg",
+   "h": 170,
+   "check": true
+  },
+  {
+   "key": "ifp-johannesburg",
+   "name": "Mlungisi Mabaso",
+   "plate": "Mabaso",
+   "party": "IFP",
+   "role": "IFP leader in Johannesburg",
+   "h": 146,
+   "check": true
+  }
+ ],
+ "opposition": {
+  "key": "helen-zille",
+  "name": "Helen Zille",
+  "party": "DA",
+  "role": "Lost the mayoral vote 170 to 97 and now watches from the opposition"
+ }
 };
