@@ -145,6 +145,14 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 .hd .head{display:block;margin:0}.hd .tag{text-align:left;white-space:nowrap;font-size:clamp(16px,4.3vw,22px)}
 .hd .share{position:absolute;right:0;bottom:2px}
 .hd .pop{top:calc(100% + 6px)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:8px;margin:8px 0 10px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px 8px;background:var(--bg2);border:3px solid var(--ink);border-radius:14px;box-shadow:0 4px 0 var(--ink);color:var(--ink);font-family:var(--f);cursor:pointer}
+.tile b{font:400 38px/1 var(--d)}.tile .tn{font:800 12.5px/1.2 var(--f);letter-spacing:.04em;text-transform:uppercase}
+.tile.zero{background:var(--bg);opacity:.85}
+.tile:active{translate:0 3px;box-shadow:0 1px 0 var(--ink)}
+.dprog{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
+.dbar{flex:1;height:16px;background:#fff;border:3px solid var(--ink);border-radius:99px;overflow:hidden;min-width:60px}.dbar i{display:block;height:100%;background:var(--green)}
+.dprog span{white-space:nowrap}
 /* sections */
 .sec h2{font:400 clamp(30px,8vw,42px)/1.05 var(--d);margin:34px 0 8px;letter-spacing:.01em}
 .lede{margin:0 0 14px;max-width:680px;color:var(--muted);font-size:16px}
@@ -326,7 +334,8 @@ $('#d100').textContent='Day 100 · '+fmtS(d100)+' '+d100.slice(0,4);
  if(reduce){set(1)}else{let t0;const st=ts=>{t0=t0||ts;const t=Math.min(1,(ts-t0)/1800),e=1-Math.pow(1-t,3);set(e);if(t<1)requestAnimationFrame(st)};requestAnimationFrame(st)}
  setTimeout(()=>{$('#arc').style.strokeDashoffset=326.7*(1-pct);$('#bfill').style.width=(pct*100)+'%'},60)})();
 const tot=T.promises.length;
-$('#seg').innerHTML='<div class="seg" role="img" aria-label="'+tot+' promises: '+Object.keys(ST).map(k=>cnt[k]+' '+ST[k].label.toLowerCase()).join(', ')+'">'+Object.keys(ST).filter(k=>cnt[k]).map(k=>'<span class="s-'+k+'" style="flex:'+cnt[k]+';background:var(--bg)">'+cnt[k]+'</span>').join('')+'</div><ul class="leg">'+Object.keys(ST).map(k=>'<li><i class="s-'+k+'"></i>'+esc(ST[k].label)+' '+cnt[k]+'</li>').join('')+(nPast?'<li><i class="s-past"></i>Past due '+nPast+'</li>':'')+'</ul>';
+const SHORT={waiting:'Waiting',started:'Started',delivered:'Delivered',missed:'Missed'},tl=Object.keys(ST).map(k=>[k,cnt[k]]);if(nPast)tl.push(['past',nPast]);
+$('#seg').innerHTML='<div class="tiles">'+tl.map(([k,n])=>'<button type="button" class="tile s-'+k+(n?'':' zero')+'" data-k="'+k+'"><span class="ti">'+ICON[k==='past'?'past':k]+'</span><b>'+n+'</b><span class="tn">'+(k==='past'?'Past due':SHORT[k]||esc(ST[k].label))+'</span></button>').join('')+'</div><div class="dprog" role="img" aria-label="'+cnt.delivered+' of '+tot+' promises delivered"><div class="dbar"><i style="width:'+(cnt.delivered/tot*100)+'%"></i></div><span><b>'+cnt.delivered+' of '+tot+'</b> promises delivered</span></div>';
 const age=days(T.checked||T.updated,today);
 if(age>=2)$('#stale').innerHTML='<p class="warn">Heads up: the promises and log were last checked '+age+' days ago, so a status below may be out of date. The day count, deadlines and headlines are still live.</p>';
 let f='all';
@@ -341,6 +350,7 @@ function draw(){const opts=['all',...Object.keys(ST)];if(nPast)opts.push('past')
  cards.innerHTML=list.length?list.map(card).join(''):'<p class="none">No promises with this status yet.</p>';
  filt.querySelectorAll('button').forEach(b=>b.onclick=()=>{f=b.dataset.k;draw();filt.querySelector('[data-k="'+f+'"]').focus()})}
 draw();
+document.querySelectorAll('.tile').forEach(t=>t.onclick=()=>{f=t.dataset.k;draw();filt.querySelector('[data-k="'+f+'"]').scrollIntoView({block:'nearest',inline:'center'});$('#pcards').scrollIntoView({behavior:'smooth',block:'start'})});
 const rows=[...T.log].sort((a,b)=>b.date.localeCompare(a.date)).map(e=>'<li><div class="en"><div class="eh"><b>Day '+(days(T.termStart,e.date)+1)+'</b><span>'+fmtS(e.date)+' '+e.date.slice(0,4)+'</span></div><p>'+esc(e.summary)+'</p>'+(e.items&&e.items.length?'<ul>'+e.items.map(i=>'<li>'+esc(i.text)+'<br>'+src(i.source)+'</li>').join('')+'</ul>':'')+'</div></li>');
 if(!T.log.some(e=>e.date===today))rows.unshift('<li class="auto"><div class="en"><div class="eh"><b>Day '+day+'</b><span>'+fmtS(today)+' '+today.slice(0,4)+'</span><em>Today</em></div><p>No update yet today.</p></div></li>');
 log.innerHTML=rows.join('');
