@@ -341,7 +341,7 @@ window.TRACKER={
    "plate": "Mashaba",
    "party": "ActionSA",
    "role": "Executive Mayor",
-   "h": 310,
+   "h": 250,
    "check": false
   },
   {

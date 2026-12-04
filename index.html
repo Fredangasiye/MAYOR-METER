@@ -78,7 +78,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 
 .medal{position:absolute;left:50%;bottom:calc(100% + 10px);width:var(--ms);height:var(--ms);margin-left:calc(var(--ms)/-2);border:3px solid #fff;border-radius:50%;background:#cfe9f7 center 22%/cover;box-shadow:0 0 0 3px var(--ink),0 6px 0 3px #101a3338;z-index:2;animation:bob 3.4s ease-in-out infinite alternate;animation-delay:calc(var(--k)*-.6s)}
 @keyframes bob{to{translate:0 -5px}}
-.hill .medal{bottom:66%;animation:none}
+.hill .medal{bottom:calc(100% + var(--w)*2.06 + 8px);animation:none}
 .plate{position:absolute;left:50%;bottom:10px;width:calc(100% + 8px);transform:translateX(-50%);background:#fff;border:3px solid var(--ink);border-radius:10px;padding:4px 2px 3px;text-align:center;box-shadow:0 3px 0 #101a3340;z-index:2;font-size:clamp(10.5px,3.1cqw,14px);line-height:1.15}
 .plate .nm{display:block;font-weight:800;white-space:nowrap}
 .plate .pt{display:inline-block;margin-top:3px;padding:1px 6px;border-radius:99px;background:var(--ink);color:#fff;font:700 .86em/1.25 var(--f)}
@@ -87,7 +87,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 .sunw{position:absolute;right:4px;top:6px;width:132px;height:176px;z-index:3;pointer-events:none}
 .rays{position:absolute;left:0;top:-2px;width:132px;height:132px;border-radius:50%;background:repeating-conic-gradient(var(--yellow) 0 9deg,transparent 9deg 18deg);animation:spin 40s linear infinite}
 @keyframes spin{to{rotate:360deg}}
-.face{position:absolute;left:50%;top:64px;width:78px;height:78px;margin:-39px 0 0 -39px;border-radius:50%;border:4px solid var(--ink);background:#cfe9f7 center 20%/cover;box-shadow:0 0 0 5px var(--yellow)}
+.face{scale:-1 1;position:absolute;left:50%;top:64px;width:78px;height:78px;margin:-39px 0 0 -39px;border-radius:50%;border:4px solid var(--ink);background:#cfe9f7 center 20%/cover;box-shadow:0 0 0 5px var(--yellow)}
 .eyes{position:absolute;left:4px;top:96px;font-size:26px;rotate:-14deg;animation:peek 2.6s ease-in-out infinite alternate}
 @keyframes peek{to{translate:5px 0}}
 .scap{position:absolute;left:0;right:0;top:132px;margin:0;padding:3px 6px;background:#fff;border:3px solid var(--ink);border-radius:10px;font:700 12px/1.25 var(--f);text-align:center;color:var(--ink)}
@@ -114,7 +114,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 .leg i{display:inline-block;width:14px;height:14px;border:2px solid var(--ink);border-radius:4px;vertical-align:-2px;margin-right:6px;background:var(--bg2)}
 .chk{margin:10px 2px 0;font-size:14px;color:var(--muted)}
 .warn{margin:12px 0 0;padding:10px 12px;border:3px solid var(--ink);border-radius:12px;background:#ffe9a8;font-weight:600;font-size:15px}
-.s-waiting{--bg:#dff1ff;--bg2:#a9d6f5}.s-started{--bg:#fff1a8;--bg2:#ffd23f}.s-delivered{--bg:#c4f3d8;--bg2:#35d07f}.s-missed,.s-past{--bg:#ffd0d5;--bg2:#ff7d8a}
+.s-waiting{--bg:#ece6fb;--bg2:#b9a6ee}.s-started{--bg:#fff1a8;--bg2:#ffd23f}.s-delivered{--bg:#c4f3d8;--bg2:#35d07f}.s-missed,.s-past{--bg:#ffd0d5;--bg2:#ff7d8a}
 
 .cd{display:flex;align-items:center;gap:16px;margin:20px 0 12px;padding:14px;background:var(--ink);color:#fff;border-radius:22px;box-shadow:0 5px 0 #0007}
 .ring{position:relative;flex:none;width:128px;height:128px}.ring svg{width:100%;height:100%;rotate:-90deg}
@@ -202,7 +202,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <div class="sunw" aria-label="Helen Zille of the DA, watching over the city from the opposition"><div class="rays"></div><div class="face" id="hface" role="img" aria-label="Helen Zille"></div><span class="eyes" aria-hidden="true">👀</span><p class="scap" id="scap"></p></div>
 <div class="city" id="city"></div><div class="ground"></div>
 </section>
-<details class="how who-d"><summary>Who’s who on the skyline</summary><ul class="who" id="who"></ul></details>
+<details class="how who-d"><summary>See who’s who on the skyline</summary><ul class="who" id="who"></ul></details>
 <section class="cd" aria-live="polite" aria-label="100-day countdown"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="52"/><circle class="arc" id="arc" cx="60" cy="60" r="52"/></svg><div class="mid"><span>DAY</span><b id="dnum">0</b></div></div><div class="left"><b id="dleft">0</b><span>days left to Day 100</span><div class="bar" aria-hidden="true"><i id="bfill"></i></div><small id="d100"></small></div></section>
 <div class="nx" id="nx"></div>
 <div id="seg"></div>
@@ -261,7 +261,7 @@ function loadPhoto(key,el){const set=u=>el.style.backgroundImage='url("'+u+'")';
   if(PAL[c.party]){b.style.setProperty('--a',PAL[c.party][0]);b.style.setProperty('--b',PAL[c.party][1])}
   b.innerHTML='<div class="body"><i></i></div>'+(cls==='hill'?CROWN:'')+'<div class="medal" role="img" aria-label="'+esc(c.name||c.role)+'"></div><div class="plate"><span class="nm">'+esc(c.plate)+'</span><span class="pt">'+esc(c.party)+'</span></div>';
   loadPhoto(c.key,b.querySelector('.medal'));city.append(b);b.offsetHeight;b.style.setProperty('--h',c.h+'px')});
- const O=T.opposition;loadPhoto(O.key,$('#hface'));$('#scap').textContent=O.name+' ('+O.party+') is watching';
+ const O=T.opposition;loadPhoto(O.key,$('#hface'));$('#scap').textContent='Helen’s watching';
  $('#who').innerHTML=[...C,O].map(c=>'<li><i class="pt">'+esc(c.party)+'</i><div><b>'+esc(c.name||'Name to be confirmed')+'</b><span>'+esc(c.role)+'</span>'+(c.check?'<span class="unc">Not yet confirmed by a source</span>':'')+'</div></li>').join('');
  const mid=()=>{const h=city.querySelector('.hill');if(h)city.scrollLeft=h.offsetLeft+h.offsetWidth/2-city.clientWidth/2};
  requestAnimationFrame(mid);setTimeout(mid,600);
