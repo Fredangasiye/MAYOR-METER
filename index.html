@@ -108,13 +108,26 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 .nx .w{font-size:15px;font-weight:600}
 .term{margin:10px 2px 0;font-size:14px;color:var(--muted)}
 .seg{display:flex;height:34px;margin:14px 0 8px;border:3px solid var(--ink);border-radius:12px;overflow:hidden;background:#fff}
-.seg span{display:flex;align-items:center;justify-content:center;font:800 14px var(--f);min-width:0}
+.seg span{display:flex;align-items:center;justify-content:center;font:800 14px var(--f);min-width:0;background:var(--bg2)}
 .seg span+span{border-left:3px solid var(--ink)}
 .leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0;padding:0;list-style:none;font-size:14px;font-weight:600}
-.leg i{display:inline-block;width:14px;height:14px;border:2px solid var(--ink);border-radius:4px;vertical-align:-2px;margin-right:6px;background:var(--bg)}
+.leg i{display:inline-block;width:14px;height:14px;border:2px solid var(--ink);border-radius:4px;vertical-align:-2px;margin-right:6px;background:var(--bg2)}
 .chk{margin:10px 2px 0;font-size:14px;color:var(--muted)}
 .warn{margin:12px 0 0;padding:10px 12px;border:3px solid var(--ink);border-radius:12px;background:#ffe9a8;font-weight:600;font-size:15px}
-.s-waiting{--bg:#dff1ff}.s-started{--bg:var(--yellow)}.s-delivered{--bg:var(--green)}.s-missed,.s-past{--bg:#ff9aa5}
+.s-waiting{--bg:#dff1ff;--bg2:#a9d6f5}.s-started{--bg:#fff1a8;--bg2:#ffd23f}.s-delivered{--bg:#c4f3d8;--bg2:#35d07f}.s-missed,.s-past{--bg:#ffd0d5;--bg2:#ff7d8a}
+
+.cd{display:flex;align-items:center;gap:16px;margin:20px 0 12px;padding:14px;background:var(--ink);color:#fff;border-radius:22px;box-shadow:0 5px 0 #0007}
+.ring{position:relative;flex:none;width:128px;height:128px}.ring svg{width:100%;height:100%;rotate:-90deg}
+.ring circle{fill:none;stroke-width:12}.trk{stroke:#ffffff26}.arc{stroke:var(--yellow);stroke-linecap:round;stroke-dasharray:326.7;stroke-dashoffset:326.7;transition:stroke-dashoffset 1.8s cubic-bezier(.2,.8,.2,1)}
+.mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.mid span{font:800 13px var(--f);letter-spacing:.2em;opacity:.85}.mid b{font:400 58px/1 var(--d);color:var(--yellow)}
+.left{flex:1;min-width:0}.left b{display:block;font:400 clamp(60px,20vw,84px)/.95 var(--d);color:#fff;animation:tick 2s ease-in-out infinite}
+@keyframes tick{50%{scale:1.04;transform-origin:left}}
+.left span{display:block;font:800 16px/1.3 var(--f)}
+.bar{height:14px;margin:10px 0 6px;background:#ffffff26;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--green);border-radius:99px;transition:width 1.8s cubic-bezier(.2,.8,.2,1)}
+.left small{font:700 14px var(--f);opacity:.85}
+.nx{display:flex;flex-direction:column;margin:0 0 12px;padding:12px 16px;background:var(--yellow);border:3px solid var(--ink);border-radius:18px;box-shadow:0 4px 0 var(--ink)}
+@media(max-width:380px){.ring{width:104px;height:104px}.mid b{font-size:46px}}
 /* sections */
 .sec h2{font:400 clamp(30px,8vw,42px)/1.05 var(--d);margin:34px 0 8px;letter-spacing:.01em}
 .lede{margin:0 0 14px;max-width:680px;color:var(--muted);font-size:16px}
@@ -123,17 +136,18 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 .filters button{flex:none;scroll-snap-align:start;min-height:44px;font:700 15px var(--f);color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:999px;padding:0 16px;cursor:pointer;white-space:nowrap}
 .filters button[aria-pressed=true]{background:var(--ink);color:#fff}
 .pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
-.pc{display:flex;flex-direction:column;background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:0 5px 0 var(--ink);overflow:hidden}
-.band{display:flex;justify-content:space-between;align-items:center;gap:4px 10px;flex-wrap:wrap;padding:10px 14px;border-bottom:3px solid var(--ink);background:var(--bg);font:800 13px/1.3 var(--f);letter-spacing:.07em;text-transform:uppercase}
+.pc{display:flex;flex-direction:column;background:var(--bg);border:3px solid var(--ink);border-radius:18px;box-shadow:0 5px 0 var(--ink);overflow:hidden}
+.band{display:flex;justify-content:space-between;align-items:center;gap:4px 10px;flex-wrap:wrap;padding:10px 14px;border-bottom:3px solid var(--ink);background:var(--bg2);font:800 14px/1.3 var(--f);letter-spacing:.07em;text-transform:uppercase}
 .bl{display:inline-flex;align-items:center;gap:7px}.band .due{font:700 14px/1.3 var(--f);letter-spacing:0;text-transform:none}
 .pc .in{display:flex;flex-direction:column;gap:10px;padding:14px 16px 16px;flex:1}
 .cat{font:700 12.5px/1.3 var(--f);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
 .pc h3{margin:0;font:800 clamp(21px,5.6vw,23px)/1.2 var(--f);letter-spacing:-.01em}
-.sofar{margin:0;padding:10px 12px;background:#f1f6fb;border-left:6px solid var(--ink);border-radius:6px;font-size:16px;line-height:1.45}
+.sofar{margin:0;padding:10px 12px;background:#ffffffb8;border-left:6px solid var(--ink);border-radius:6px;font-size:16px;line-height:1.45}
 .sofar b{display:block;margin-bottom:2px;font:800 12px var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .sofar ul{margin:6px 0 0;padding-left:18px;font-size:15px}.sofar li{margin:4px 0}
 .promise{margin:0;font-size:15px;line-height:1.5;color:var(--muted)}
 .promise b{color:var(--ink)}
+.pc .more{margin:0;border-top:2px dashed #101a3355;padding-top:4px}.more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:800 15px var(--f)}.more p{margin:4px 0 8px}.more .src{margin:4px 0}
 .src{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);font:700 14px var(--f);text-decoration:none}
 .src:hover{background:var(--yellow)}
 .src:after{content:"\2197";font-weight:800}
@@ -178,7 +192,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 </style></head><body>
 <main class="wrap">
 <h1 class="logo" id="logo" aria-label="Mayor Meter">Mayor Meter</h1>
-<p class="tag">Johannesburg’s mayor made promises. Mayor Meter tracks each one from day 1, so you can see whether he delivers.</p>
+<p class="tag">Is he delivering? Track every promise.</p>
 <div class="tools"><button class="btn share" id="share" type="button" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="#101a33" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg>Share</button><a class="btn play" href="games.html"><span aria-hidden="true">🎮</span> TAKE THE POLITICAL IQ TEST</a><div class="pop" id="pop" role="dialog" aria-label="Share Mayor Meter" hidden></div></div>
 <section class="hero" aria-label="Skyline of Johannesburg: Hillbrow Tower is Mayor Mashaba’s, flanked by the leaders of the four other coalition parties. Helen Zille watches from the sky">
 <div class="far"></div>
@@ -189,18 +203,17 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <div class="city" id="city"></div><div class="ground"></div>
 </section>
 <details class="how who-d"><summary>Who’s who on the skyline</summary><ul class="who" id="who"></ul></details>
-<section class="today" aria-live="polite"><div class="dn"><span>DAY</span><b id="dnum">1</b></div><div class="nx" id="nx"></div></section>
-<p class="term" id="term"></p>
+<section class="cd" aria-live="polite" aria-label="100-day countdown"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="52"/><circle class="arc" id="arc" cx="60" cy="60" r="52"/></svg><div class="mid"><span>DAY</span><b id="dnum">0</b></div></div><div class="left"><b id="dleft">0</b><span>days left to Day 100</span><div class="bar" aria-hidden="true"><i id="bfill"></i></div><small id="d100"></small></div></section>
+<div class="nx" id="nx"></div>
 <div id="seg"></div>
 <div id="stale"></div>
 <section class="sec" id="tracker-wrap">
 <h2>Promise tracker</h2>
-<p class="lede">Each card is something Mayor Mashaba said in public. A status changes only when a dated public source shows it.</p>
 <div class="filters" id="filters" role="group" aria-label="Filter promises by status"></div>
 <div class="pcards" id="pcards"></div>
 <div id="notpromised"></div>
 </section>
-<section class="sec"><h2>Latest headlines</h2><p class="lede">Pulled in automatically from Google News about the mayor and Johannesburg.</p><ul class="nl" id="news"><li>Loading headlines…</li></ul><p class="disc">Automatic and unverified. Mayor Meter has not checked or scored these. Statuses above change only with a dated public source.</p></section>
+<section class="sec"><h2>Latest headlines</h2><ul class="nl" id="news"><li>Loading headlines…</li></ul><p class="disc">Automatic and unverified.</p></section>
 <section class="sec"><h2>Daily log</h2><ol class="tl" id="log"></ol></section>
 <details class="how"><summary>How we score promises</summary><ul>
 <li><b>Waiting:</b> no step reported yet, or the promise is not due yet.</li>
@@ -284,22 +297,25 @@ const past=p=>p.due&&days(today,p.due)<0&&(p.status==='waiting'||p.status==='sta
 const key=p=>past(p)?'past':p.status;
 const cnt={};Object.keys(ST).forEach(k=>cnt[k]=T.promises.filter(p=>p.status===k).length);
 const nPast=T.promises.filter(past).length;
-$('#dnum').textContent=day;
 const nxt=T.promises.filter(p=>p.due&&p.status!=='delivered'&&p.status!=='missed'&&days(today,p.due)>=0).sort((a,b)=>a.due.localeCompare(b.due))[0];
-$('#nx').innerHTML=nxt?'<span class="k">Next deadline</span><strong>'+esc(nxt.headline)+'</strong><span class="w">'+fmtS(nxt.due)+' · '+rel(days(today,nxt.due))+'</span>':'<span class="k">Next deadline</span><strong>No dated deadlines left</strong>';
-const left=days(today,d100);
-$('#term').textContent='Day '+day+' of Mayor '+T.mayor+'’s term. Day 100 is '+fmtS(d100)+' '+d100.slice(0,4)+(left>0?' ('+left+' days to go).':'.');
+$('#nx').innerHTML=nxt?'<span class="k">Next deadline</span><strong>'+esc(nxt.headline)+'</strong><span class="w">'+fmtS(nxt.due)+' · '+rel(days(today,nxt.due))+'</span>':'';
+if(!nxt)$('#nx').hidden=true;
+const left=Math.max(0,days(today,d100)),pct=Math.min(1,day/100);
+$('#d100').textContent='Day 100 · '+fmtS(d100)+' '+d100.slice(0,4);
+(()=>{const dn=$('#dnum'),dl=$('#dleft'),reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ const set=t=>{dn.textContent=Math.round(day*t);dl.textContent=Math.round(left*t)};
+ if(reduce){set(1)}else{let t0;const st=ts=>{t0=t0||ts;const t=Math.min(1,(ts-t0)/1800),e=1-Math.pow(1-t,3);set(e);if(t<1)requestAnimationFrame(st)};requestAnimationFrame(st)}
+ setTimeout(()=>{$('#arc').style.strokeDashoffset=326.7*(1-pct);$('#bfill').style.width=(pct*100)+'%'},60)})();
 const tot=T.promises.length;
-$('#seg').innerHTML='<div class="seg" role="img" aria-label="'+tot+' promises: '+Object.keys(ST).map(k=>cnt[k]+' '+ST[k].label.toLowerCase()).join(', ')+'">'+Object.keys(ST).filter(k=>cnt[k]).map(k=>'<span class="s-'+k+'" style="flex:'+cnt[k]+';background:var(--bg)">'+cnt[k]+'</span>').join('')+'</div><ul class="leg">'+Object.keys(ST).map(k=>'<li><i class="s-'+k+'"></i>'+esc(ST[k].label)+' '+cnt[k]+'</li>').join('')+(nPast?'<li><i class="s-past"></i>Past due '+nPast+'</li>':'')+'</ul><p class="chk">'+tot+' promises. Promises and log last checked '+fmt(T.checked||T.updated)+'. The day count, deadlines and headlines update by themselves.</p>';
+$('#seg').innerHTML='<div class="seg" role="img" aria-label="'+tot+' promises: '+Object.keys(ST).map(k=>cnt[k]+' '+ST[k].label.toLowerCase()).join(', ')+'">'+Object.keys(ST).filter(k=>cnt[k]).map(k=>'<span class="s-'+k+'" style="flex:'+cnt[k]+';background:var(--bg)">'+cnt[k]+'</span>').join('')+'</div><ul class="leg">'+Object.keys(ST).map(k=>'<li><i class="s-'+k+'"></i>'+esc(ST[k].label)+' '+cnt[k]+'</li>').join('')+(nPast?'<li><i class="s-past"></i>Past due '+nPast+'</li>':'')+'</ul>';
 const age=days(T.checked||T.updated,today);
 if(age>=2)$('#stale').innerHTML='<p class="warn">Heads up: the promises and log were last checked '+age+' days ago, so a status below may be out of date. The day count, deadlines and headlines are still live.</p>';
 let f='all';
 const rank=p=>p.status==='delivered'||p.status==='missed'?3:past(p)?0:p.due?1:2;
 function card(p){const k=key(p),lab=k==='past'?'Past due':ST[k].label;
- const due=p.due?(past(p)?'Was due '+fmtS(p.due)+' · '+rel(days(today,p.due)):'Due '+fmtS(p.due)+' · '+rel(days(today,p.due))):'No date given';
- const ev=p.evidence&&p.evidence.length?'<ul>'+p.evidence.map(e=>'<li><b>'+fmtS(e.date)+':</b> '+esc(e.text)+'<br>'+src(e.source)+'</li>').join('')+'</ul>':'';
- const sf=past(p)?'Deadline passed and no delivery has been reported yet. '+esc(p.sofar):esc(p.sofar);
- return '<article class="pc s-'+k+'"><div class="band"><span class="bl">'+ICON[k]+esc(lab)+'</span><span class="due">'+esc(due)+'</span></div><div class="in"><span class="cat">'+esc(p.category)+'</span><h3>'+esc(p.headline)+'</h3><p class="sofar"><b>So far</b>'+sf+ev+'</p><p class="promise"><b>The promise:</b> '+esc(p.text)+'</p><div class="row">First reported '+fmt(p.reported)+' '+src(p.source)+'</div></div></article>'}
+ const due=p.due?(past(p)?'Was due '+fmtS(p.due):fmtS(p.due)+' · '+rel(days(today,p.due))):'No date';
+ const ev=p.evidence&&p.evidence.length?'<ul>'+p.evidence.map(e=>'<li><b>'+fmtS(e.date)+':</b> '+esc(e.text)+'</li>').join('')+'</ul>':'';
+ return '<article class="pc s-'+k+'"><div class="band"><span class="bl">'+ICON[k]+esc(lab)+'</span><span class="due">'+esc(due)+'</span></div><div class="in"><h3>'+esc(p.headline)+'</h3><p class="sofar">'+esc(p.sofar)+'</p><details class="more"><summary>Details</summary><p><b>Promise:</b> '+esc(p.text)+'</p>'+ev+'<p>First reported '+fmt(p.reported)+'</p>'+src(p.source)+'</details></div></article>'}
 function draw(){const opts=['all',...Object.keys(ST)];if(nPast)opts.push('past');
  filt.innerHTML=opts.map(k=>'<button type="button" data-k="'+k+'" aria-pressed="'+(f===k)+'">'+(k==='all'?'All ('+tot+')':k==='past'?'Past due ('+nPast+')':esc(ST[k].label)+' ('+cnt[k]+')')+'</button>').join('');
  const list=T.promises.filter(p=>f==='all'||(f==='past'?past(p):p.status===f)).sort((a,b)=>rank(a)-rank(b)||(a.due||'9').localeCompare(b.due||'9'));
@@ -307,11 +323,11 @@ function draw(){const opts=['all',...Object.keys(ST)];if(nPast)opts.push('past')
  filt.querySelectorAll('button').forEach(b=>b.onclick=()=>{f=b.dataset.k;draw();filt.querySelector('[data-k="'+f+'"]').focus()})}
 draw();
 const rows=[...T.log].sort((a,b)=>b.date.localeCompare(a.date)).map(e=>'<li><div class="en"><div class="eh"><b>Day '+(days(T.termStart,e.date)+1)+'</b><span>'+fmtS(e.date)+' '+e.date.slice(0,4)+'</span></div><p>'+esc(e.summary)+'</p>'+(e.items&&e.items.length?'<ul>'+e.items.map(i=>'<li>'+esc(i.text)+'<br>'+src(i.source)+'</li>').join('')+'</ul>':'')+'</div></li>');
-if(!T.log.some(e=>e.date===today))rows.unshift('<li class="auto"><div class="en"><div class="eh"><b>Day '+day+'</b><span>'+fmtS(today)+' '+today.slice(0,4)+'</span><em>Today</em></div><p>No curated entry for today yet. Check the latest headlines above. A promise changes status only when a dated public source shows it.</p></div></li>');
+if(!T.log.some(e=>e.date===today))rows.unshift('<li class="auto"><div class="en"><div class="eh"><b>Day '+day+'</b><span>'+fmtS(today)+' '+today.slice(0,4)+'</span><em>Today</em></div><p>No update yet today.</p></div></li>');
 log.innerHTML=rows.join('');
 np.innerHTML=(T.notPromised||[]).length?'<div class="notp"><b>What he declined to promise:</b> '+T.notPromised.map(n=>esc(n.text)+'<br>'+src(n.source)).join('<br>')+'</div>':'';
 const nl=$('#news'),ago=iso=>{const m=Math.round((Date.now()-Date.parse(iso))/6e4);return m<60?Math.max(m,1)+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
 fetch('api/news').then(r=>r.ok?r.json():Promise.reject()).then(d=>{const it=(d.items||[]).filter(i=>/^https:\/\//.test(i.link));
- nl.innerHTML=it.length?it.map(i=>'<li><a href="'+esc(i.link)+'" target="_blank" rel="noopener noreferrer">'+esc(i.title)+'</a><small>'+esc(i.source||'News')+(i.date?' · '+ago(i.date):'')+'</small></li>').join(''):'<li>No headlines found for the last 14 days.</li>'}).catch(()=>{nl.innerHTML='<li>Headlines are unavailable right now. They load automatically when the site is online.</li>'});
+ nl.innerHTML=it.length?it.map(i=>'<li><a href="'+esc(i.link)+'" target="_blank" rel="noopener noreferrer">'+esc(i.title)+'</a><small>'+esc(i.source||'News')+(i.date?' · '+ago(i.date):'')+'</small></li>').join(''):'<li>No headlines found for the last 14 days.</li>'}).catch(()=>{nl.innerHTML='<li>Headlines unavailable right now.</li>'});
 })();
 </script></body></html>
