@@ -261,6 +261,19 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-11-30",
+   "summary": "Mayoral committee unveiled. Deputy Mayor Thapelo Radebe (ANC) takes Finance. The 100-day plan is due Friday.",
+   "items": [
+    {
+     "text": "Seven MMCs sworn in across ActionSA, ANC, EFF, MK and IFP.",
+     "source": {
+      "title": "Daily Maverick — Mashaba hands Joburg’s purse strings to ANC as coalition executive takes shape (30 Nov 2026)",
+      "url": "https://www.dailymaverick.co.za/article/2026-11-30-mashaba-hands-joburgs-purse-strings-to-anc-as-coalition-executive-takes-shape/"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "summary": "Tracker launched with 13 promises. Nothing has come due yet. The first test is the 100-day action plan, promised for Friday 4 December.",
    "items": [
@@ -320,7 +333,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-02",
+ "checked": "2026-12-04",
  "coalition": [
   {
    "key": "herman-mashaba",
@@ -333,12 +346,12 @@ window.TRACKER={
   },
   {
    "key": "tapelo-radebe",
-   "name": "Tapelo Radebe",
+   "name": "Thapelo Radebe",
    "plate": "Radebe",
    "party": "ANC",
-   "role": "Deputy Mayor",
+   "role": "Deputy Mayor and Finance MMC",
    "h": 232,
-   "check": true
+   "check": false
   },
   {
    "key": "eff-johannesburg",
@@ -351,10 +364,10 @@ window.TRACKER={
   },
   {
    "key": "mk-johannesburg",
-   "name": "",
-   "plate": "MK rep",
+   "name": "Bongani Baloyi",
+   "plate": "Baloyi",
    "party": "MK",
-   "role": "MK Party representative in Johannesburg",
+   "role": "MK Party leader in Johannesburg",
    "h": 170,
    "check": true
   },
