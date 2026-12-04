@@ -131,10 +131,13 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 
 .tag{margin:12px auto 10px;text-align:center;font:800 clamp(20px,5.8vw,28px)/1.25 var(--f);letter-spacing:-.01em;color:var(--ink)}
 .head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
-.head h2{margin:0;font:400 clamp(32px,9vw,44px)/1 var(--d);letter-spacing:.01em}
+.head h2{margin:0;white-space:nowrap;font:400 clamp(24px,7vw,40px)/1 var(--d);letter-spacing:.01em}
 .btn.share{min-height:44px;padding:4px 12px;font-size:14px;border-radius:12px;box-shadow:0 3px 0 var(--ink);flex:none}
 .head .pop{left:auto;right:0;transform:none}
 .play{display:flex;margin:26px auto 0;max-width:420px;width:100%}
+.cd{flex-wrap:wrap}.cdl{flex:0 0 100%;margin:-2px 0 -2px;font:800 14px/1.2 var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);text-align:center}
+.ph{margin:14px 2px 0;font:800 15px/1.3 var(--f);letter-spacing:.04em;text-transform:uppercase;color:var(--ink);white-space:nowrap}
+.ph+#seg .seg{margin-top:6px}
 /* sections */
 .sec h2{font:400 clamp(30px,8vw,42px)/1.05 var(--d);margin:34px 0 8px;letter-spacing:.01em}
 .lede{margin:0 0 14px;max-width:680px;color:var(--muted);font-size:16px}
@@ -211,8 +214,9 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <div class="city" id="city"></div><div class="ground"></div>
 </section>
 <details class="how who-d"><summary>See who’s who on the skyline</summary><ul class="who" id="who"></ul></details>
-<section class="cd" aria-live="polite" aria-label="100-day countdown"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="52"/><circle class="arc" id="arc" cx="60" cy="60" r="52"/></svg><div class="mid"><span>DAY</span><b id="dnum">0</b></div></div><div class="left"><b id="dleft">0</b><span>days left to Day 100</span><div class="bar" aria-hidden="true"><i id="bfill"></i></div><small id="d100"></small></div></section>
+<section class="cd" aria-live="polite" aria-label="100-day countdown"><div class="cdl">Herman’s first 100 days</div><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="52"/><circle class="arc" id="arc" cx="60" cy="60" r="52"/></svg><div class="mid"><span>DAY</span><b id="dnum">0</b></div></div><div class="left"><b id="dleft">0</b><span>days left to Day 100</span><div class="bar" aria-hidden="true"><i id="bfill"></i></div><small id="d100"></small></div></section>
 <div class="nx" id="nx"></div>
+<p class="ph">Promises are colour coded</p>
 <div id="seg"></div>
 <div id="stale"></div>
 <section class="sec" id="tracker-wrap">
