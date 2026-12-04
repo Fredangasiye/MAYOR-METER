@@ -78,7 +78,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 
 .medal{position:absolute;left:50%;bottom:calc(100% + 10px);width:var(--ms);height:var(--ms);margin-left:calc(var(--ms)/-2);border:3px solid #fff;border-radius:50%;background:#cfe9f7 center 22%/cover;box-shadow:0 0 0 3px var(--ink),0 6px 0 3px #101a3338;z-index:2;animation:bob 3.4s ease-in-out infinite alternate;animation-delay:calc(var(--k)*-.6s)}
 @keyframes bob{to{translate:0 -5px}}
-.hill .medal{bottom:calc(100% + var(--w)*2.06 + 8px);animation:none}
+.hill .medal{bottom:calc(100% - var(--ms) - 4px);animation:none}
 .plate{position:absolute;left:50%;bottom:10px;width:calc(100% + 8px);transform:translateX(-50%);background:#fff;border:3px solid var(--ink);border-radius:10px;padding:4px 2px 3px;text-align:center;box-shadow:0 3px 0 #101a3340;z-index:2;font-size:clamp(10.5px,3.1cqw,14px);line-height:1.15}
 .plate .nm{display:block;font-weight:800;white-space:nowrap}
 .plate .pt{display:inline-block;margin-top:3px;padding:1px 6px;border-radius:99px;background:var(--ink);color:#fff;font:700 .86em/1.25 var(--f)}
@@ -128,6 +128,13 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 .left small{font:700 14px var(--f);opacity:.85}
 .nx{display:flex;flex-direction:column;margin:0 0 12px;padding:12px 16px;background:var(--yellow);border:3px solid var(--ink);border-radius:18px;box-shadow:0 4px 0 var(--ink)}
 @media(max-width:380px){.ring{width:104px;height:104px}.mid b{font-size:46px}}
+
+.tag{margin:12px auto 10px;text-align:center;font:800 clamp(20px,5.8vw,28px)/1.25 var(--f);letter-spacing:-.01em;color:var(--ink)}
+.head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
+.head h2{margin:0;font:400 clamp(32px,9vw,44px)/1 var(--d);letter-spacing:.01em}
+.btn.share{min-height:44px;padding:4px 12px;font-size:14px;border-radius:12px;box-shadow:0 3px 0 var(--ink);flex:none}
+.head .pop{left:auto;right:0;transform:none}
+.play{display:flex;margin:26px auto 0;max-width:420px;width:100%}
 /* sections */
 .sec h2{font:400 clamp(30px,8vw,42px)/1.05 var(--d);margin:34px 0 8px;letter-spacing:.01em}
 .lede{margin:0 0 14px;max-width:680px;color:var(--muted);font-size:16px}
@@ -193,7 +200,8 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <main class="wrap">
 <h1 class="logo" id="logo" aria-label="Mayor Meter">Mayor Meter</h1>
 <p class="tag">Is he delivering? Track every promise.</p>
-<div class="tools"><button class="btn share" id="share" type="button" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="#101a33" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg>Share</button><a class="btn play" href="games.html"><span aria-hidden="true">🎮</span> TAKE THE POLITICAL IQ TEST</a><div class="pop" id="pop" role="dialog" aria-label="Share Mayor Meter" hidden></div></div>
+<div class="head"><h2>Promise tracker</h2><button class="btn share" id="share" type="button" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="#101a33" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg>Share</button><div class="pop" id="pop" role="dialog" aria-label="Share Mayor Meter" hidden></div></div>
+
 <section class="hero" aria-label="Skyline of Johannesburg: Hillbrow Tower is Mayor Mashaba’s, flanked by the leaders of the four other coalition parties. Helen Zille watches from the sky">
 <div class="far"></div>
 <div class="cloud" style="--t:46px;--s:95s;--dl:-30s;--z:1.3"></div><div class="cloud" style="--t:120px;--s:130s;--dl:-95s;--z:.9"></div><div class="cloud" style="--t:200px;--s:110s;--dl:-60s;--z:1.6"></div><div class="cloud" style="--t:90px;--s:150s;--dl:-120s;--z:1.1"></div><div class="cloud" style="--t:260px;--s:140s;--dl:-20s;--z:1.2"></div><div class="cloud" style="--t:30px;--s:170s;--dl:-140s;--z:.8"></div><div class="cloud" style="--t:160px;--s:100s;--dl:-80s;--z:1.4"></div>
@@ -208,7 +216,6 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <div id="seg"></div>
 <div id="stale"></div>
 <section class="sec" id="tracker-wrap">
-<h2>Promise tracker</h2>
 <div class="filters" id="filters" role="group" aria-label="Filter promises by status"></div>
 <div class="pcards" id="pcards"></div>
 <div id="notpromised"></div>
@@ -230,6 +237,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <p class="src">Sources: <a href="https://www.sabcnews.com/sabcnews/herman-mashaba-elected-mayor-of-johannesburg/" target="_blank" rel="noopener noreferrer">SABC News</a>, <a href="https://www.enca.com/news-top-stories/mashaba-back-joburg-mayor" target="_blank" rel="noopener noreferrer">eNCA</a>, <a href="https://businesstech.co.za/news/government/885687/herman-mashaba-defeats-helen-zille-to-be-elected-mayor-of-johannesburg/" target="_blank" rel="noopener noreferrer">BusinessTech</a></p>
 </section></details>
 <p class="note">Mayor Meter is an independent project. Seat counts and the council vote are as reported by SABC News, eNCA and BusinessTech. Skyline photos are added by the site owner.</p>
+<a class="btn play" href="games.html" href="games.html"><span aria-hidden="true">🎮</span> TAKE THE POLITICAL IQ TEST</a>
 <footer class="credit">An Angasisye Innovation</footer>
 <noscript><p class="note">This page needs JavaScript to draw the skyline and the tracker.</p></noscript>
 </main>

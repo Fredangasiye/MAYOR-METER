@@ -341,7 +341,7 @@ window.TRACKER={
    "plate": "Mashaba",
    "party": "ActionSA",
    "role": "Executive Mayor",
-   "h": 250,
+   "h": 310,
    "check": false
   },
   {
@@ -350,7 +350,7 @@ window.TRACKER={
    "plate": "Radebe",
    "party": "ANC",
    "role": "Deputy Mayor and Finance MMC",
-   "h": 232,
+   "h": 225,
    "check": false
   },
   {
@@ -359,7 +359,7 @@ window.TRACKER={
    "plate": "Mofokeng",
    "party": "EFF",
    "role": "EFF leader in Johannesburg",
-   "h": 200,
+   "h": 195,
    "check": true
   },
   {
@@ -368,7 +368,7 @@ window.TRACKER={
    "plate": "Baloyi",
    "party": "MK",
    "role": "MK Party leader in Johannesburg",
-   "h": 170,
+   "h": 165,
    "check": true
   },
   {
@@ -377,7 +377,7 @@ window.TRACKER={
    "plate": "Mabaso",
    "party": "IFP",
    "role": "IFP leader in Johannesburg",
-   "h": 146,
+   "h": 140,
    "check": true
   }
  ],
