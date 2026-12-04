@@ -3,7 +3,7 @@ window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
  "termStart": "2026-11-27",
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "statuses": {
   "waiting": {
    "label": "Waiting",
@@ -34,10 +34,19 @@ window.TRACKER={
    },
    "due": "2026-12-04",
    "status": "waiting",
-   "note": "The plan is due on Friday 4 December 2026.",
-   "evidence": [],
+   "note": "The plan was due on Friday 4 December 2026. The mayor’s office has since pointed to a Monday announcement.",
+   "evidence": [
+    {
+     "date": "2026-12-04",
+     "text": "The mayor’s office confirmed that he would formally announce the full 100-day plan in the council chambers on Monday afternoon (7 December), after the 4 December date.",
+     "source": {
+      "title": "The Citizen — Mashaba’s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
+      "url": "https://www.citizen.co.za/news/mashaba-confirms-he-wants-facilities-for-home-affairs-to-deal-with-undocumented-foreigners/"
+     }
+    }
+   ],
    "headline": "Publish a 100-day action plan",
-   "sofar": "Not published yet."
+   "sofar": "Announcement now expected Monday 7 December."
   },
   {
    "id": "p02",
@@ -213,9 +222,18 @@ window.TRACKER={
    "due": null,
    "status": "waiting",
    "note": "No date given.",
-   "evidence": [],
+   "evidence": [
+    {
+     "date": "2026-12-04",
+     "text": "He said the city will begin an audit of every RDP house to find hijacked or unlawfully occupied properties. No start has been reported.",
+     "source": {
+      "title": "The Citizen — Mashaba’s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
+      "url": "https://www.citizen.co.za/news/mashaba-confirms-he-wants-facilities-for-home-affairs-to-deal-with-undocumented-foreigners/"
+     }
+    }
+   ],
    "headline": "Audit RDP homes",
-   "sofar": "No date given. Nothing reported yet."
+   "sofar": "Pledged again 4 December. Not started yet."
   },
   {
    "id": "p12",
@@ -243,11 +261,20 @@ window.TRACKER={
     "url": "https://mg.co.za/politics/2026-11-26-mashaba-s-blueprint-for-a-new-joburg/"
    },
    "due": "2027-03-06",
-   "status": "waiting",
+   "status": "started",
    "note": "Immigration is mainly a national government function, so this tracker logs the specific steps the City itself takes.",
-   "evidence": [],
+   "evidence": [
+    {
+     "date": "2026-12-03",
+     "text": "A joint metro police and SAPS operation in Roodepoort targeted illegal mining, undocumented migrants and by-law offenders. Undocumented migrants were arrested; no number was disclosed.",
+     "source": {
+      "title": "Head Topics, summarising The Star — Arrests made during Operation Fix Joburg crackdown in Roodepoort (4 Dec 2026)",
+      "url": "https://za.headtopics.com/news/arrests-made-during-operation-fix-joburg-crackdown-in-90443003"
+     }
+    }
+   ],
    "headline": "Step up immigration enforcement",
-   "sofar": "No City steps reported yet."
+   "sofar": "Police operation held 3 December. Arrest numbers undisclosed."
   }
  ],
  "notPromised": [
@@ -261,14 +288,61 @@ window.TRACKER={
  ],
  "log": [
   {
-   "date": "2026-11-30",
-   "summary": "Mayoral committee unveiled. Deputy Mayor Thapelo Radebe (ANC) takes Finance. The 100-day plan is due Friday.",
+   "date": "2026-12-04",
+   "summary": "The 100-day plan is now expected on Monday 7 December. Coalition tension was also reported over how cabinet posts were shared out.",
    "items": [
     {
-     "text": "Seven MMCs sworn in across ActionSA, ANC, EFF, MK and IFP.",
+     "text": "The mayor’s office said he will announce the full 100-day plan in the council chambers on Monday afternoon.",
      "source": {
-      "title": "Daily Maverick — Mashaba hands Joburg’s purse strings to ANC as coalition executive takes shape (30 Nov 2026)",
-      "url": "https://www.dailymaverick.co.za/article/2026-11-30-mashaba-hands-joburgs-purse-strings-to-anc-as-coalition-executive-takes-shape/"
+      "title": "The Citizen — Mashaba’s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
+      "url": "https://www.citizen.co.za/news/mashaba-confirms-he-wants-facilities-for-home-affairs-to-deal-with-undocumented-foreigners/"
+     }
+    },
+    {
+     "text": "He said the city will provide facilities for Home Affairs to process undocumented people for deportation, and will audit every RDP house.",
+     "source": {
+      "title": "The Citizen — Mashaba’s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
+      "url": "https://www.citizen.co.za/news/mashaba-confirms-he-wants-facilities-for-home-affairs-to-deal-with-undocumented-foreigners/"
+     }
+    },
+    {
+     "text": "The Patriotic Alliance says it was sidelined, and the MK Party reportedly threatened to leave the coalition.",
+     "source": {
+      "title": "Mail & Guardian — Mashaba’s tough balancing act (4 Dec 2026)",
+      "url": "https://mg.co.za/politics/2026-12-03-mashaba-s-tough-balancing-act/"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "summary": "Mashaba led a joint police operation against illegal mining, undocumented migrants and by-law offences. Officials did not say how many people were arrested.",
+   "items": [
+    {
+     "text": "The Operation Fix Joburg crackdown in Roodepoort involved metro police and SAPS; undocumented migrants were arrested.",
+     "source": {
+      "title": "Head Topics, summarising The Star — Arrests made during Operation Fix Joburg crackdown in Roodepoort (4 Dec 2026)",
+      "url": "https://za.headtopics.com/news/arrests-made-during-operation-fix-joburg-crackdown-in-90443003"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "summary": "The mayor convened a three-day meeting to shape the 100-day plan, while the ANC objected to his departmental changes.",
+   "items": [
+    {
+     "text": "The meeting with the mayoral committee and senior officials covers water, electricity, infrastructure, waste, finances and crime; the plan was said to be due Monday.",
+     "source": {
+      "title": "Bulletin — Mashaba convenes three-day meeting to develop plan to turn around Johannesburg (2 Dec 2026)",
+      "url": "https://bulletin.co.za/mashaba-convenes-three-day-meeting-to-develop-plan-to-turn-around-johannesburg/"
+     }
+    },
+    {
+     "text": "The ANC said agreements were disregarded but that it remains committed to the coalition; ActionSA defended the announcement.",
+     "source": {
+      "title": "The Star — Divisions emerge within Mashaba’s coalition government just days after taking office (2 Dec 2026)",
+      "url": "https://iol.co.za/the-star/city-watch/2026-12-02-divisions-emerge-within-mashabas-coalition-government-just-days-after-taking-office/"
      }
     }
    ]
@@ -282,6 +356,26 @@ window.TRACKER={
      "source": {
       "title": "Daily Maverick — Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
       "url": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/"
+     }
+    },
+    {
+     "text": "Three ANC MMCs were sworn in, completing the 10-member mayoral committee.",
+     "source": {
+      "title": "IOL — Mashaba fills Johannesburg’s final three MMC posts, swears in ANC councillors (1 Dec 2026)",
+      "url": "https://iol.co.za/news/politics/2026-12-01-mashaba-fills-johannesburgs-final-three-mmc-posts-swears-in-anc-councillors/"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "summary": "Mayoral committee unveiled. Deputy Mayor Thapelo Radebe (ANC) takes Finance. The 100-day plan is due Friday.",
+   "items": [
+    {
+     "text": "Seven MMCs sworn in across ActionSA, ANC, EFF, MK and IFP.",
+     "source": {
+      "title": "Daily Maverick — Mashaba hands Joburg’s purse strings to ANC as coalition executive takes shape (30 Nov 2026)",
+      "url": "https://www.dailymaverick.co.za/article/2026-11-30-mashaba-hands-joburgs-purse-strings-to-anc-as-coalition-executive-takes-shape/"
      }
     }
    ]
