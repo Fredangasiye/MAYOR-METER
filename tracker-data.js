@@ -3,7 +3,7 @@ window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
  "termStart": "2026-11-27",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "statuses": {
   "waiting": {
    "label": "Waiting",
@@ -288,6 +288,19 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-05",
+   "summary": "The MK Party denied reports that it would leave its coalition arrangements with the ANC and ActionSA in Gauteng.",
+   "items": [
+    {
+     "text": "MK spokesperson Sifiso Mahlangu said the party is comfortable with its coalition arrangements with the ANC and ActionSA.",
+     "source": {
+      "title": "The Citizen — In case you missed it: Mashaba fumes over JMPD’s death (5 Dec 2026)",
+      "url": "https://www.citizen.co.za/news/in-case-you-missed-it-mashaba-fumes-over-jmpds-death-r650m-disability-delays-in-tvets-ramaphosa-wants-union-buildings-name-change/"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "summary": "The 100-day plan is now expected on Monday 7 December. Coalition tension was also reported over how cabinet posts were shared out.",
    "items": [
@@ -427,7 +440,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "coalition": [
   {
    "key": "herman-mashaba",
@@ -461,18 +474,18 @@ window.TRACKER={
    "name": "Bongani Baloyi",
    "plate": "Baloyi",
    "party": "MK",
-   "role": "MK Party leader in Johannesburg",
+   "role": "MMC for Water and Sanitation",
    "h": 165,
-   "check": true
+   "check": false
   },
   {
    "key": "ifp-johannesburg",
    "name": "Mlungisi Mabaso",
    "plate": "Mabaso",
    "party": "IFP",
-   "role": "IFP leader in Johannesburg",
+   "role": "MMC for Community Development",
    "h": 140,
-   "check": true
+   "check": false
   }
  ],
  "opposition": {
