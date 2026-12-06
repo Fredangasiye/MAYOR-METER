@@ -440,7 +440,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-05",
+ "checked": "2026-12-06",
  "coalition": [
   {
    "key": "herman-mashaba",
