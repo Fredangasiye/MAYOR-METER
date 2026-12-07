@@ -3,7 +3,7 @@ window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
  "termStart": "2026-11-27",
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "statuses": {
   "waiting": {
    "label": "Waiting",
@@ -33,9 +33,17 @@ window.TRACKER={
     "url": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/"
    },
    "due": "2026-12-04",
-   "status": "waiting",
-   "note": "The plan was due on Friday 4 December 2026. The mayor’s office has since pointed to a Monday announcement.",
+   "status": "delivered",
+   "note": "Due on Friday 4 December 2026; announced on Monday 7 December. This marks the plan as published, not its contents as done.",
    "evidence": [
+    {
+     "date": "2026-12-07",
+     "text": "He announced the 100-day action plan on 7 December, three days after the 4 December date.",
+     "source": {
+      "title": "Mail & Guardian — Water, electricity and infrastructure top Mashaba’s 100-day plan for Joburg (7 Dec 2026)",
+      "url": "https://mg.co.za/news/south-africa/2026-12-07-water-electricity-and-infrastructure-top-mashaba-s-100-day-plan-for-joburg/"
+     }
+    },
     {
      "date": "2026-12-04",
      "text": "The mayor’s office confirmed that he would formally announce the full 100-day plan in the council chambers on Monday afternoon (7 December), after the 4 December date.",
@@ -46,7 +54,7 @@ window.TRACKER={
     }
    ],
    "headline": "Publish a 100-day action plan",
-   "sofar": "Announcement now expected Monday 7 December."
+   "sofar": "Plan announced 7 December, three days late."
   },
   {
    "id": "p02",
@@ -62,6 +70,14 @@ window.TRACKER={
    "note": "Site visits only so far. Results will be logged here as they are reported.",
    "evidence": [
     {
+     "date": "2026-12-07",
+     "text": "The 100-day plan commits to a Water Crisis Action Plan within 100 days, aiming to stabilise water supply within two years. No restored supply was reported.",
+     "source": {
+      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
+     }
+    },
+    {
      "date": "2026-11-29",
      "text": "He assessed the city’s water and electricity crises and inner-city conditions on visits during his first weekend in office. No restoration results have been reported yet.",
      "source": {
@@ -71,7 +87,7 @@ window.TRACKER={
     }
    ],
    "headline": "Lead the water crisis plan himself",
-   "sofar": "Site visits only. No results reported yet."
+   "sofar": "Water Crisis Action Plan promised within 100 days."
   },
   {
    "id": "p03",
@@ -87,6 +103,14 @@ window.TRACKER={
    "note": "Site visits only so far. Results will be logged here as they are reported.",
    "evidence": [
     {
+     "date": "2026-12-07",
+     "text": "The 100-day plan commits to a Water Crisis Action Plan within 100 days, aiming to stabilise water supply within two years. No restored supply was reported.",
+     "source": {
+      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
+     }
+    },
+    {
      "date": "2026-11-29",
      "text": "He assessed the city’s water and electricity crises and inner-city conditions on visits during his first weekend in office. No restoration results have been reported yet.",
      "source": {
@@ -96,7 +120,7 @@ window.TRACKER={
     }
    ],
    "headline": "Fix water and power outages first",
-   "sofar": "Site visits only. No restored supply reported yet."
+   "sofar": "Water plan promised within 100 days. No restored supply reported."
   },
   {
    "id": "p04",
@@ -110,9 +134,18 @@ window.TRACKER={
    "due": "2027-03-06",
    "status": "waiting",
    "note": "Due by Day 100.",
-   "evidence": [],
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "text": "The plan promises a council report within 100 days identifying derelict and hijacked buildings and the process for returning them to use. No building has been released.",
+     "source": {
+      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
+     }
+    }
+   ],
    "headline": "Put hijacked buildings up for bids",
-   "sofar": "No buildings on the market yet."
+   "sofar": "Council report on hijacked buildings promised. None released yet."
   },
   {
    "id": "p05",
@@ -125,10 +158,19 @@ window.TRACKER={
    },
    "due": null,
    "status": "waiting",
-   "note": "He assessed inner-city conditions on 28–29 November; the plan has not been formally revived yet.",
-   "evidence": [],
+   "note": "He assessed inner-city conditions on 28–29 November and pledged the revival again on 7 December.",
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "text": "The 100-day plan says the city will revive the Inner-City Rejuvenation Programme from his first term.",
+     "source": {
+      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
+     }
+    }
+   ],
    "headline": "Revive the Inner-City Rejuvenation Plan",
-   "sofar": "Inner-city conditions assessed. Plan not revived yet."
+   "sofar": "Revival pledged in 100-day plan. Not yet launched."
   },
   {
    "id": "p06",
@@ -142,9 +184,18 @@ window.TRACKER={
    "due": "2027-02-24",
    "status": "waiting",
    "note": "Due by Day 90.",
-   "evidence": [],
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "text": "The 100-day plan says a skills audit of senior and middle management will be initiated within 100 days. The earlier pledge was 90 days.",
+     "source": {
+      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
+     }
+    }
+   ],
    "headline": "Audit staff skills, starting at the top",
-   "sofar": "No audit reported yet."
+   "sofar": "Audit now promised to start within 100 days."
   },
   {
    "id": "p07",
@@ -174,9 +225,18 @@ window.TRACKER={
    "due": "2027-02-28",
    "status": "waiting",
    "note": "Linked to the February adjustment budget.",
-   "evidence": [],
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "text": "The 100-day plan promises to initiate annual recruitment to increase metro police numbers. It gives no figure.",
+     "source": {
+      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
+     }
+    }
+   ],
    "headline": "Budget for 500 more police officers",
-   "sofar": "Waiting on the February adjustment budget."
+   "sofar": "Annual police recruitment pledged. No number given."
   },
   {
    "id": "p09",
@@ -190,9 +250,18 @@ window.TRACKER={
    "due": "2027-03-06",
    "status": "waiting",
    "note": "Due by Day 100.",
-   "evidence": [],
+   "evidence": [
+    {
+     "date": "2026-12-07",
+     "text": "The plan promises an institutional review within 100 days, with municipal entities to be brought into the administration as business units. No report has gone to council.",
+     "source": {
+      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
+     }
+    }
+   ],
    "headline": "Report on scrapping city entities",
-   "sofar": "No report to council yet."
+   "sofar": "Review of city entities promised. No council report yet."
   },
   {
    "id": "p10",
@@ -265,6 +334,14 @@ window.TRACKER={
    "note": "Immigration is mainly a national government function, so this tracker logs the specific steps the City itself takes.",
    "evidence": [
     {
+     "date": "2026-12-07",
+     "text": "The plan promises agreements with SAPS, Home Affairs and Justice within 100 days so metro police can check documents, plus city-funded deportation processing facilities.",
+     "source": {
+      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
+     }
+    },
+    {
      "date": "2026-12-03",
      "text": "A joint metro police and SAPS operation in Roodepoort targeted illegal mining, undocumented migrants and by-law offenders. Undocumented migrants were arrested; no number was disclosed.",
      "source": {
@@ -274,7 +351,7 @@ window.TRACKER={
     }
    ],
    "headline": "Step up immigration enforcement",
-   "sofar": "Police operation held 3 December. Arrest numbers undisclosed."
+   "sofar": "Police operation held 3 December. Formal agreements still pending."
   }
  ],
  "notPromised": [
@@ -287,6 +364,33 @@ window.TRACKER={
   }
  ],
  "log": [
+  {
+   "date": "2026-12-07",
+   "summary": "Mashaba announced his 100-day action plan, three days after the promised date. Most of its commitments are still plans, with the 100 days running to 17 March 2027.",
+   "items": [
+    {
+     "text": "Water, electricity and infrastructure lead the plan, which includes a Water Crisis Action Plan within 100 days.",
+     "source": {
+      "title": "Mail & Guardian — Water, electricity and infrastructure top Mashaba’s 100-day plan for Joburg (7 Dec 2026)",
+      "url": "https://mg.co.za/news/south-africa/2026-12-07-water-electricity-and-infrastructure-top-mashaba-s-100-day-plan-for-joburg/"
+     }
+    },
+    {
+     "text": "It also promises a hijacked-buildings report, a management skills audit, a review of city entities and more metro police recruitment, without a number of officers.",
+     "source": {
+      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
+     }
+    },
+    {
+     "text": "The Citizen reports the city owes creditors R14 billion and has eight days of cash on hand.",
+     "source": {
+      "title": "The Citizen — Joburg is R14bn in debt with eight days’ funds in the bank (7 Dec 2026)",
+      "url": "https://www.citizen.co.za/news/south-africa/politics/johannesburg-r14-billion-eight-days-funds-bank-mashaba-rescue-plan/"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "summary": "The MK Party denied reports that it would leave its coalition arrangements with the ANC and ActionSA in Gauteng.",
@@ -440,7 +544,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "coalition": [
   {
    "key": "herman-mashaba",
