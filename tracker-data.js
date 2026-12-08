@@ -3,7 +3,7 @@ window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
  "termStart": "2026-11-27",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "statuses": {
   "waiting": {
    "label": "Waiting",
@@ -103,6 +103,14 @@ window.TRACKER={
    "note": "Site visits only so far. Results will be logged here as they are reported.",
    "evidence": [
     {
+     "date": "2026-12-08",
+     "text": "He said savings from cutting political office posts will go to recruiting qualified water and electricity technicians. No hires or restored supply were reported.",
+     "source": {
+      "title": "The Citizen — Mashaba to cut more than 50 positions in mayor’s and MMCs’ offices (8 Dec 2026)",
+      "url": "https://www.citizen.co.za/news/south-africa/politics/mashaba-to-cut-more-than-50-positions-in-mayors-and-mmcs-offices/"
+     }
+    },
+    {
      "date": "2026-12-07",
      "text": "The 100-day plan commits to a Water Crisis Action Plan within 100 days, aiming to stabilise water supply within two years. No restored supply was reported.",
      "source": {
@@ -120,7 +128,7 @@ window.TRACKER={
     }
    ],
    "headline": "Fix water and power outages first",
-   "sofar": "Water plan promised within 100 days. No restored supply reported."
+   "sofar": "Technician hiring pledged. No restored supply reported."
   },
   {
    "id": "p04",
@@ -365,6 +373,26 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-08",
+   "summary": "Mashaba announced cuts to political posts in the mayor’s and MMCs’ offices, saving about R28 million a year.",
+   "items": [
+    {
+     "text": "Posts in the mayor’s office drop from 77 to 43, and those across the 10 MMC offices from 112 to 75.",
+     "source": {
+      "title": "The Citizen — Mashaba to cut more than 50 positions in mayor’s and MMCs’ offices (8 Dec 2026)",
+      "url": "https://www.citizen.co.za/news/south-africa/politics/mashaba-to-cut-more-than-50-positions-in-mayors-and-mmcs-offices/"
+     }
+    },
+    {
+     "text": "The savings are to go to recruiting qualified water and electricity technicians to respond faster to disruptions.",
+     "source": {
+      "title": "The Citizen — Mashaba to cut more than 50 positions in mayor’s and MMCs’ offices (8 Dec 2026)",
+      "url": "https://www.citizen.co.za/news/south-africa/politics/mashaba-to-cut-more-than-50-positions-in-mayors-and-mmcs-offices/"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "summary": "Mashaba announced his 100-day action plan, three days after the promised date. Most of its commitments are still plans, with the 100 days running to 17 March 2027.",
    "items": [
@@ -544,7 +572,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "coalition": [
   {
    "key": "herman-mashaba",
