@@ -3,7 +3,7 @@ window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
  "termStart": "2026-11-27",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "statuses": {
   "waiting": {
    "label": "Waiting",
@@ -373,6 +373,26 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-09",
+   "summary": "Mashaba joined City Power disconnections of buildings with large unpaid electricity bills, aiming to recover R200 million. Coalition partner the EFF said it will stay but judge him on delivery.",
+   "items": [
+    {
+     "text": "Under Operation Buya Mthetho, buildings owing R13.8m and R14.9m were cut off; Mashaba said the money was not yet collected.",
+     "source": {
+      "title": "EWN — Operation Buya Mthetho: Mashaba says Joburg targeting R200 million in outstanding debt (9 Dec 2026)",
+      "url": "https://www.ewn.co.za/2026/12/09/operation-buya-mthetho-mashaba-says-joburg-targeting-r200-million-in-outstanding-debt"
+     }
+    },
+    {
+     "text": "The EFF said it will not leave the coalition but objects to unilateral decisions and says the plan neglects poorly serviced areas.",
+     "source": {
+      "title": "EWN — EFF says Joburg Mayor Mashaba will be judged on delivery, not promises (9 Dec 2026)",
+      "url": "https://www.ewn.co.za/2026/12/09/eff-says-joburg-mayor-mashaba-will-be-judged-on-delivery-not-promises"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "summary": "Mashaba announced cuts to political posts in the mayor’s and MMCs’ offices, saving about R28 million a year.",
    "items": [
@@ -572,7 +592,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "coalition": [
   {
    "key": "herman-mashaba",
