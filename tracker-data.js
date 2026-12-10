@@ -3,7 +3,7 @@ window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
  "termStart": "2026-11-27",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "statuses": {
   "waiting": {
    "label": "Waiting",
@@ -373,6 +373,26 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-10",
+   "summary": "Mashaba led more disconnections of large debtors under Operation Buya Mthetho, including a Midrand mosque over an alleged R20.5 million water debt. The city says it aims to collect R100 million a week.",
+   "items": [
+    {
+     "text": "Water was cut at the Nizamiye mosque in Midrand, and water and electricity at a Jeppestown property owing R19.7m.",
+     "source": {
+      "title": "IOL — Herman Mashaba disconnects water and electricity at Joburg properties as he targets millions in unpaid bills (10 Dec 2026)",
+      "url": "https://iol.co.za/news/crime-and-courts/2026-12-10-herman-mashaba-disconnects-water-and-electricity-at-joburg-properties-as-he-targets-millions-in-unpaid-bills/"
+     }
+    },
+    {
+     "text": "Mashaba said the city may look at expropriation to recover lost revenue at one property that switched to a generator after being cut off.",
+     "source": {
+      "title": "IOL — Herman Mashaba disconnects water and electricity at Joburg properties as he targets millions in unpaid bills (10 Dec 2026)",
+      "url": "https://iol.co.za/news/crime-and-courts/2026-12-10-herman-mashaba-disconnects-water-and-electricity-at-joburg-properties-as-he-targets-millions-in-unpaid-bills/"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "summary": "Mashaba joined City Power disconnections of buildings with large unpaid electricity bills, aiming to recover R200 million. Coalition partner the EFF said it will stay but judge him on delivery.",
    "items": [
@@ -592,7 +612,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "coalition": [
   {
    "key": "herman-mashaba",
