@@ -373,6 +373,33 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-11",
+   "summary": "Mashaba is ending free water for households that are not on the indigent register, drawing union and community criticism. The Nizamiye mosque disputes the R20.5 million debt the city cited.",
+   "items": [
+    {
+     "text": "The free first 6 kilolitres will stay only for indigent households; the EFF backed the plan while Cosatu and Abahlali baseMjondolo objected.",
+     "source": {
+      "title": "Sowetan — Mashaba's free water axe sparks working-class fury (11 Dec 2026)",
+      "url": "https://www.sowetan.co.za/news/2026-12-11-mashabas-free-water-axe-sparks-working-class-fury/"
+     }
+    },
+    {
+     "text": "The mosque says its cut-off stems from a property rates dispute, not unpaid water, and hopes to reach agreement with the city.",
+     "source": {
+      "title": "EWN — Joburg mosque disputes Mashaba's R20.5m debt claim after municipal water cut (11 Dec 2026)",
+      "url": "https://www.ewn.co.za/joburg-mosque-disputes-mashabas-r205m-debt-claim-after-municipal-water-cut"
+     }
+    },
+    {
+     "text": "Mashaba wants to collect 90% of what is owed and about R100 million a week; analysts note the ANC still controls the finance portfolios.",
+     "source": {
+      "title": "The Citizen — Mashaba's harsh medicine to fix Joburg will be hard (11 Dec 2026)",
+      "url": "https://www.citizen.co.za/news/mashabas-harsh-medicine-to-fix-joburg-will-be-hard-experts-say/"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "summary": "Mashaba led more disconnections of large debtors under Operation Buya Mthetho, including a Midrand mosque over an alleged R20.5 million water debt. The city says it aims to collect R100 million a week.",
    "items": [
@@ -612,7 +639,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-10",
+ "checked": "2026-12-11",
  "coalition": [
   {
    "key": "herman-mashaba",
