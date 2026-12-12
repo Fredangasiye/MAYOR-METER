@@ -374,7 +374,7 @@ window.TRACKER={
  "log": [
   {
    "date": "2026-12-11",
-   "summary": "Mashaba is ending free water for households that are not on the indigent register, drawing union and community criticism. The Nizamiye mosque disputes the R20.5 million debt the city cited.",
+   "summary": "Mashaba is ending free water for households that are not on the indigent register, drawing union and community criticism. The Nizamiye mosque disputes the R20.5 million debt the city cited. Council approved a councillor pay rise of up to 4%, despite the city's cash shortage.",
    "items": [
     {
      "text": "The free first 6 kilolitres will stay only for indigent households; the EFF backed the plan while Cosatu and Abahlali baseMjondolo objected.",
@@ -396,12 +396,19 @@ window.TRACKER={
       "title": "The Citizen — Mashaba's harsh medicine to fix Joburg will be hard (11 Dec 2026)",
       "url": "https://www.citizen.co.za/news/mashabas-harsh-medicine-to-fix-joburg-will-be-hard-experts-say/"
      }
+    },
+    {
+     "text": "Councillors voted 127 to 92, with 22 abstentions, for a pay rise of up to 4%; the ANC and MK supported it, while the DA, EFF and Patriotic Alliance opposed it.",
+     "source": {
+      "title": "YFM — Joburg councillors approve 4% pay increase amid mounting financial pressures (11 Dec 2026)",
+      "url": "https://www.yfm.co.za/2026/12/11/joburg-councillors-approve-4-pay-increase-amid-mounting-financial-pressures/"
+     }
     }
    ]
   },
   {
    "date": "2026-12-10",
-   "summary": "Mashaba led more disconnections of large debtors under Operation Buya Mthetho, including a Midrand mosque over an alleged R20.5 million water debt. The city says it aims to collect R100 million a week.",
+   "summary": "Mashaba led more disconnections of large debtors under Operation Buya Mthetho, including a Midrand mosque over an alleged R20.5 million water debt. The city says it aims to collect R100 million a week. Mashaba also confirmed that municipal workers will not get December bonuses.",
    "items": [
     {
      "text": "Water was cut at the Nizamiye mosque in Midrand, and water and electricity at a Jeppestown property owing R19.7m.",
@@ -415,6 +422,13 @@ window.TRACKER={
      "source": {
       "title": "IOL — Herman Mashaba disconnects water and electricity at Joburg properties as he targets millions in unpaid bills (10 Dec 2026)",
       "url": "https://iol.co.za/news/crime-and-courts/2026-12-10-herman-mashaba-disconnects-water-and-electricity-at-joburg-properties-as-he-targets-millions-in-unpaid-bills/"
+     }
+    },
+    {
+     "text": "He said the city cannot pay bonuses with money it does not have, citing eight days of cash and about R14 billion owed to creditors.",
+     "source": {
+      "title": "Sunday Independent — Johannesburg says municipal workers will not receive December bonuses (10 Dec 2026)",
+      "url": "https://sundayindependent.co.za/news/2026-12-10-johannesburg-says-municipal-workers-will-not-receive-december-bonuses/"
      }
     }
    ]
@@ -639,7 +653,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "coalition": [
   {
    "key": "herman-mashaba",
