@@ -373,6 +373,19 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-13",
+   "summary": "A new report says the December bonus freeze affects about 35,000 employees of the city and its entities.",
+   "items": [
+    {
+     "text": "The freeze covers staff at the city and entities such as City Power, Joburg Water and Pikitup, with fears of industrial action reported.",
+     "source": {
+      "title": "The National — Bonus freeze to affect 35 000 city employees in Johannesburg (13 Dec 2026)",
+      "url": "https://thenational.co.za/news/2026-12-13-bonus-freeze-to-affect-35-000-city-employees-in-johannesburg/"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "summary": "Mashaba is ending free water for households that are not on the indigent register, drawing union and community criticism. The Nizamiye mosque disputes the R20.5 million debt the city cited. Council approved a councillor pay rise of up to 4%, despite the city's cash shortage.",
    "items": [
@@ -653,7 +666,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "coalition": [
   {
    "key": "herman-mashaba",
