@@ -3,7 +3,7 @@ window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
  "termStart": "2026-11-27",
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "statuses": {
   "waiting": {
    "label": "Waiting",
@@ -342,6 +342,14 @@ window.TRACKER={
    "note": "Immigration is mainly a national government function, so this tracker logs the specific steps the City itself takes.",
    "evidence": [
     {
+     "date": "2026-12-14",
+     "text": "Mashaba led a City enforcement operation at Balfour Park, Highlands North, where a man allegedly without valid immigration documents was arrested.",
+     "source": {
+      "title": "IOL — Joburg Mayor Herman Mashaba shuts down Balfour Park businesses over R1.5m municipal debt (14 Dec 2026)",
+      "url": "https://iol.co.za/news/south-africa/2026-12-14-joburg-mayor-herman-mashaba-shuts-down-balfour-park-businesses-over-r15m-municipal-debt/"
+     }
+    },
+    {
      "date": "2026-12-07",
      "text": "The plan promises agreements with SAPS, Home Affairs and Justice within 100 days so metro police can check documents, plus city-funded deportation processing facilities.",
      "source": {
@@ -359,7 +367,7 @@ window.TRACKER={
     }
    ],
    "headline": "Step up immigration enforcement",
-   "sofar": "Police operation held 3 December. Formal agreements still pending."
+   "sofar": "Operations held 3 and 14 December. Agreements pending."
   }
  ],
  "notPromised": [
@@ -372,6 +380,40 @@ window.TRACKER={
   }
  ],
  "log": [
+  {
+   "date": "2026-12-14",
+   "summary": "Mashaba led another debt and by-law raid, shutting businesses in Highlands North. Separately, long power cuts, water restrictions and a shortage of working refuse trucks were reported across the city.",
+   "items": [
+    {
+     "text": "Businesses at a Balfour Park property said to owe over R1.5 million were shut and its water and electricity cut; a man allegedly without valid immigration documents was arrested.",
+     "source": {
+      "title": "IOL — Joburg Mayor Herman Mashaba shuts down Balfour Park businesses over R1.5m municipal debt (14 Dec 2026)",
+      "url": "https://iol.co.za/news/south-africa/2026-12-14-joburg-mayor-herman-mashaba-shuts-down-balfour-park-businesses-over-r15m-municipal-debt/"
+     }
+    },
+    {
+     "text": "Mashaba says the city has collected over R200 million since Operation Buya Mthetho restarted on 9 December.",
+     "source": {
+      "title": "eNCA — Joburg Mayor Herman Mashaba leads law enforcement crackdown (14 Dec 2026)",
+      "url": "https://www.enca.com/news/joburg-mayor-herman-mashaba-leads-law-enforcement-crackdown"
+     }
+    },
+    {
+     "text": "City Power reported 4,308 outstanding fault calls, while Joburg Water said bulk supply constraints since about 9 December were affecting several areas.",
+     "source": {
+      "title": "Sowetan — Joburg residents face prolonged power and water outages (14 Dec 2026)",
+      "url": "https://www.sowetan.co.za/news/2026-12-14-joburg-residents-face-prolonged-power-and-water-outages/"
+     }
+    },
+    {
+     "text": "Only 69 of Pikitup's 204 refuse vehicles are working, and Rea Vaya suspended services on 11 December over delayed payments to operators.",
+     "source": {
+      "title": "Daily Maverick — It's rubbish: Joburg residents hit by service delivery failures on multiple fronts (14 Dec 2026)",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-14-its-rubbish-joburg-residents-hit-by-service-delivery-failures-on-multiple-fronts/"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "summary": "A new report says the December bonus freeze affects about 35,000 employees of the city and its entities.",
@@ -666,7 +708,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-13",
+ "checked": "2026-12-14",
  "coalition": [
   {
    "key": "herman-mashaba",
