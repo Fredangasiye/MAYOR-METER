@@ -381,6 +381,19 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-15",
+   "summary": "Mashaba says the city has only eight days of cash and owes creditors R14 billion, as he reports R200 million collected in unpaid debt in one week.",
+   "items": [
+    {
+     "text": "He put the city's debtors' book at R78 billion and said weekly collection targets under Operation Buya Mthetho are at least R100 million.",
+     "source": {
+      "title": "IOL — Joburg collects R200m in unpaid debt in one week, says Mashaba (15 Dec 2026)",
+      "url": "https://iol.co.za/news/politics/2026-12-15-joburg-collects-r200m-in-unpaid-debt-in-one-week-says-mashaba/"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "summary": "Mashaba led another debt and by-law raid, shutting businesses in Highlands North. Separately, long power cuts, water restrictions and a shortage of working refuse trucks were reported across the city.",
    "items": [
@@ -708,7 +721,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "coalition": [
   {
    "key": "herman-mashaba",
