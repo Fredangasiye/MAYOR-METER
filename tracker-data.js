@@ -3,7 +3,7 @@ window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
  "termStart": "2026-11-27",
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "statuses": {
   "waiting": {
    "label": "Waiting",
@@ -103,6 +103,14 @@ window.TRACKER={
    "note": "Site visits only so far. Results will be logged here as they are reported.",
    "evidence": [
     {
+     "date": "2026-12-15",
+     "text": "After meeting the electricity minister, the city may request Eskom specialists to help City Power, listing its needs within 10 days. No restored supply was reported.",
+     "source": {
+      "title": "YFM — Mashaba secures Eskom reprieve as Joburg gets until January to table R6bn debt repayment plan (15 Dec 2026)",
+      "url": "https://www.yfm.co.za/2026/12/15/mashaba-secures-eskom-reprieve-as-joburg-gets-until-january-to-table-r6bn-debt-repayment-plan/"
+     }
+    },
+    {
      "date": "2026-12-08",
      "text": "He said savings from cutting political office posts will go to recruiting qualified water and electricity technicians. No hires or restored supply were reported.",
      "source": {
@@ -128,7 +136,7 @@ window.TRACKER={
     }
    ],
    "headline": "Fix water and power outages first",
-   "sofar": "Technician hiring pledged. No restored supply reported."
+   "sofar": "Eskom expertise offered. No restored supply reported."
   },
   {
    "id": "p04",
@@ -380,6 +388,33 @@ window.TRACKER={
   }
  ],
  "log": [
+  {
+   "date": "2026-12-16",
+   "summary": "Eskom gave the city until the end of January to propose how it will repay just over R6 billion in arrears. Mashaba's debt and by-law raids also reached Kya Sands, where illegal structures were demolished.",
+   "items": [
+    {
+     "text": "After R1 billion was paid, just over R6 billion is outstanding; the city must keep paying its current monthly bills while it prepares the repayment proposal.",
+     "source": {
+      "title": "Daily Maverick — Joburg’s Eskom debt jumps from R5bn to R7.3bn as Mashaba scrambles to steady finances (16 Dec 2026)",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-16-joburgs-eskom-debt-jumps-from-r5bn-to-r73bn-as-mashaba-scrambles-to-steady-finances/"
+     }
+    },
+    {
+     "text": "Eskom is to provide technical expertise to City Power; the city has 10 days to list the specialists it needs.",
+     "source": {
+      "title": "YFM — Mashaba secures Eskom reprieve as Joburg gets until January to table R6bn debt repayment plan (15 Dec 2026)",
+      "url": "https://www.yfm.co.za/2026/12/15/mashaba-secures-eskom-reprieve-as-joburg-gets-until-january-to-table-r6bn-debt-repayment-plan/"
+     }
+    },
+    {
+     "text": "Two non-compliant brick structures were demolished in Kya Sands in an operation targeting unpaid bills and illegal building.",
+     "source": {
+      "title": "IOL — Mashaba demolishes illegal buildings in Kya Sands (16 Dec 2026)",
+      "url": "https://iol.co.za/the-star/city-watch/2026-12-16-mashaba-demolishes-illegal-buildings-in-kya-sands/"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "summary": "Mashaba says the city has only eight days of cash and owes creditors R14 billion, as he reports R200 million collected in unpaid debt in one week.",
@@ -721,7 +756,7 @@ window.TRACKER={
    ]
   }
  ],
- "checked": "2026-12-15",
+ "checked": "2026-12-16",
  "coalition": [
   {
    "key": "herman-mashaba",
