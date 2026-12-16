@@ -761,7 +761,7 @@ window.TRACKER={
    "date": "2026-12-16",
    "author": "Therapy",
    "handle": "@Mathaba2022",
-   "title": "Weekly progress report on what Mayor Mashaba and the City of Johannesburg have promised and delivered",
+   "title": "Week 3 of the Joburg Performance Dashboard is out 📊",
    "url": "https://x.com/mathaba2022/status/2133228654192636409"
   }
  ],
