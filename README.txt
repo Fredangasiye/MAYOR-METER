@@ -38,3 +38,14 @@ Coalition names
     Without it the cron only logs what it would have sent.
   - Files: sw.js, manifest.webmanifest, icons/, lib/alerts.js, api/subscribe.js,
     api/notify.js, vercel.json, package.json.
+
+Weekly report from Therapy (@Mathaba2022)
+  - The "Weekly report" section shows his Wednesday progress report with a link back to X.
+  - By hand: add an entry to "weeklyReports" in tracker-data.js (date, author, handle, title, url).
+    A hand-added entry always wins over an automatic one for the same date.
+  - Automatic: api/weekly.js runs from the cron in vercel.json on Wednesday and Thursday evenings
+    (about 21:05 SAST), reads his latest X posts and keeps his Wednesday report (his own top-level
+    post, from 17:00 SAST, about the mayor or the city). It saves it in the Blob store; the page reads it
+    from /api/weekly. Failures keep whatever was saved before and the page falls back to tracker-data.js.
+  - Needs the Vercel env var X_BEARER_TOKEN (read-only app token from developer.x.com). Without it,
+    the cron does nothing and the by-hand entries still show.
