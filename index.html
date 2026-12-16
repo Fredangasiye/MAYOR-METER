@@ -270,6 +270,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <div class="pcards" id="pcards"></div>
 <div id="notpromised"></div>
 </section>
+<section class="sec" id="weekly-sec" hidden><h2>Weekly report</h2><ul class="nl" id="weekly"></ul><p class="disc">Independent analysis by a partner account, every Wednesday evening. Mayor Meter does not edit it.</p></section>
 <section class="sec"><h2>Latest headlines</h2><ul class="nl" id="news"><li>Loading headlines…</li></ul><p class="disc">Automatic and unverified.</p></section>
 <section class="sec"><h2>Daily log</h2><ol class="tl" id="log"></ol></section>
 <details class="how"><summary>How we score promises</summary><ul>
@@ -388,6 +389,8 @@ const rows=[...T.log].sort((a,b)=>b.date.localeCompare(a.date)).map(e=>'<li><div
 if(!T.log.some(e=>e.date===today))rows.unshift('<li class="auto"><div class="en"><div class="eh"><b>Day '+day+'</b><span>'+fmtS(today)+' '+today.slice(0,4)+'</span><em>Today</em></div><p>No update yet today.</p></div></li>');
 log.innerHTML=rows.join('');
 np.innerHTML=(T.notPromised||[]).length?'<div class="notp"><b>What he declined to promise:</b> '+T.notPromised.map(n=>esc(n.text)+'<br>'+src(n.source)).join('<br>')+'</div>':'';
+const wk=[...(T.weeklyReports||[])].filter(r=>/^https:\/\/(x|twitter)\.com\//.test(r.url)).sort((a,b)=>b.date.localeCompare(a.date));
+if(wk.length){$('#weekly').innerHTML=wk.map(r=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.title)+'</a><small>'+esc(r.author)+' ('+esc(r.handle)+') on X · '+fmtS(r.date)+' '+r.date.slice(0,4)+'</small></li>').join('');$('#weekly-sec').hidden=false}
 const nl=$('#news'),ago=iso=>{const m=Math.round((Date.now()-Date.parse(iso))/6e4);return m<60?Math.max(m,1)+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
 fetch('api/news').then(r=>r.ok?r.json():Promise.reject()).then(d=>{const it=(d.items||[]).filter(i=>/^https:\/\//.test(i.link));
  nl.innerHTML=it.length?it.map(i=>'<li><a href="'+esc(i.link)+'" target="_blank" rel="noopener noreferrer">'+esc(i.title)+'</a><small>'+esc(i.source||'News')+(i.date?' · '+ago(i.date):'')+'</small></li>').join(''):'<li>No headlines found for the last 14 days.</li>'}).catch(()=>{nl.innerHTML='<li>Headlines unavailable right now.</li>'});
