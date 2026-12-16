@@ -7,6 +7,11 @@
   gtag('js', new Date());
 </script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#ffd23f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mayor Meter">
 <meta name="description" content="A daily tracker of Johannesburg mayor Herman Mashaba’s promises, so you can see whether he delivers.">
 <meta property="og:title" content="Mayor Meter">
 <meta property="og:description" content="A daily tracker of Johannesburg mayor Herman Mashaba’s promises, so you can see whether he delivers.">
@@ -220,6 +225,23 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 @media(min-width:700px){.hero{height:580px}.bld{--ms:min(74px,10cqw)}.sunw{right:16px;top:12px}}
 @media(max-width:640px){.logo{font-size:min(21vw,96px)}.wd{display:block}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.cloud{left:calc(var(--t)*3)}.plane{transform:translateX(18cqw)}.plane+.plane{transform:translateX(62cqw)}}
+.upd{margin:2px auto 18px;text-align:center}
+.upd.low{margin:26px auto 0}
+.upme{display:flex;width:100%;max-width:420px;margin:0 auto;min-height:66px;gap:12px;font:400 clamp(26px,7.4vw,32px)/1 var(--d);letter-spacing:.05em;color:#fff;background:#ff5a67;border-radius:18px;box-shadow:0 5px 0 var(--ink);text-shadow:0 2px 0 var(--ink);animation:nudge 3.6s ease-in-out infinite}
+.upme .bell{display:inline-block;font-size:.9em;text-shadow:none;transform-origin:50% 8%;animation:ring 3.6s ease-in-out infinite}
+.upme.on{background:var(--green);animation:none}.upme.on .bell{animation:none}
+.upme[aria-busy="true"]{opacity:.7;cursor:progress}
+.upd p{margin:8px 0 0;font:700 14px/1.3 var(--f);color:var(--muted)}
+@keyframes ring{0%,68%,100%{rotate:0deg}72%{rotate:20deg}76%{rotate:-18deg}80%{rotate:14deg}84%{rotate:-10deg}88%{rotate:5deg}}
+@keyframes nudge{0%,68%,100%{scale:1}74%{scale:1.04}82%{scale:.98}}
+.umod{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:16px;background:#101a33a6}
+.umod[hidden]{display:none}
+.ubox{width:min(380px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#fff;border:3px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);padding:18px 16px 10px;text-align:center}
+.ubox h2{margin:0 0 10px;font:400 26px/1.1 var(--d);letter-spacing:.03em}
+.ubox p,.ubox ol{margin:0 0 12px;font:600 15px/1.45 var(--f);text-align:left}
+.ubox ol{padding-left:22px}.ubox li{margin:0 0 6px}
+.ubox .btn{display:flex;width:100%;margin:6px 0}
+.ubox .x{display:block;margin:6px auto 0;min-height:44px;background:none;border:0;font:700 15px var(--f);color:var(--muted);cursor:pointer;text-decoration:underline}
 </style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head><body>
@@ -228,6 +250,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <div class="hd"><h2 class="pt">Promise tracker</h2>
 <div class="head"><p class="tag">Is he delivering?<br>Track every promise.</p><button class="btn share" id="share" type="button" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="#101a33" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg>Share</button><div class="pop" id="pop" role="dialog" aria-label="Share Mayor Meter" hidden></div></div></div>
 
+<div class="upd"><button class="btn upme js-upme" type="button" aria-pressed="false"><span class="bell" aria-hidden="true">🔔</span><span class="ul">UPDATE ME</span></button><p>Get an alert on your phone whenever there’s news</p></div>
 <section class="hero" aria-label="Skyline of Johannesburg: Hillbrow Tower is Mayor Mashaba’s, flanked by the leaders of the four other coalition parties. Helen Zille watches from the sky">
 <div class="far"></div>
 <div class="cloud" style="--t:46px;--s:95s;--dl:-30s;--z:1.3"></div><div class="cloud" style="--t:120px;--s:130s;--dl:-95s;--z:.9"></div><div class="cloud" style="--t:200px;--s:110s;--dl:-60s;--z:1.6"></div><div class="cloud" style="--t:90px;--s:150s;--dl:-120s;--z:1.1"></div><div class="cloud" style="--t:260px;--s:140s;--dl:-20s;--z:1.2"></div><div class="cloud" style="--t:30px;--s:170s;--dl:-140s;--z:.8"></div><div class="cloud" style="--t:160px;--s:100s;--dl:-80s;--z:1.4"></div>
@@ -264,10 +287,12 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <p class="src">Sources: <a href="https://www.sabcnews.com/sabcnews/herman-mashaba-elected-mayor-of-johannesburg/" target="_blank" rel="noopener noreferrer">SABC News</a>, <a href="https://www.enca.com/news-top-stories/mashaba-back-joburg-mayor" target="_blank" rel="noopener noreferrer">eNCA</a>, <a href="https://businesstech.co.za/news/government/885687/herman-mashaba-defeats-helen-zille-to-be-elected-mayor-of-johannesburg/" target="_blank" rel="noopener noreferrer">BusinessTech</a></p>
 </section></details>
 <p class="note">Mayor Meter is an independent project. Seat counts and the council vote are as reported by SABC News, eNCA and BusinessTech. Skyline photos are added by the site owner.</p>
+<div class="upd low"><button class="btn upme js-upme" type="button" aria-pressed="false"><span class="bell" aria-hidden="true">🔔</span><span class="ul">UPDATE ME</span></button><p>Never miss a promise kept or broken</p></div>
 <a class="btn play" href="games.html" href="games.html"><span aria-hidden="true">🎮</span> TAKE THE POLITICAL IQ TEST</a>
 <footer class="credit">An Angasisye Innovation</footer>
 <noscript><p class="note">This page needs JavaScript to draw the skyline and the tracker.</p></noscript>
 </main>
+<div class="umod" id="umod" hidden><div class="ubox" id="ubox" role="dialog" aria-modal="true" aria-labelledby="uh"></div></div>
 <script src="tracker-data.js"></script>
 <script>
 const slug=n=>String(n).toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
@@ -366,5 +391,43 @@ np.innerHTML=(T.notPromised||[]).length?'<div class="notp"><b>What he declined t
 const nl=$('#news'),ago=iso=>{const m=Math.round((Date.now()-Date.parse(iso))/6e4);return m<60?Math.max(m,1)+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
 fetch('api/news').then(r=>r.ok?r.json():Promise.reject()).then(d=>{const it=(d.items||[]).filter(i=>/^https:\/\//.test(i.link));
  nl.innerHTML=it.length?it.map(i=>'<li><a href="'+esc(i.link)+'" target="_blank" rel="noopener noreferrer">'+esc(i.title)+'</a><small>'+esc(i.source||'News')+(i.date?' · '+ago(i.date):'')+'</small></li>').join(''):'<li>No headlines found for the last 14 days.</li>'}).catch(()=>{nl.innerHTML='<li>Headlines unavailable right now.</li>'});
+})();
+</script>
+<script>
+(()=>{const btns=[...document.querySelectorAll('.js-upme')],mod=document.getElementById('umod'),box=document.getElementById('ubox');if(!btns.length)return;
+const ua=navigator.userAgent,ios=/iP(hone|ad|od)/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const home=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const ok='serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window&&window.isSecureContext;
+let reg=null,sub=null,last=null;
+const label=on=>btns.forEach(b=>{b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');b.querySelector('.ul').textContent=on?'YOU’RE SIGNED UP':'UPDATE ME';b.querySelector('.bell').textContent=on?'✅':'🔔'});
+const busy=on=>btns.forEach(b=>b.setAttribute('aria-busy',on?'true':'false'));
+function close(){mod.hidden=true;if(last)last.focus()}
+function show(h,html,acts){box.innerHTML='<h2 id="uh">'+h+'</h2>'+html+(acts||[]).map((a,i)=>'<button type="button" class="btn" data-a="'+i+'"'+(a[2]?' style="background:'+a[2]+'"':'')+'>'+a[0]+'</button>').join('')+'<button type="button" class="x">Close</button>';
+ box.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>acts[+b.dataset.a][1]());box.querySelector('.x').onclick=close;mod.hidden=false;(box.querySelector('.btn')||box.querySelector('.x')).focus()}
+mod.addEventListener('click',e=>{if(e.target===mod)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mod.hidden)close()});
+const key=b=>{const p='='.repeat((4-b.length%4)%4),r=atob((b+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(r,c=>c.charCodeAt(0))};
+const send=(m,s)=>fetch('/api/subscribe',{method:m,headers:{'content-type':'application/json'},body:JSON.stringify(s)}).then(r=>{if(!r.ok)throw new Error('save '+r.status)});
+const sw=()=>reg?Promise.resolve(reg):navigator.serviceWorker.register('/sw.js').then(r=>reg=r);
+if(ok)sw().then(r=>r.pushManager.getSubscription()).then(s=>{sub=s;label(!!s);if(s)send('POST',s).catch(()=>{})}).catch(()=>{});
+const blocked=()=>show('Alerts are blocked','<p>Your browser is blocking alerts from Mayor Meter. Allow notifications for this site in your browser’s settings, then tap Update me again.</p>');
+async function start(){if(Notification.permission==='denied')return blocked();busy(true);
+ try{const p=await Notification.requestPermission();if(p!=='granted'){busy(false);return p==='denied'?blocked():show('No problem','<p>Tap Update me any time you’d like alerts.</p>')}
+  const r=await sw();await navigator.serviceWorker.ready;
+  const k=await fetch('/api/subscribe').then(x=>x.ok?x.json():Promise.reject(new Error('key')));
+  sub=await r.pushManager.getSubscription()||await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:key(k.key)});
+  await send('POST',sub);label(true);
+  show('You’re on the list! 🎉','<p>We’ll send an alert to this device whenever there’s news on Mashaba’s promises. Tap the button again any time to stop.</p>',[['Great',close,'var(--green)']]);
+  if(window.dataLayer)dataLayer.push({event:'update_me_signup'})}
+ catch(e){show('That didn’t work','<p>We couldn’t sign you up just now. Please try again in a minute.</p>')}
+ busy(false)}
+async function stop(){busy(true);try{if(sub){await send('DELETE',sub).catch(()=>{});await sub.unsubscribe()}sub=null;label(false);show('Alerts stopped','<p>You won’t get Mayor Meter alerts on this device any more. Tap Update me to turn them back on.</p>')}
+ catch(e){show('That didn’t work','<p>Please try again in a minute.</p>')}busy(false)}
+function copy(){const u=location.origin+'/';(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>show('Link copied','<p>Paste it into Chrome or Safari, then tap Update me.</p>')).catch(()=>show('Open in your browser','<p>Go to <b>'+u.replace(/^https:\/\//,'')+'</b> in Chrome or Safari, then tap Update me.</p>'))}
+btns.forEach(b=>b.addEventListener('click',()=>{last=b;if(b.getAttribute('aria-busy')==='true')return;
+ if(sub)return show('You’re signed up','<p>This device gets an alert whenever there’s news on the tracker.</p>',[['Keep my alerts',close,'var(--green)'],['Stop alerts',stop,'#fff']]);
+ if(ios&&!home)return show('Alerts on iPhone','<p>Apple only sends website alerts to apps on your Home Screen. It takes 10 seconds:</p><ol><li>Tap the <b>Share</b> button (the square with an arrow) in Safari.</li><li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li><li>Open <b>Mayor Meter</b> from your Home Screen and tap <b>Update me</b>.</li></ol><p style="font-size:13px;color:var(--muted)">Needs iOS 16.4 or newer.</p>',[['Got it',close,'var(--green)']]);
+ if(!ok)return show('Open in your browser','<p>Alerts can’t be turned on from this app. Open Mayor Meter in Chrome, Safari or Firefox, then tap Update me.</p>',[['Copy link',copy,'var(--green)']]);
+ start()}));
 })();
 </script></body></html>

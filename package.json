@@ -1,0 +1,9 @@
+{
+  "name": "mayor-meter",
+  "private": true,
+  "description": "Mayor Meter site. The dependencies are for the Update me alerts (api/subscribe.js, api/notify.js).",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "web-push": "^4.0.0"
+  }
+}

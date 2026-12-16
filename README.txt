@@ -25,3 +25,16 @@ Coalition names
   Under "coalition" in tracker-data.js. Names marked "check": true show
   "Not yet confirmed by a source". Fix the name and set "check" to false.
   The "key" is the photo file name.
+
+"Update me" alerts (free web push)
+  - The red UPDATE ME buttons sign a phone or computer up for alerts.
+    Android/desktop: one tap. iPhone: the button explains how to add the site
+    to the Home Screen first (Apple only allows alerts from Home Screen apps).
+  - Sign-ups are kept in the private Vercel Blob store "mayormeter-alerts".
+  - api/notify.js runs every evening (cron in vercel.json, 21:20-22:20 SAST),
+    after the daily update. If the top Daily log entry is new and has sources,
+    every subscriber gets one alert with its summary. Nothing new = no alert.
+  - Alerts only really go out when the Vercel env var ALERTS_LIVE is "yes".
+    Without it the cron only logs what it would have sent.
+  - Files: sw.js, manifest.webmanifest, icons/, lib/alerts.js, api/subscribe.js,
+    api/notify.js, vercel.json, package.json.
