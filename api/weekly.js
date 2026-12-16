@@ -64,12 +64,15 @@ async function run(token) {
     if (!userId) throw new Error('no user id');
   }
   const t = await xGet('/users/' + userId + '/tweets?max_results=10&exclude=retweets,replies&tweet.fields=created_at,note_tweet', token);
-  const found = pick((t && t.data) || []);
+  const posts = (t && t.data) || [];
+  const found = pick(posts);
+  console.log('weekly scan', JSON.stringify({ scanned: posts.length, matched: found.length, posts: posts.map(p => { const w = p.created_at ? sast(p.created_at) : {}; return { id: p.id, date: w.date, day: w.day, hour: w.hour && Math.round(w.hour * 10) / 10, report: !!(p.created_at && isReport(p)) }; }) }));
   const have = new Map((state.reports || []).map(r => [r.date, r]));
   let added = 0;
   for (const r of found) if (!have.has(r.date)) { have.set(r.date, r); added++; }
   const reports = [...have.values()].sort((a, b) => b.date.localeCompare(a.date)).slice(0, KEEP);
   await writeJSON(KEY, { userId, reports, checked: new Date().toISOString() });
+  console.log('weekly saved', JSON.stringify({ added, total: reports.length }));
   return { added, total: reports.length, latest: reports[0] ? reports[0].date : null };
 }
 
@@ -90,7 +93,7 @@ module.exports = async function handler(req, res) {
 
   res.setHeader('Cache-Control', 'no-store');
   const token = process.env.X_BEARER_TOKEN;
-  if (!token) return res.status(200).json({ idle: true, reason: 'X_BEARER_TOKEN is not set' });
+  if (!token) { console.log('weekly idle: X_BEARER_TOKEN is not set'); return res.status(200).json({ idle: true, reason: 'X_BEARER_TOKEN is not set' }); }
   try {
     return res.status(200).json(await run(token));
   } catch (e) {
