@@ -2,7 +2,6 @@
 // Runs from the Vercel cron in vercel.json, a little after the daily tracker update.
 // Real alerts go out only when the ALERTS_LIVE env var is "yes"; until then it only reports what it would send.
 const vm = require('vm');
-const webpush = require('web-push');
 const { readJSON, writeJSON, allSubBlobs, ACCESS } = require('../lib/alerts');
 const { get, del } = require('@vercel/blob');
 
@@ -54,7 +53,8 @@ module.exports = async function handler(req, res) {
       return res.json({ sent: 0, dryRun: true, live, subscribers: subs.length, wouldSend: msg });
     }
 
-    webpush.setVapidDetails(process.env.VAPID_SUBJECT || SITE, process.env.VAPID_PUBLIC_KEY, process.env.VAPID_PRIVATE_KEY);
+    const webpush = await import('web-push'); // ES module only
+    const vapidDetails = { subject: process.env.VAPID_SUBJECT || SITE, publicKey: process.env.VAPID_PUBLIC_KEY, privateKey: process.env.VAPID_PRIVATE_KEY };
     const payload = JSON.stringify(msg);
     let sent = 0, gone = 0, failed = 0;
     for (let i = 0; i < subs.length; i += 25) {
@@ -62,7 +62,7 @@ module.exports = async function handler(req, res) {
         try {
           const s = await readSub(b);
           if (!s) return;
-          await webpush.sendNotification(s, payload, { TTL: 86400, urgency: 'normal', topic: msg.tag.replace(/[^A-Za-z0-9_-]/g, '') });
+          await webpush.sendNotification(s, payload, { vapidDetails, TTL: 86400, urgency: 'normal', topic: msg.tag.replace(/[^A-Za-z0-9_-]/g, '') });
           sent++;
         } catch (e) {
           if (e && (e.statusCode === 404 || e.statusCode === 410)) { gone++; await del(b.url).catch(() => {}); }
