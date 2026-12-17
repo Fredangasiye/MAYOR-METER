@@ -299,14 +299,14 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 .wkq p b{color:#ffd23f;font-weight:800}
 .wkq cite{display:flex;align-items:center;gap:8px;font:800 13px var(--f);font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:#ffd23f}
 .wkq cite:before{content:"";width:26px;height:2px;background:#ffd23f;border-radius:2px}
-.wkq.pre{opacity:0;transform:translateY(28px) scale(.92)}
-.wkq.pop{animation:wkpop .8s cubic-bezier(.2,1.4,.4,1) both}
-.wkq.pop:before{animation:wkshine 1.3s .55s ease-out both}
-.wkq.pop .qm{animation:wkqm .7s .25s cubic-bezier(.2,1.6,.4,1) both}
+.wkq.wkpre{opacity:0;transform:translateY(28px) scale(.92)}
+.wkq.wkin{animation:wkpop .8s cubic-bezier(.2,1.4,.4,1) both}
+.wkq.wkin:before{animation:wkshine 1.3s .55s ease-out both}
+.wkq.wkin .qm{animation:wkqm .7s .25s cubic-bezier(.2,1.6,.4,1) both}
 @keyframes wkpop{0%{opacity:0;transform:translateY(28px) scale(.92)}100%{opacity:1;transform:none}}
 @keyframes wkshine{to{translate:120% 0}}
 @keyframes wkqm{0%{transform:scale(0) rotate(-20deg)}100%{transform:none}}
-@media(prefers-reduced-motion:reduce){.wkq.pre{opacity:1;transform:none}.wkq.pop,.wkq.pop:before,.wkq.pop .qm{animation:none}}
+@media(prefers-reduced-motion:reduce){.wkq.wkpre{opacity:1;transform:none}.wkq.wkin,.wkq.wkin:before,.wkq.wkin .qm{animation:none}}
 @media(max-width:480px){.wrap{padding:10px 12px 30px}.filters{margin:0 -12px 14px;padding:4px 12px 10px}.dn{min-width:88px}.dn b{font-size:54px}}
 @media(min-width:700px){.hero{height:580px}.bld{--ms:min(74px,10cqw)}.sunw{right:16px;top:12px}}
 @media(max-width:640px){.logo{font-size:min(21vw,96px)}.wd{display:block}}
@@ -490,7 +490,7 @@ if(wk.length){const a=wk[0],h=/^@\w{1,15}$/.test(a.handle||'')?a.handle:'@Mathab
  $('#wkh').textContent=nm;$('#wkhd').textContent=h+' on X';$('#wka').href='https://x.com/'+h.slice(1);$('#wkqc').textContent=nm+' · '+h;
  $('#weekly').innerHTML=wk.map((r,n)=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.title)+'</a><small>'+(n===0?'Newest · ':'')+fmtS(r.date)+' '+r.date.slice(0,4)+'</small>'+(n===0?'<a class="go" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">Read it on X ↗</a>':'')+'</li>').join('');$('#weekly-sec').hidden=false}};
 wkDraw();
-(()=>{const q=$('#wkq');if(!q||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;q.classList.add('pre');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){q.classList.remove('pre');q.classList.add('pop');io.disconnect()}}),{threshold:.35});io.observe(q)})();
+(()=>{const q=$('#wkq');if(!q||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;q.classList.add('wkpre');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){q.classList.remove('wkpre');q.classList.add('wkin');io.disconnect()}}),{threshold:.35});io.observe(q)})();
 fetch('api/weekly').then(r=>r.ok?r.json():Promise.reject()).then(d=>wkDraw(d.reports)).catch(()=>{});
 const nl=$('#news'),ago=iso=>{const m=Math.round((Date.now()-Date.parse(iso))/6e4);return m<60?Math.max(m,1)+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
 fetch('api/news').then(r=>r.ok?r.json():Promise.reject()).then(d=>{const it=(d.items||[]).filter(i=>/^https:\/\//.test(i.link));
