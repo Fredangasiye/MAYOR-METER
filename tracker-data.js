@@ -3,7 +3,7 @@ window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
  "termStart": "2026-11-27",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "statuses": {
   "waiting": {
    "label": "Waiting",
@@ -389,6 +389,33 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-17",
+   "summary": "The debt disconnection drive met a billing dispute at The Firs in Rosebank, which says it owes nothing. Reuters reported that the ANC's control of finance complicates Mashaba's turnaround effort.",
+   "items": [
+    {
+     "text": "The city cut water at The Firs over a claimed R27 million debt and later said R500,000 was paid and mall services restored; the attached hotel stays disconnected.",
+     "source": {
+      "title": "Financial Mail — How Mashaba’s water-cutting blitz laid bare a hotel rift (17 Dec 2026)",
+      "url": "https://fm.co.za/news-and-fox/2026-12-17-how-mashaba-s-water-cutting-blitz-laid-bare-a-hotel-rift/"
+     }
+    },
+    {
+     "text": "The Firs says it owes nothing and the debt belongs to the neighbouring hotel, which shares a water line but has a separate account.",
+     "source": {
+      "title": "Financial Mail — How Mashaba’s water-cutting blitz laid bare a hotel rift (17 Dec 2026)",
+      "url": "https://fm.co.za/news-and-fox/2026-12-17-how-mashaba-s-water-cutting-blitz-laid-bare-a-hotel-rift/"
+     }
+    },
+    {
+     "text": "The report says the ANC secured control of the finance portfolio despite winning about 20% of the vote; the city has eight days of cash.",
+     "source": {
+      "title": "CNBC Africa (Reuters) — New Johannesburg mayor’s ANC alliance complicates his campaign to fix the city (17 Dec 2026)",
+      "url": "https://www.cnbcafrica.com/2026/new-johannesburg-mayors-anc-alliance-complicates-his-campaign-to-fix-the-city"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "summary": "Eskom gave the city until the end of January to propose how it will repay just over R6 billion in arrears. Mashaba's debt and by-law raids also reached Kya Sands, where illegal structures were demolished.",
    "items": [
@@ -765,7 +792,7 @@ window.TRACKER={
    "url": "https://x.com/mathaba2022/status/2133228654192636409"
   }
  ],
- "checked": "2026-12-16",
+ "checked": "2026-12-17",
  "coalition": [
   {
    "key": "herman-mashaba",
