@@ -281,6 +281,16 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 .pr .pb{display:flex;flex-direction:column;gap:10px;padding:0 12px 12px}
 .pr .pb p{margin:0}.pr .pb ul{margin:0;padding-left:18px;font-size:15px}.pr .pb li{margin:4px 0}
 .pr .fr{font-size:13.5px;color:var(--muted)}
+/* v3: previous days card, news subheading */
+.nsub{margin:0 2px 10px;font-size:14px;font-weight:600;color:var(--muted)}
+.prevd{background:#fff;border:3px solid var(--ink);border-radius:14px;box-shadow:0 4px 0 var(--ink);overflow:hidden}
+.prevd>summary{list-style:none;cursor:pointer;position:relative;display:flex;flex-direction:column;gap:2px;padding:12px 44px 12px 14px;min-height:48px;background:var(--bg2,#e3e8f4)}
+.prevd>summary::-webkit-details-marker{display:none}
+.prevd>summary:after{content:"+";position:absolute;right:12px;top:50%;translate:0 -50%;width:26px;height:26px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:50%;background:#fff;font:800 17px/1 var(--f)}
+.prevd[open]>summary:after{content:"\2212"}
+.pvt{font:400 24px/1 var(--d);letter-spacing:.02em}.pvc{font-size:14px;font-weight:700;color:var(--muted)}
+.pvl{display:grid;gap:8px;padding:10px}
+.pvl .en{box-shadow:none;border-width:2px}
 @media(max-width:480px){.wrap{padding:10px 12px 30px}.filters{margin:0 -12px 14px;padding:4px 12px 10px}.dn{min-width:88px}.dn b{font-size:54px}}
 @media(min-width:700px){.hero{height:580px}.bld{--ms:min(74px,10cqw)}.sunw{right:16px;top:12px}}
 @media(max-width:640px){.logo{font-size:min(21vw,96px)}.wd{display:block}}
@@ -331,7 +341,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <div class="pcards" id="pcards"></div>
 <div id="notpromised"></div>
 </section>
-<section class="sec"><h2>Latest headlines</h2><ul class="nl" id="news"><li>Loading headlines…</li></ul><p class="disc">Automatic and unverified.</p></section>
+<section class="sec"><h2>Latest news headlines</h2><p class="nsub">From outside news outlets, gathered automatically. Mayor Meter has not checked them.</p><ul class="nl" id="news"><li>Loading headlines…</li></ul></section>
 <section class="sec"><h2>Daily log</h2><ol class="tl" id="log"></ol></section>
 <details class="how"><summary>How we score promises</summary><ul>
 <li><b>Waiting:</b> no step reported yet, or the promise is not due yet.</li>
@@ -438,7 +448,7 @@ function card(p){const k=key(p),lab=k==='past'?'Past due':ST[k].label;
  const due=p.due?(past(p)?'Was due '+fmtS(p.due):'Due '+fmtS(p.due)+' · '+rel(days(today,p.due))):'No deadline';
  const ev=p.evidence&&p.evidence.length?'<ul>'+p.evidence.map(e=>'<li><b>'+fmtS(e.date)+':</b> '+esc(e.text)+'</li>').join('')+'</ul>':'';
  return '<details class="pr s-'+k+'"><summary><span class="pt3">'+esc(p.headline)+'</span><span class="chev" aria-hidden="true"></span><span class="pm"><span class="pst">'+ICON[k]+esc(lab)+'</span><span>'+esc(due)+'</span>'+(p.category?'<span>· '+esc(p.category)+'</span>':'')+'</span><span class="sf1">'+esc(p.sofar)+'</span></summary><div class="pb"><p class="sofar"><b>So far</b>'+esc(p.sofar)+'</p><p class="promise"><b>Promise:</b> '+esc(p.text)+'</p>'+ev+'<p class="fr">First reported '+fmt(p.reported)+'</p>'+src(p.source)+'</div></details>'}
-const GORD=['past','started','waiting','delivered','missed'];
+const GORD=['delivered','past','started','waiting','missed'];
 function group(list){if(f!=='all')return '<div class="pgl">'+list.map(card).join('')+'</div>';
  return GORD.map(g=>{const L=list.filter(p=>key(p)===g);if(!L.length)return '';
   return '<section class="pg s-'+g+'"><h3 class="pgh"><i></i>'+(g==='past'?'Past due':esc(ST[g].label))+' <span>('+L.length+')</span></h3><div class="pgl">'+L.map(card).join('')+'</div></section>'}).join('')}
@@ -450,8 +460,12 @@ function draw(){const opts=['all',...Object.keys(ST)];if(nPast)opts.push('past')
 draw();
 document.querySelectorAll('.tile').forEach(t=>t.onclick=()=>{f=t.dataset.k;draw();filt.querySelector('[data-k="'+f+'"]').scrollIntoView({block:'nearest',inline:'center'});$('#pcards').scrollIntoView({behavior:'smooth',block:'start'})});
 const lsorted=[...T.log].sort((a,b)=>b.date.localeCompare(a.date));
-const rows=lsorted.map((e,n)=>'<li><details class="en"'+(n===0?' open':'')+'><summary><div class="eh"><b>Day '+(days(T.termStart,e.date)+1)+'</b><span>'+fmtS(e.date)+' '+e.date.slice(0,4)+'</span>'+(e.date===today?'<em>Today</em>':n===0?'<em>Latest</em>':'')+'</div><p class="sm">'+esc(e.summary)+'</p></summary><div class="bd"><p>'+esc(e.summary)+'</p>'+(e.items&&e.items.length?'<ul>'+e.items.map(i=>'<li>'+esc(i.text)+'<br>'+src(i.source)+'</li>').join('')+'</ul>':'')+'</div></details></li>');
-if(!T.log.some(e=>e.date===today))rows.unshift('<li class="auto"><div class="en"><div class="eh"><b>Day '+day+'</b><span>'+fmtS(today)+' '+today.slice(0,4)+'</span><em>Today</em></div><p>No update yet today. The newest report is below.</p></div></li>');
+const lent=(e,open,tag)=>'<details class="en"'+(open?' open':'')+'><summary><div class="eh"><b>Day '+(days(T.termStart,e.date)+1)+'</b><span>'+fmtS(e.date)+' '+e.date.slice(0,4)+'</span>'+(tag?'<em>'+tag+'</em>':'')+'</div><p class="sm">'+esc(e.summary)+'</p></summary><div class="bd"><p>'+esc(e.summary)+'</p>'+(e.items&&e.items.length?'<ul>'+e.items.map(i=>'<li>'+esc(i.text)+'<br>'+src(i.source)+'</li>').join('')+'</ul>':'')+'</div></details>';
+const rows=[];
+if(!T.log.some(e=>e.date===today))rows.push('<li class="auto"><div class="en"><div class="eh"><b>Day '+day+'</b><span>'+fmtS(today)+' '+today.slice(0,4)+'</span><em>Today</em></div><p>No update yet today. The newest report is below.</p></div></li>');
+if(lsorted.length)rows.push('<li>'+lent(lsorted[0],true,lsorted[0].date===today?'Today':'Latest')+'</li>');
+const older=lsorted.slice(1);
+if(older.length){const last=older[older.length-1];rows.push('<li class="prev"><details class="prevd"><summary><span class="pvt">Previous days</span><span class="pvc">'+older.length+' days · Day '+(days(T.termStart,last.date)+1)+' to Day '+(days(T.termStart,older[0].date)+1)+'</span></summary><div class="pvl">'+older.map(e=>lent(e,false,'')).join('')+'</div></details></li>')}
 log.innerHTML=rows.join('');
 np.innerHTML=(T.notPromised||[]).length?'<div class="notp"><b>What he declined to promise:</b> '+T.notPromised.map(n=>esc(n.text)+'<br>'+src(n.source)).join('<br>')+'</div>':'';
 const wkOK=r=>r&&r.date&&r.title&&/^https:\/\/(x|twitter)\.com\//.test(r.url);
