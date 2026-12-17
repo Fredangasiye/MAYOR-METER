@@ -291,6 +291,22 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 .pvt{font:400 24px/1 var(--d);letter-spacing:.02em}.pvc{font-size:14px;font-weight:700;color:var(--muted)}
 .pvl{display:grid;gap:8px;padding:10px}
 .pvl .en{box-shadow:none;border-width:2px}
+/* v4: weekly report quote, premium pop-in */
+.wkq{position:relative;margin:4px 0 14px;padding:18px 16px 14px 18px;border-radius:16px;background:linear-gradient(135deg,#1f2c52 0%,#16213f 55%,#2a2350 100%);border:2px solid transparent;background-clip:padding-box;box-shadow:0 0 0 2px #ffd23f,0 10px 28px #0008;overflow:hidden}
+.wkq:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff2e 48%,transparent 66%);translate:-120% 0;pointer-events:none}
+.wkq .qm{position:absolute;top:-14px;left:8px;font:900 84px/1 Georgia,'Times New Roman',serif;color:#ffd23f;opacity:.9}
+.wkq p{position:relative;margin:14px 0 10px;font:700 clamp(18px,5vw,21px)/1.42 var(--f);letter-spacing:-.005em;color:#fff}
+.wkq p b{color:#ffd23f;font-weight:800}
+.wkq cite{display:flex;align-items:center;gap:8px;font:800 13px var(--f);font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:#ffd23f}
+.wkq cite:before{content:"";width:26px;height:2px;background:#ffd23f;border-radius:2px}
+.wkq.pre{opacity:0;transform:translateY(28px) scale(.92)}
+.wkq.pop{animation:wkpop .8s cubic-bezier(.2,1.4,.4,1) both}
+.wkq.pop:before{animation:wkshine 1.3s .55s ease-out both}
+.wkq.pop .qm{animation:wkqm .7s .25s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes wkpop{0%{opacity:0;transform:translateY(28px) scale(.92)}100%{opacity:1;transform:none}}
+@keyframes wkshine{to{translate:120% 0}}
+@keyframes wkqm{0%{transform:scale(0) rotate(-20deg)}100%{transform:none}}
+@media(prefers-reduced-motion:reduce){.wkq.pre{opacity:1;transform:none}.wkq.pop,.wkq.pop:before,.wkq.pop .qm{animation:none}}
 @media(max-width:480px){.wrap{padding:10px 12px 30px}.filters{margin:0 -12px 14px;padding:4px 12px 10px}.dn{min-width:88px}.dn b{font-size:54px}}
 @media(min-width:700px){.hero{height:580px}.bld{--ms:min(74px,10cqw)}.sunw{right:16px;top:12px}}
 @media(max-width:640px){.logo{font-size:min(21vw,96px)}.wd{display:block}}
@@ -332,7 +348,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <details class="how who-d"><summary>See who’s who on the skyline</summary><ul class="who" id="who"></ul></details>
 <section class="cd" aria-live="polite" aria-label="100-day countdown"><div class="cdl">Herman’s first 100 days</div><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="52"/><circle class="arc" id="arc" cx="60" cy="60" r="52"/></svg><div class="mid"><span>DAY</span><b id="dnum">0</b></div></div><div class="left"><b id="dleft">0</b><span>days left to Day 100</span><div class="bar" aria-hidden="true"><i id="bfill"></i></div><small id="d100"></small></div></section>
 <div class="nx" id="nx"></div>
-<section class="wkr" id="weekly-sec" hidden aria-labelledby="wkh"><div class="wkt"><span class="wkb">★ Weekly report</span><span class="wkd">Every Wednesday</span></div><a class="wka" id="wka" href="https://x.com/Mathaba2022" target="_blank" rel="noopener noreferrer"><span class="wkx" aria-hidden="true">𝕏</span><span class="wkn"><b id="wkh">Therapy</b><small id="wkhd">@Mathaba2022 on X</small></span><span class="wkf">Follow</span></a><ul class="wkl" id="weekly"></ul><p class="wkno">A separate weekly analysis written by <span id="wkby">Therapy (@Mathaba2022)</span>. It is his own work, and Mayor Meter does not edit it.</p></section>
+<section class="wkr" id="weekly-sec" hidden aria-labelledby="wkh"><div class="wkt"><span class="wkb">★ Weekly report</span><span class="wkd">Every Wednesday</span></div><a class="wka" id="wka" href="https://x.com/Mathaba2022" target="_blank" rel="noopener noreferrer"><span class="wkx" aria-hidden="true">𝕏</span><span class="wkn"><b id="wkh">Therapy</b><small id="wkhd">@Mathaba2022 on X</small></span><span class="wkf">Follow</span></a><blockquote class="wkq" id="wkq"><span class="qm" aria-hidden="true">“</span><p>Every Wednesday after 6pm, I'll publish a weekly progress report on what Mayor <b>@HermanMashaba</b> and the City of Johannesburg have promised and delivered 📊</p><cite id="wkqc">Therapy · @Mathaba2022</cite></blockquote><ul class="wkl" id="weekly"></ul></section>
 <h2 class="sh" id="promises">The promises</h2><p class="ph">Tap a colour to see only those promises</p>
 <div id="seg"></div>
 <div id="stale"></div>
@@ -471,9 +487,10 @@ np.innerHTML=(T.notPromised||[]).length?'<div class="notp"><b>What he declined t
 const wkOK=r=>r&&r.date&&r.title&&/^https:\/\/(x|twitter)\.com\//.test(r.url);
 const wkDraw=extra=>{const m=new Map();[...(extra||[]),...(T.weeklyReports||[])].filter(wkOK).forEach(r=>m.set(r.date,r));const wk=[...m.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);
 if(wk.length){const a=wk[0],h=/^@\w{1,15}$/.test(a.handle||'')?a.handle:'@Mathaba2022',nm=a.author||'Therapy';
- $('#wkh').textContent=nm;$('#wkhd').textContent=h+' on X';$('#wka').href='https://x.com/'+h.slice(1);$('#wkby').textContent=nm+' ('+h+')';
+ $('#wkh').textContent=nm;$('#wkhd').textContent=h+' on X';$('#wka').href='https://x.com/'+h.slice(1);$('#wkqc').textContent=nm+' · '+h;
  $('#weekly').innerHTML=wk.map((r,n)=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.title)+'</a><small>'+(n===0?'Newest · ':'')+fmtS(r.date)+' '+r.date.slice(0,4)+'</small>'+(n===0?'<a class="go" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">Read it on X ↗</a>':'')+'</li>').join('');$('#weekly-sec').hidden=false}};
 wkDraw();
+(()=>{const q=$('#wkq');if(!q||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;q.classList.add('pre');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){q.classList.remove('pre');q.classList.add('pop');io.disconnect()}}),{threshold:.35});io.observe(q)})();
 fetch('api/weekly').then(r=>r.ok?r.json():Promise.reject()).then(d=>wkDraw(d.reports)).catch(()=>{});
 const nl=$('#news'),ago=iso=>{const m=Math.round((Date.now()-Date.parse(iso))/6e4);return m<60?Math.max(m,1)+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
 fetch('api/news').then(r=>r.ok?r.json():Promise.reject()).then(d=>{const it=(d.items||[]).filter(i=>/^https:\/\//.test(i.link));
