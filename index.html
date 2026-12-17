@@ -294,8 +294,8 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 /* v4: weekly report quote, premium pop-in */
 .wkq{position:relative;margin:4px 0 14px;padding:18px 16px 14px 18px;border-radius:16px;background:linear-gradient(135deg,#1f2c52 0%,#16213f 55%,#2a2350 100%);border:2px solid transparent;background-clip:padding-box;box-shadow:0 0 0 2px #ffd23f,0 10px 28px #0008;overflow:hidden}
 .wkq:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff2e 48%,transparent 66%);translate:-120% 0;pointer-events:none}
-.wkq .qm{position:absolute;top:-14px;left:8px;font:900 84px/1 Georgia,'Times New Roman',serif;color:#ffd23f;opacity:.9}
-.wkq p{position:relative;margin:14px 0 10px;font:700 clamp(18px,5vw,21px)/1.42 var(--f);letter-spacing:-.005em;color:#fff}
+.wkq .qm{position:absolute;top:8px;right:12px;font:400 30px/1 var(--f);color:#ffd23f;opacity:.95}
+.wkq p{position:relative;margin:2px 26px 2px 0;font:700 clamp(18px,5vw,21px)/1.42 var(--f);letter-spacing:-.005em;color:#fff}
 .wkq p b{color:#ffd23f;font-weight:800}
 .wkq cite{display:flex;align-items:center;gap:8px;font:800 13px var(--f);font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:#ffd23f}
 .wkq cite:before{content:"";width:26px;height:2px;background:#ffd23f;border-radius:2px}
@@ -307,6 +307,15 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 @keyframes wkshine{to{translate:120% 0}}
 @keyframes wkqm{0%{transform:scale(0) rotate(-20deg)}100%{transform:none}}
 @media(prefers-reduced-motion:reduce){.wkq.wkpre{opacity:1;transform:none}.wkq.wkin,.wkq.wkin:before,.wkq.wkin .qm{animation:none}}
+/* v5: view more, news panel, log divider */
+.pgx{margin-top:8px}
+.pgm{display:flex;align-items:center;justify-content:center;width:100%;min-height:46px;margin-top:8px;background:#fff;border:3px solid var(--ink);border-radius:12px;box-shadow:0 3px 0 var(--ink);font:800 15px var(--f);color:var(--ink);cursor:pointer}
+.pgm:active{translate:0 2px;box-shadow:0 1px 0 var(--ink)}
+.newsec{margin-top:34px;padding:2px 14px 16px;background:#dff3ff;border:3px solid var(--ink);border-radius:22px;box-shadow:0 5px 0 var(--ink)}
+.newsec h2{margin-top:-18px!important;background:#fff!important}
+.newsec .nsub{margin-top:2px}
+.nl .nrt{display:inline-flex;align-items:center;min-height:40px;margin-top:6px;padding:0 14px;background:var(--yellow);border:2px solid var(--ink);border-radius:999px;font:800 14px var(--f);cursor:pointer}
+.logsec{margin-top:40px;padding-top:6px;border-top:4px dashed var(--ink)}
 @media(max-width:480px){.wrap{padding:10px 12px 30px}.filters{margin:0 -12px 14px;padding:4px 12px 10px}.dn{min-width:88px}.dn b{font-size:54px}}
 @media(min-width:700px){.hero{height:580px}.bld{--ms:min(74px,10cqw)}.sunw{right:16px;top:12px}}
 @media(max-width:640px){.logo{font-size:min(21vw,96px)}.wd{display:block}}
@@ -348,7 +357,7 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <details class="how who-d"><summary>See who’s who on the skyline</summary><ul class="who" id="who"></ul></details>
 <section class="cd" aria-live="polite" aria-label="100-day countdown"><div class="cdl">Herman’s first 100 days</div><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="52"/><circle class="arc" id="arc" cx="60" cy="60" r="52"/></svg><div class="mid"><span>DAY</span><b id="dnum">0</b></div></div><div class="left"><b id="dleft">0</b><span>days left to Day 100</span><div class="bar" aria-hidden="true"><i id="bfill"></i></div><small id="d100"></small></div></section>
 <div class="nx" id="nx"></div>
-<section class="wkr" id="weekly-sec" hidden aria-labelledby="wkh"><div class="wkt"><span class="wkb">★ Weekly report</span><span class="wkd">Every Wednesday</span></div><a class="wka" id="wka" href="https://x.com/Mathaba2022" target="_blank" rel="noopener noreferrer"><span class="wkx" aria-hidden="true">𝕏</span><span class="wkn"><b id="wkh">Therapy</b><small id="wkhd">@Mathaba2022 on X</small></span><span class="wkf">Follow</span></a><blockquote class="wkq" id="wkq"><span class="qm" aria-hidden="true">“</span><p>Every Wednesday after 6pm, I'll publish a weekly progress report on what Mayor <b>@HermanMashaba</b> and the City of Johannesburg have promised and delivered 📊</p><cite id="wkqc">Therapy · @Mathaba2022</cite></blockquote><ul class="wkl" id="weekly"></ul></section>
+<section class="wkr" id="weekly-sec" hidden aria-labelledby="wkh"><div class="wkt"><span class="wkb">★ Weekly Therapy report</span><span class="wkd">Every Wednesday</span></div><a class="wka" id="wka" href="https://x.com/Mathaba2022" target="_blank" rel="noopener noreferrer"><span class="wkx" aria-hidden="true">𝕏</span><span class="wkn"><b id="wkh">Therapy</b><small id="wkhd">@Mathaba2022 on X</small></span><span class="wkf">Follow</span></a><blockquote class="wkq" id="wkq"><span class="qm" aria-hidden="true">✦</span><p>Catch Therapy's weekly report every Wednesday after 6 PM! He puts Mayor <b>@HermanMashaba</b>'s promises under the microscope with a weekly breakdown of what he said he'd do, what he's delivered, and what's still waiting to happen. 📊</p></blockquote><ul class="wkl" id="weekly"></ul></section>
 <h2 class="sh" id="promises">The promises</h2><p class="ph">Tap a colour to see only those promises</p>
 <div id="seg"></div>
 <div id="stale"></div>
@@ -357,8 +366,8 @@ body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.5 var(--f)}
 <div class="pcards" id="pcards"></div>
 <div id="notpromised"></div>
 </section>
-<section class="sec"><h2>Latest news headlines</h2><p class="nsub">From outside news outlets, gathered automatically. Mayor Meter has not checked them.</p><ul class="nl" id="news"><li>Loading headlines…</li></ul></section>
-<section class="sec"><h2>Daily log</h2><ol class="tl" id="log"></ol></section>
+<section class="sec newsec"><h2>📰 Latest news headlines</h2><p class="nsub">From outside news outlets, gathered automatically. Mayor Meter has not checked them.</p><ul class="nl" id="news"><li>Loading headlines…</li></ul></section>
+<section class="sec logsec"><h2>📅 Daily log</h2><ol class="tl" id="log"></ol></section>
 <details class="how"><summary>How we score promises</summary><ul>
 <li><b>Waiting:</b> no step reported yet, or the promise is not due yet.</li>
 <li><b>Started:</b> a concrete step is documented, such as a site visit, a tabled report or a signed contract.</li>
@@ -467,34 +476,45 @@ function card(p){const k=key(p),lab=k==='past'?'Past due':ST[k].label;
 const GORD=['delivered','past','started','waiting','missed'];
 function group(list){if(f!=='all')return '<div class="pgl">'+list.map(card).join('')+'</div>';
  return GORD.map(g=>{const L=list.filter(p=>key(p)===g);if(!L.length)return '';
-  return '<section class="pg s-'+g+'"><h3 class="pgh"><i></i>'+(g==='past'?'Past due':esc(ST[g].label))+' <span>('+L.length+')</span></h3><div class="pgl">'+L.map(card).join('')+'</div></section>'}).join('')}
+  const more=L.length>4?'<div class="pgl pgx" hidden>'+L.slice(4).map(card).join('')+'</div><button type="button" class="pgm" aria-expanded="false" data-n="'+(L.length-4)+'">View more ('+(L.length-4)+')</button>':'';
+  return '<section class="pg s-'+g+'"><h3 class="pgh"><i></i>'+(g==='past'?'Past due':esc(ST[g].label))+' <span>('+L.length+')</span></h3><div class="pgl">'+L.slice(0,4).map(card).join('')+'</div>'+more+'</section>'}).join('')}
 function draw(){const opts=['all',...Object.keys(ST)];if(nPast)opts.push('past');
  filt.innerHTML=opts.map(k=>'<button type="button" data-k="'+k+'" aria-pressed="'+(f===k)+'">'+(k==='all'?'All ('+tot+')':k==='past'?'Past due ('+nPast+')':esc(ST[k].label)+' ('+cnt[k]+')')+'</button>').join('');
  const list=T.promises.filter(p=>f==='all'||(f==='past'?past(p):p.status===f)).sort((a,b)=>rank(a)-rank(b)||(a.due||'9').localeCompare(b.due||'9'));
  cards.innerHTML=list.length?group(list):'<p class="none">No promises with this status yet.</p>';
+ cards.querySelectorAll('.pgm').forEach(b=>b.onclick=()=>{const x=b.previousElementSibling,o=x.hidden;x.hidden=!o;b.setAttribute('aria-expanded',o);b.textContent=o?'Show less':'View more ('+b.dataset.n+')';if(!o)b.closest('.pg').scrollIntoView({block:'nearest'})});
  filt.querySelectorAll('button').forEach(b=>b.onclick=()=>{f=b.dataset.k;draw();filt.querySelector('[data-k="'+f+'"]').focus()})}
 draw();
 document.querySelectorAll('.tile').forEach(t=>t.onclick=()=>{f=t.dataset.k;draw();filt.querySelector('[data-k="'+f+'"]').scrollIntoView({block:'nearest',inline:'center'});$('#pcards').scrollIntoView({behavior:'smooth',block:'start'})});
 const lsorted=[...T.log].sort((a,b)=>b.date.localeCompare(a.date));
 const lent=(e,open,tag)=>'<details class="en"'+(open?' open':'')+'><summary><div class="eh"><b>Day '+(days(T.termStart,e.date)+1)+'</b><span>'+fmtS(e.date)+' '+e.date.slice(0,4)+'</span>'+(tag?'<em>'+tag+'</em>':'')+'</div><p class="sm">'+esc(e.summary)+'</p></summary><div class="bd"><p>'+esc(e.summary)+'</p>'+(e.items&&e.items.length?'<ul>'+e.items.map(i=>'<li>'+esc(i.text)+'<br>'+src(i.source)+'</li>').join('')+'</ul>':'')+'</div></details>';
 const rows=[];
-if(!T.log.some(e=>e.date===today))rows.push('<li class="auto"><div class="en"><div class="eh"><b>Day '+day+'</b><span>'+fmtS(today)+' '+today.slice(0,4)+'</span><em>Today</em></div><p>No update yet today. The newest report is below.</p></div></li>');
-if(lsorted.length)rows.push('<li>'+lent(lsorted[0],true,lsorted[0].date===today?'Today':'Latest')+'</li>');
-const older=lsorted.slice(1);
+const tdy=lsorted.find(e=>e.date===today);
+rows.push(tdy?'<li>'+lent(tdy,true,'Today')+'</li>':'<li class="auto"><div class="en"><div class="eh"><b>Day '+day+'</b><span>'+fmtS(today)+' '+today.slice(0,4)+'</span><em>Today</em></div><p>No update for today yet. Today’s update is added in the evening. Earlier days are under Previous days.</p></div></li>');
+const older=lsorted.filter(e=>e.date!==today);
 if(older.length){const last=older[older.length-1];rows.push('<li class="prev"><details class="prevd"><summary><span class="pvt">Previous days</span><span class="pvc">'+older.length+' days · Day '+(days(T.termStart,last.date)+1)+' to Day '+(days(T.termStart,older[0].date)+1)+'</span></summary><div class="pvl">'+older.map(e=>lent(e,false,'')).join('')+'</div></details></li>')}
 log.innerHTML=rows.join('');
 np.innerHTML=(T.notPromised||[]).length?'<div class="notp"><b>What he declined to promise:</b> '+T.notPromised.map(n=>esc(n.text)+'<br>'+src(n.source)).join('<br>')+'</div>':'';
 const wkOK=r=>r&&r.date&&r.title&&/^https:\/\/(x|twitter)\.com\//.test(r.url);
 const wkDraw=extra=>{const m=new Map();[...(extra||[]),...(T.weeklyReports||[])].filter(wkOK).forEach(r=>m.set(r.date,r));const wk=[...m.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);
 if(wk.length){const a=wk[0],h=/^@\w{1,15}$/.test(a.handle||'')?a.handle:'@Mathaba2022',nm=a.author||'Therapy';
- $('#wkh').textContent=nm;$('#wkhd').textContent=h+' on X';$('#wka').href='https://x.com/'+h.slice(1);$('#wkqc').textContent=nm+' · '+h;
+ $('#wkh').textContent=nm;$('#wkhd').textContent=h+' on X';$('#wka').href='https://x.com/'+h.slice(1);
  $('#weekly').innerHTML=wk.map((r,n)=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.title)+'</a><small>'+(n===0?'Newest · ':'')+fmtS(r.date)+' '+r.date.slice(0,4)+'</small>'+(n===0?'<a class="go" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">Read it on X ↗</a>':'')+'</li>').join('');$('#weekly-sec').hidden=false}};
 wkDraw();
 (()=>{const q=$('#wkq');if(!q||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;q.classList.add('wkpre');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){q.classList.remove('wkpre');q.classList.add('wkin');io.disconnect()}}),{threshold:.35});io.observe(q)})();
 fetch('api/weekly').then(r=>r.ok?r.json():Promise.reject()).then(d=>wkDraw(d.reports)).catch(()=>{});
 const nl=$('#news'),ago=iso=>{const m=Math.round((Date.now()-Date.parse(iso))/6e4);return m<60?Math.max(m,1)+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' days ago'};
-fetch('api/news').then(r=>r.ok?r.json():Promise.reject()).then(d=>{const it=(d.items||[]).filter(i=>/^https:\/\//.test(i.link));
- nl.innerHTML=it.length?it.map(i=>'<li><a href="'+esc(i.link)+'" target="_blank" rel="noopener noreferrer">'+esc(i.title)+'</a><small>'+esc(i.source||'News')+(i.date?' · '+ago(i.date):'')+'</small></li>').join(''):'<li>No headlines found for the last 14 days.</li>'}).catch(()=>{nl.innerHTML='<li>Headlines unavailable right now.</li>'});
+const nDraw=it=>{nl.innerHTML=it.map(i=>'<li><a href="'+esc(i.link)+'" target="_blank" rel="noopener noreferrer">'+esc(i.title)+'</a><small>'+esc(i.source||'News')+(i.date?' · '+ago(i.date):'')+'</small></li>').join('')};
+const nOK=d=>((d&&d.items)||[]).filter(i=>i&&typeof i.title==='string'&&/^https:\/\//.test(i.link));
+let nSaved=[];try{nSaved=nOK(JSON.parse(localStorage.getItem('mm-news')||'null'))}catch(e){}
+if(nSaved.length)nDraw(nSaved);
+const nLoad=(n)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);
+ fetch('api/news',{signal:c.signal}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{clearTimeout(t);const it=nOK(d);
+  if(it.length){nDraw(it);try{localStorage.setItem('mm-news',JSON.stringify({items:it}))}catch(e){}}
+  else if(!nSaved.length)nl.innerHTML='<li>No headlines found for the last 14 days.</li>'})
+ .catch(()=>{clearTimeout(t);if(n<2)return setTimeout(()=>nLoad(n+1),2500);
+  if(!nSaved.length){nl.innerHTML='<li>Headlines didn’t load. <button type="button" class="nrt">Try again</button></li>';nl.querySelector('.nrt').onclick=()=>{nl.innerHTML='<li>Loading headlines…</li>';nLoad(1)}}})};
+nLoad(1);
 })();
 </script>
 <script>

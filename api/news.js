@@ -22,10 +22,13 @@ function parse(xml) {
 
 module.exports = async function handler(req, res) {
   try {
-    const r = await fetch(FEED, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; MayorMeter/1.0)' }, signal: AbortSignal.timeout(8000) });
-    if (!r.ok) throw new Error('feed ' + r.status);
-    const items = parse(await r.text());
-    res.setHeader('Cache-Control', 's-maxage=900, stale-while-revalidate=3600');
+    const get = () => fetch(FEED, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; MayorMeter/1.0)' }, signal: AbortSignal.timeout(6000) })
+      .then(r => { if (!r.ok) throw new Error('feed ' + r.status); return r.text(); });
+    let xml;
+    try { xml = await get(); } catch (e) { xml = await get(); } // one retry: the feed sometimes fails or is slow
+    const items = parse(xml);
+    // Let the edge keep serving the last good list for a day while it refreshes in the background.
+    res.setHeader('Cache-Control', 's-maxage=900, stale-while-revalidate=86400');
     res.status(200).json({ updated: new Date().toISOString(), items });
   } catch (e) {
     res.setHeader('Cache-Control', 's-maxage=60');
