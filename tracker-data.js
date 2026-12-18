@@ -103,6 +103,14 @@ window.TRACKER={
    "note": "Site visits only so far. Results will be logged here as they are reported.",
    "evidence": [
     {
+     "date": "2026-12-18",
+     "text": "Mashaba said the city will give Eskom its City Power skills needs within 10 days and is exploring an electricity buy-back scheme.",
+     "source": {
+      "title": "IOL — Mashaba says Joburg exploring electricity buy-back scheme as City Power faces pressure (18 Dec 2026)",
+      "url": "https://iol.co.za/news/politics/2026-12-18-mashaba-says-joburg-exploring-electricity-buy-back-scheme-as-city-power-faces-pressure/"
+     }
+    },
+    {
      "date": "2026-12-15",
      "text": "After meeting the electricity minister, the city may request Eskom specialists to help City Power, listing its needs within 10 days. No restored supply was reported.",
      "source": {
@@ -388,6 +396,26 @@ window.TRACKER={
   }
  ],
  "log": [
+  {
+   "date": "2026-12-18",
+   "summary": "Mashaba said the city is exploring a scheme to buy surplus electricity from residents and businesses, and will send Eskom a list of its skills needs within 10 days.",
+   "items": [
+    {
+     "text": "The idea came from talks with City Power's board after a meeting with Energy Minister Ramokgopa and Eskom executives earlier this week.",
+     "source": {
+      "title": "IOL — Mashaba says Joburg exploring electricity buy-back scheme as City Power faces pressure (18 Dec 2026)",
+      "url": "https://iol.co.za/news/politics/2026-12-18-mashaba-says-joburg-exploring-electricity-buy-back-scheme-as-city-power-faces-pressure/"
+     }
+    },
+    {
+     "text": "The city wants Eskom help with critical skills shortages at City Power and possible co-financing; its infrastructure backlog is put at R220 billion, R44 billion of it electricity.",
+     "source": {
+      "title": "IOL — Mashaba says Joburg exploring electricity buy-back scheme as City Power faces pressure (18 Dec 2026)",
+      "url": "https://iol.co.za/news/politics/2026-12-18-mashaba-says-joburg-exploring-electricity-buy-back-scheme-as-city-power-faces-pressure/"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "summary": "The debt disconnection drive met a billing dispute at The Firs in Rosebank, which says it owes nothing. Reuters reported that the ANC's control of finance complicates Mashaba's turnaround effort.",
@@ -792,7 +820,7 @@ window.TRACKER={
    "url": "https://x.com/mathaba2022/status/2133228654192636409"
   }
  ],
- "checked": "2026-12-17",
+ "checked": "2026-12-18",
  "coalition": [
   {
    "key": "herman-mashaba",
