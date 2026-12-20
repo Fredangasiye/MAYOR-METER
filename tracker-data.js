@@ -397,6 +397,19 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-19",
+   "summary": "Mashaba posted that health inspectors in the city's High Impact Service Delivery Drive found a spaza shop with a seller locked inside and toilet facilities in the food container.",
+   "items": [
+    {
+     "text": "He called the findings serious health and safety violations and said the city will enforce regulations and hold those responsible accountable.",
+     "source": {
+      "title": "IOL — Herman Mashaba shocked to find seller 'locked inside' spaza shop, ablution facilities inside food container (19 Dec 2026)",
+      "url": "https://iol.co.za/news/politics/2026-12-19-herman-mashaba-shocked-to-find-seller-locked-inside-spaza-shop-ablution-facilities-inside-food-container/"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "summary": "Mashaba said the city is exploring a scheme to buy surplus electricity from residents and businesses, and will send Eskom a list of its skills needs within 10 days.",
    "items": [
@@ -820,7 +833,7 @@ window.TRACKER={
    "url": "https://x.com/mathaba2022/status/2133228654192636409"
   }
  ],
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "coalition": [
   {
    "key": "herman-mashaba",
