@@ -397,6 +397,19 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-21",
+   "summary": "The City said it has collected more than R400 million above its December revenue target, lifting cash cover from 8 days to nearly 14.",
+   "items": [
+    {
+     "text": "The City credits the relaunched Operation Buya Mthetho credit-control drive in part, says it still owes creditors about R14 billion, and will keep disconnecting defaulters over the festive season.",
+     "source": {
+      "title": "IOL — Joburg collects R400m more than expected as Mashaba tackles City's cash crisis (21 Dec 2026)",
+      "url": "https://iol.co.za/news/south-africa/2026-12-21-joburg-collects-r400m-more-than-expected-as-mashaba-tackles-citys-cash-crisis/"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "summary": "Mashaba posted that health inspectors in the city's High Impact Service Delivery Drive found a spaza shop with a seller locked inside and toilet facilities in the food container.",
    "items": [
@@ -833,7 +846,7 @@ window.TRACKER={
    "url": "https://x.com/mathaba2022/status/2133228654192636409"
   }
  ],
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "coalition": [
   {
    "key": "herman-mashaba",
