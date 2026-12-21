@@ -1,4 +1,4 @@
-/* Skip Vercel Web Analytics on devices that opt out.
+/* Skip Vercel Web Analytics (and Google Tag Manager, see the head of each page) on devices that opt out.
    Open any page with ?notrack=1 to switch counting off on this device, ?notrack=0 to switch it back on.
    Or tap the "An Angasisye Innovation" line 5 times to toggle it (works inside the home-screen app too). */
 (function () {
