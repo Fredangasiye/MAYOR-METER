@@ -397,6 +397,19 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-22",
+   "summary": "Mashaba said the City is cutting electricity and other services at the Nigerian Consulate in Sandton over an alleged R8.1 million municipal debt.",
+   "items": [
+    {
+     "text": "He said the City owes creditors R14 billion and wants to recover R78 billion owed to it; the City says cash cover rose from 8 days to nearly 14 in under a month.",
+     "source": {
+      "title": "IOL — Mashaba switches off electricity at Nigerian Consulate over R8.1m debt (22 Dec 2026)",
+      "url": "https://iol.co.za/news/south-africa/2026-12-22-mashaba-switches-off-electricity-at-nigerian-consulate-over-r81m-debt/"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "summary": "The City said it has collected more than R400 million above its December revenue target, lifting cash cover from 8 days to nearly 14.",
    "items": [
@@ -846,7 +859,7 @@ window.TRACKER={
    "url": "https://x.com/mathaba2022/status/2133228654192636409"
   }
  ],
- "checked": "2026-12-21",
+ "checked": "2026-12-22",
  "coalition": [
   {
    "key": "herman-mashaba",
