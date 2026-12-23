@@ -3,7 +3,7 @@ window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
  "termStart": "2026-11-27",
- "updated": "2026-12-17",
+ "updated": "2026-12-23",
  "statuses": {
   "waiting": {
    "label": "Waiting",
@@ -396,6 +396,26 @@ window.TRACKER={
   }
  ],
  "log": [
+  {
+   "date": "2026-12-23",
+   "summary": "Mashaba said cutting water and electricity at the Nigerian Consulate in Sandton is by-law enforcement, not a political act; the consul-general accused him of playing to social media.",
+   "items": [
+    {
+     "text": "The City says the consulate owes more than R8 million. Mashaba said it hurts him that the City cannot pay its own providers, with about R14 billion owed.",
+     "source": {
+      "title": "EWN — Mashaba says Nigerian consulate disconnection is about by-law enforcement (23 Dec 2026)",
+      "url": "https://www.ewn.co.za/2026/12/23/mashaba-says-nigerian-consulate-disconnection-is-about-by-law-enforcement"
+     }
+    },
+    {
+     "text": "Mashaba also opened the reopened Jabulani pool in Soweto, which had closed in November when the City ran out of chlorine; a chlorine donation made the reopening possible.",
+     "source": {
+      "title": "TimesLIVE — WATCH | Herman Mashaba takes the plunge at reopened Jabulani pool (23 Dec 2026)",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-12-23-watch-herman-mashaba-takes-the-plunge-at-reopened-jabulani-pool/"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "summary": "Mashaba said the City is cutting electricity and other services at the Nigerian Consulate in Sandton over an alleged R8.1 million municipal debt.",
@@ -859,7 +879,7 @@ window.TRACKER={
    "url": "https://x.com/mathaba2022/status/2133228654192636409"
   }
  ],
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "coalition": [
   {
    "key": "herman-mashaba",
