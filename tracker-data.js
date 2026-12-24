@@ -3,7 +3,7 @@ window.TRACKER={
  "mayor": "Herman Mashaba",
  "party": "ActionSA",
  "termStart": "2026-11-27",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "statuses": {
   "waiting": {
    "label": "Waiting",
@@ -396,6 +396,19 @@ window.TRACKER={
   }
  ],
  "log": [
+  {
+   "date": "2026-12-24",
+   "summary": "The row over the cut-off of water and electricity at the Nigerian Consulate in Sandton grew, with Nigeria's high commissioner declining to meet Mashaba.",
+   "items": [
+    {
+     "text": "The City says the consulate owes R8.1 million. Mashaba defended the cut-off on SABC News, and the consul-general was due to meet him in the high commissioner's place.",
+     "source": {
+      "title": "IOL — Diplomatic row erupts after Johannesburg cuts utilities at Nigerian Consulate over R8m debt (24 Dec 2026)",
+      "url": "https://iol.co.za/news/south-africa/2026-12-24-diplomatic-row-erupts-after-johannesburg-cuts-utilities-at-nigerian-consulate-over-r8m-debt/"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "summary": "Mashaba said cutting water and electricity at the Nigerian Consulate in Sandton is by-law enforcement, not a political act; the consul-general accused him of playing to social media.",
@@ -879,7 +892,7 @@ window.TRACKER={
    "url": "https://x.com/Mathaba2022/status/2135829639603830970"
   }
  ],
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "coalition": [
   {
    "key": "herman-mashaba",
