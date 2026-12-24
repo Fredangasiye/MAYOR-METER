@@ -872,11 +872,11 @@ window.TRACKER={
  ],
  "weeklyReports": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "author": "Therapy",
    "handle": "@Mathaba2022",
-   "title": "Week 3 of the Joburg Performance Dashboard is out 📊",
-   "url": "https://x.com/mathaba2022/status/2133228654192636409"
+   "title": "Week 4 of the Joburg Performance Dashboard 📊",
+   "url": "https://x.com/Mathaba2022/status/2135829639603830970"
   }
  ],
  "checked": "2026-12-23",

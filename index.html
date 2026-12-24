@@ -516,7 +516,7 @@ if(older.length){const last=older[older.length-1];rows.push('<li class="prev"><d
 log.innerHTML=rows.join('');
 np.innerHTML=(T.notPromised||[]).length?'<div class="notp"><b>✋ What he declined to promise</b><br>'+T.notPromised.map(n=>esc(n.text)+'<br>'+src(n.source)).join('<br>')+'</div>':'';
 const wkOK=r=>r&&r.date&&r.title&&/^https:\/\/(x|twitter)\.com\//.test(r.url);
-const wkDraw=extra=>{const m=new Map();[...(extra||[]),...(T.weeklyReports||[])].filter(wkOK).forEach(r=>m.set(r.date,r));const wk=[...m.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);
+const wkDraw=extra=>{const m=new Map();[...(extra||[]),...(T.weeklyReports||[])].filter(wkOK).forEach(r=>m.set(r.date,r));const wk=[...m.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,1); // only the newest week shows; each new report replaces the last
 if(wk.length){const a=wk[0],h=/^@\w{1,15}$/.test(a.handle||'')?a.handle:'@Mathaba2022',nm=a.author||'Therapy';
  $('#wkh').textContent=nm;$('#wkhd').textContent=h+' on X';$('#wka').href='https://x.com/'+h.slice(1);
  $('#weekly').innerHTML=wk.map((r,n)=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.title)+'</a><small>'+(n===0?'Newest · ':'')+fmtS(r.date)+' '+r.date.slice(0,4)+'</small>'+(n===0?'<a class="go" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">Read it on X ↗</a>':'')+'</li>').join('');$('#weekly-sec').hidden=false}};
