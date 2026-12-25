@@ -397,6 +397,26 @@ window.TRACKER={
  ],
  "log": [
   {
+   "date": "2026-12-25",
+   "summary": "Mashaba said fixing the City's finances is his top priority for 2027, because unpaid providers are holding up water and electricity projects.",
+   "items": [
+    {
+     "text": "He said he knows of water and electricity projects on hold because service providers are not paid, and that the City will step up debt collection under Operation Buya Mthetho. He repeated his pledge of a Financial Turnaround Plan to council within 100 days.",
+     "source": {
+      "title": "IOL — Herman Mashaba vows financial crackdown as unpaid bills threaten Joburg projects (25 Dec 2026)",
+      "url": "https://iol.co.za/news/south-africa/2026-12-25-johannesburg-mayor-herman-mashaba-vows-financial-crackdown-as-unpaid-bills-threaten-city-projects/"
+     }
+    },
+    {
+     "text": "eNCA reported he warned the City cannot keep serving customers who do not pay their municipal bills.",
+     "source": {
+      "title": "eNCA — Mashaba puts Joburg financial turnaround at centre of 2027 plans (25 Dec 2026)",
+      "url": "https://www.enca.com/news-top-stories-videos/mashaba-puts-joburg-financial-turnaround-centre-2027-plans"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "summary": "The row over the cut-off of water and electricity at the Nigerian Consulate in Sandton grew, with Nigeria's high commissioner declining to meet Mashaba.",
    "items": [
@@ -892,7 +912,7 @@ window.TRACKER={
    "url": "https://x.com/Mathaba2022/status/2135829639603830970"
   }
  ],
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "coalition": [
   {
    "key": "herman-mashaba",
