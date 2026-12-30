@@ -905,6 +905,13 @@ window.TRACKER={
  ],
  "weeklyReports": [
   {
+   "date": "2026-12-30",
+   "author": "Therapy",
+   "handle": "@Mathaba2022",
+   "title": "Joburg Performance Dashboard weekly report",
+   "url": "https://x.com/Mathaba2022/status/2138297853780877625"
+  },
+  {
    "date": "2026-12-23",
    "author": "Therapy",
    "handle": "@Mathaba2022",
