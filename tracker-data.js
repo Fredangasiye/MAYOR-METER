@@ -919,7 +919,7 @@ window.TRACKER={
    "url": "https://x.com/Mathaba2022/status/2135829639603830970"
   }
  ],
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "coalition": [
   {
    "key": "herman-mashaba",
