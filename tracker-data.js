@@ -29,7 +29,7 @@ window.TRACKER={
    "text": "Present a 100-day action plan.",
    "reported": "2026-11-27",
    "source": {
-    "title": "Daily Maverick — Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
+    "title": "Daily Maverick \u2014 Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
     "url": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/"
    },
    "due": "2026-12-04",
@@ -40,15 +40,15 @@ window.TRACKER={
      "date": "2026-12-07",
      "text": "He announced the 100-day action plan on 7 December, three days after the 4 December date.",
      "source": {
-      "title": "Mail & Guardian — Water, electricity and infrastructure top Mashaba’s 100-day plan for Joburg (7 Dec 2026)",
+      "title": "Mail & Guardian \u2014 Water, electricity and infrastructure top Mashaba\u2019s 100-day plan for Joburg (7 Dec 2026)",
       "url": "https://mg.co.za/news/south-africa/2026-12-07-water-electricity-and-infrastructure-top-mashaba-s-100-day-plan-for-joburg/"
      }
     },
     {
      "date": "2026-12-04",
-     "text": "The mayor’s office confirmed that he would formally announce the full 100-day plan in the council chambers on Monday afternoon (7 December), after the 4 December date.",
+     "text": "The mayor\u2019s office confirmed that he would formally announce the full 100-day plan in the council chambers on Monday afternoon (7 December), after the 4 December date.",
      "source": {
-      "title": "The Citizen — Mashaba’s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
+      "title": "The Citizen \u2014 Mashaba\u2019s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
       "url": "https://www.citizen.co.za/news/mashaba-confirms-he-wants-facilities-for-home-affairs-to-deal-with-undocumented-foreigners/"
      }
     }
@@ -62,7 +62,7 @@ window.TRACKER={
    "text": "Personally lead the water crisis action plan.",
    "reported": "2026-11-26",
    "source": {
-    "title": "Mail & Guardian — Mashaba’s blueprint for a new Joburg (26 Nov 2026)",
+    "title": "Mail & Guardian \u2014 Mashaba\u2019s blueprint for a new Joburg (26 Nov 2026)",
     "url": "https://mg.co.za/politics/2026-11-26-mashaba-s-blueprint-for-a-new-joburg/"
    },
    "due": null,
@@ -73,15 +73,15 @@ window.TRACKER={
      "date": "2026-12-07",
      "text": "The 100-day plan commits to a Water Crisis Action Plan within 100 days, aiming to stabilise water supply within two years. No restored supply was reported.",
      "source": {
-      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "title": "ActionSA \u2014 Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
       "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
      }
     },
     {
      "date": "2026-11-29",
-     "text": "He assessed the city’s water and electricity crises and inner-city conditions on visits during his first weekend in office. No restoration results have been reported yet.",
+     "text": "He assessed the city\u2019s water and electricity crises and inner-city conditions on visits during his first weekend in office. No restoration results have been reported yet.",
      "source": {
-      "title": "Daily Maverick — Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
+      "title": "Daily Maverick \u2014 Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
       "url": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/"
      }
     }
@@ -92,10 +92,10 @@ window.TRACKER={
   {
    "id": "p03",
    "category": "Water and electricity",
-   "text": "Make fixing the water crisis and electricity outages one of the administration’s first priorities.",
+   "text": "Make fixing the water crisis and electricity outages one of the administration\u2019s first priorities.",
    "reported": "2026-11-27",
    "source": {
-    "title": "EWN — Mashaba promises to prioritise Joburg’s water crisis and electricity outages (28 Nov 2026)",
+    "title": "EWN \u2014 Mashaba promises to prioritise Joburg\u2019s water crisis and electricity outages (28 Nov 2026)",
     "url": "https://www.ewn.co.za/2026/11/28/mashaba-promises-to-prioritise-joburgs-water-crisis-and-electricity-outages"
    },
    "due": null,
@@ -106,7 +106,7 @@ window.TRACKER={
      "date": "2026-12-18",
      "text": "Mashaba said the city will give Eskom its City Power skills needs within 10 days and is exploring an electricity buy-back scheme.",
      "source": {
-      "title": "IOL — Mashaba says Joburg exploring electricity buy-back scheme as City Power faces pressure (18 Dec 2026)",
+      "title": "IOL \u2014 Mashaba says Joburg exploring electricity buy-back scheme as City Power faces pressure (18 Dec 2026)",
       "url": "https://iol.co.za/news/politics/2026-12-18-mashaba-says-joburg-exploring-electricity-buy-back-scheme-as-city-power-faces-pressure/"
      }
     },
@@ -114,7 +114,7 @@ window.TRACKER={
      "date": "2026-12-15",
      "text": "After meeting the electricity minister, the city may request Eskom specialists to help City Power, listing its needs within 10 days. No restored supply was reported.",
      "source": {
-      "title": "YFM — Mashaba secures Eskom reprieve as Joburg gets until January to table R6bn debt repayment plan (15 Dec 2026)",
+      "title": "YFM \u2014 Mashaba secures Eskom reprieve as Joburg gets until January to table R6bn debt repayment plan (15 Dec 2026)",
       "url": "https://www.yfm.co.za/2026/12/15/mashaba-secures-eskom-reprieve-as-joburg-gets-until-january-to-table-r6bn-debt-repayment-plan/"
      }
     },
@@ -122,7 +122,7 @@ window.TRACKER={
      "date": "2026-12-08",
      "text": "He said savings from cutting political office posts will go to recruiting qualified water and electricity technicians. No hires or restored supply were reported.",
      "source": {
-      "title": "The Citizen — Mashaba to cut more than 50 positions in mayor’s and MMCs’ offices (8 Dec 2026)",
+      "title": "The Citizen \u2014 Mashaba to cut more than 50 positions in mayor\u2019s and MMCs\u2019 offices (8 Dec 2026)",
       "url": "https://www.citizen.co.za/news/south-africa/politics/mashaba-to-cut-more-than-50-positions-in-mayors-and-mmcs-offices/"
      }
     },
@@ -130,15 +130,15 @@ window.TRACKER={
      "date": "2026-12-07",
      "text": "The 100-day plan commits to a Water Crisis Action Plan within 100 days, aiming to stabilise water supply within two years. No restored supply was reported.",
      "source": {
-      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "title": "ActionSA \u2014 Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
       "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
      }
     },
     {
      "date": "2026-11-29",
-     "text": "He assessed the city’s water and electricity crises and inner-city conditions on visits during his first weekend in office. No restoration results have been reported yet.",
+     "text": "He assessed the city\u2019s water and electricity crises and inner-city conditions on visits during his first weekend in office. No restoration results have been reported yet.",
      "source": {
-      "title": "Daily Maverick — Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
+      "title": "Daily Maverick \u2014 Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
       "url": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/"
      }
     }
@@ -152,7 +152,7 @@ window.TRACKER={
    "text": "Take over derelict and hijacked buildings and put them on the market for private-sector proposals within 100 days.",
    "reported": "2026-11-27",
    "source": {
-    "title": "The Citizen — Mashaba faces the test of keeping his promises after winning Johannesburg mayorship (27 Nov 2026)",
+    "title": "The Citizen \u2014 Mashaba faces the test of keeping his promises after winning Johannesburg mayorship (27 Nov 2026)",
     "url": "https://www.citizen.co.za/alex-news/news-headlines/local-news/2026/11/27/mashaba-faces-the-test-of-keeping-his-promises-after-winning-johannesburg-mayorship/"
    },
    "due": "2027-03-06",
@@ -163,7 +163,7 @@ window.TRACKER={
      "date": "2026-12-07",
      "text": "The plan promises a council report within 100 days identifying derelict and hijacked buildings and the process for returning them to use. No building has been released.",
      "source": {
-      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "title": "ActionSA \u2014 Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
       "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
      }
     }
@@ -177,18 +177,18 @@ window.TRACKER={
    "text": "Revive the Inner-City Rejuvenation Plan from his first term, releasing derelict buildings for affordable housing and small-business space.",
    "reported": "2026-11-29",
    "source": {
-    "title": "Daily Maverick — Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
+    "title": "Daily Maverick \u2014 Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
     "url": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/"
    },
    "due": null,
    "status": "waiting",
-   "note": "He assessed inner-city conditions on 28–29 November and pledged the revival again on 7 December.",
+   "note": "He assessed inner-city conditions on 28\u201329 November and pledged the revival again on 7 December.",
    "evidence": [
     {
      "date": "2026-12-07",
      "text": "The 100-day plan says the city will revive the Inner-City Rejuvenation Programme from his first term.",
      "source": {
-      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "title": "ActionSA \u2014 Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
       "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
      }
     }
@@ -202,7 +202,7 @@ window.TRACKER={
    "text": "Run a skills audit of municipal staff, starting with senior management, within his first 90 days.",
    "reported": "2026-11-26",
    "source": {
-    "title": "Mail & Guardian — Mashaba’s blueprint for a new Joburg (26 Nov 2026)",
+    "title": "Mail & Guardian \u2014 Mashaba\u2019s blueprint for a new Joburg (26 Nov 2026)",
     "url": "https://mg.co.za/politics/2026-11-26-mashaba-s-blueprint-for-a-new-joburg/"
    },
    "due": "2027-02-24",
@@ -213,7 +213,7 @@ window.TRACKER={
      "date": "2026-12-07",
      "text": "The 100-day plan says a skills audit of senior and middle management will be initiated within 100 days. The earlier pledge was 90 days.",
      "source": {
-      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "title": "ActionSA \u2014 Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
       "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
      }
     }
@@ -224,10 +224,10 @@ window.TRACKER={
   {
    "id": "p07",
    "category": "Money and budget",
-   "text": "Table an adjustment budget in February to put the city’s unfunded budget on a sustainable footing.",
+   "text": "Table an adjustment budget in February to put the city\u2019s unfunded budget on a sustainable footing.",
    "reported": "2026-11-27",
    "source": {
-    "title": "The Citizen — Mashaba faces the test of keeping his promises after winning Johannesburg mayorship (27 Nov 2026)",
+    "title": "The Citizen \u2014 Mashaba faces the test of keeping his promises after winning Johannesburg mayorship (27 Nov 2026)",
     "url": "https://www.citizen.co.za/alex-news/news-headlines/local-news/2026/11/27/mashaba-faces-the-test-of-keeping-his-promises-after-winning-johannesburg-mayorship/"
    },
    "due": "2027-02-28",
@@ -243,7 +243,7 @@ window.TRACKER={
    "text": "Table the employment of 500 additional police officers in the adjustment budget.",
    "reported": "2026-11-04",
    "source": {
-    "title": "Sunday World — Mashaba vows to scrap Joburg entities, appoint 500 new cops (Nov 2026)",
+    "title": "Sunday World \u2014 Mashaba vows to scrap Joburg entities, appoint 500 new cops (Nov 2026)",
     "url": "https://sundayworld.co.za/big-reads/mashaba-vows-to-scrap-joburg-entities-appoint-500-new-cops/"
    },
    "due": "2027-02-28",
@@ -254,7 +254,7 @@ window.TRACKER={
      "date": "2026-12-07",
      "text": "The 100-day plan promises to initiate annual recruitment to increase metro police numbers. It gives no figure.",
      "source": {
-      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "title": "ActionSA \u2014 Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
       "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
      }
     }
@@ -268,7 +268,7 @@ window.TRACKER={
    "text": "Present a report to council within 100 days proposing that municipal entities be scrapped.",
    "reported": "2026-11-04",
    "source": {
-    "title": "Sunday World — Mashaba vows to scrap Joburg entities, appoint 500 new cops (Nov 2026)",
+    "title": "Sunday World \u2014 Mashaba vows to scrap Joburg entities, appoint 500 new cops (Nov 2026)",
     "url": "https://sundayworld.co.za/big-reads/mashaba-vows-to-scrap-joburg-entities-appoint-500-new-cops/"
    },
    "due": "2027-03-06",
@@ -279,7 +279,7 @@ window.TRACKER={
      "date": "2026-12-07",
      "text": "The plan promises an institutional review within 100 days, with municipal entities to be brought into the administration as business units. No report has gone to council.",
      "source": {
-      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "title": "ActionSA \u2014 Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
       "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
      }
     }
@@ -293,7 +293,7 @@ window.TRACKER={
    "text": "Introduce an open tender system.",
    "reported": "2026-11-27",
    "source": {
-    "title": "The Citizen — Joburg’s new mayor ‘has little patience for nonsense’ (Nov 2026)",
+    "title": "The Citizen \u2014 Joburg\u2019s new mayor \u2018has little patience for nonsense\u2019 (Nov 2026)",
     "url": "https://www.citizen.co.za/network-news/lnn/article/joburgs-new-mayor-has-little-patience-for-nonsense/"
    },
    "due": null,
@@ -309,7 +309,7 @@ window.TRACKER={
    "text": "Audit RDP homes.",
    "reported": "2026-11-27",
    "source": {
-    "title": "The Citizen — Joburg’s new mayor ‘has little patience for nonsense’ (Nov 2026)",
+    "title": "The Citizen \u2014 Joburg\u2019s new mayor \u2018has little patience for nonsense\u2019 (Nov 2026)",
     "url": "https://www.citizen.co.za/network-news/lnn/article/joburgs-new-mayor-has-little-patience-for-nonsense/"
    },
    "due": null,
@@ -320,7 +320,7 @@ window.TRACKER={
      "date": "2026-12-04",
      "text": "He said the city will begin an audit of every RDP house to find hijacked or unlawfully occupied properties. No start has been reported.",
      "source": {
-      "title": "The Citizen — Mashaba’s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
+      "title": "The Citizen \u2014 Mashaba\u2019s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
       "url": "https://www.citizen.co.za/news/mashaba-confirms-he-wants-facilities-for-home-affairs-to-deal-with-undocumented-foreigners/"
      }
     }
@@ -331,10 +331,10 @@ window.TRACKER={
   {
    "id": "p12",
    "category": "Governance",
-   "text": "Deliver a 400-day action plan to tackle the city’s challenges, as reported.",
+   "text": "Deliver a 400-day action plan to tackle the city\u2019s challenges, as reported.",
    "reported": "2026-11-27",
    "source": {
-    "title": "The Citizen — Joburg’s new mayor ‘has little patience for nonsense’ (Nov 2026)",
+    "title": "The Citizen \u2014 Joburg\u2019s new mayor \u2018has little patience for nonsense\u2019 (Nov 2026)",
     "url": "https://www.citizen.co.za/network-news/lnn/article/joburgs-new-mayor-has-little-patience-for-nonsense/"
    },
    "due": null,
@@ -350,7 +350,7 @@ window.TRACKER={
    "text": "Make stricter immigration enforcement a focus of his first 100 days.",
    "reported": "2026-11-26",
    "source": {
-    "title": "Mail & Guardian — Mashaba’s blueprint for a new Joburg (26 Nov 2026)",
+    "title": "Mail & Guardian \u2014 Mashaba\u2019s blueprint for a new Joburg (26 Nov 2026)",
     "url": "https://mg.co.za/politics/2026-11-26-mashaba-s-blueprint-for-a-new-joburg/"
    },
    "due": "2027-03-06",
@@ -361,7 +361,7 @@ window.TRACKER={
      "date": "2026-12-14",
      "text": "Mashaba led a City enforcement operation at Balfour Park, Highlands North, where a man allegedly without valid immigration documents was arrested.",
      "source": {
-      "title": "IOL — Joburg Mayor Herman Mashaba shuts down Balfour Park businesses over R1.5m municipal debt (14 Dec 2026)",
+      "title": "IOL \u2014 Joburg Mayor Herman Mashaba shuts down Balfour Park businesses over R1.5m municipal debt (14 Dec 2026)",
       "url": "https://iol.co.za/news/south-africa/2026-12-14-joburg-mayor-herman-mashaba-shuts-down-balfour-park-businesses-over-r15m-municipal-debt/"
      }
     },
@@ -369,7 +369,7 @@ window.TRACKER={
      "date": "2026-12-07",
      "text": "The plan promises agreements with SAPS, Home Affairs and Justice within 100 days so metro police can check documents, plus city-funded deportation processing facilities.",
      "source": {
-      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "title": "ActionSA \u2014 Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
       "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
      }
     },
@@ -377,7 +377,7 @@ window.TRACKER={
      "date": "2026-12-03",
      "text": "A joint metro police and SAPS operation in Roodepoort targeted illegal mining, undocumented migrants and by-law offenders. Undocumented migrants were arrested; no number was disclosed.",
      "source": {
-      "title": "Head Topics, summarising The Star — Arrests made during Operation Fix Joburg crackdown in Roodepoort (4 Dec 2026)",
+      "title": "Head Topics, summarising The Star \u2014 Arrests made during Operation Fix Joburg crackdown in Roodepoort (4 Dec 2026)",
       "url": "https://za.headtopics.com/news/arrests-made-during-operation-fix-joburg-crackdown-in-90443003"
      }
     }
@@ -388,14 +388,40 @@ window.TRACKER={
  ],
  "notPromised": [
   {
-   "text": "He said it would be unfair to promise to repair all of the city’s streetlights within 100 days.",
+   "text": "He said it would be unfair to promise to repair all of the city\u2019s streetlights within 100 days.",
    "source": {
-    "title": "Mail & Guardian — Mashaba’s blueprint for a new Joburg (26 Nov 2026)",
+    "title": "Mail & Guardian \u2014 Mashaba\u2019s blueprint for a new Joburg (26 Nov 2026)",
     "url": "https://mg.co.za/politics/2026-11-26-mashaba-s-blueprint-for-a-new-joburg/"
    }
   }
  ],
  "log": [
+  {
+   "date": "2027-01-01",
+   "summary": "A year-end preview says Mashaba intends to revisit the R10 billion Samwu deal, which could strain his largest coalition partner, and promises a skills audit from the start of 2027.",
+   "items": [
+    {
+     "text": "The Citizen says coalition cohesion will not happen \"by chance\", and repeats the 100-day priority of a comprehensive water action plan.",
+     "source": {
+      "title": "The Citizen \u2014 Johannesburg in 2027: What Mashaba's administration will need to get right (1 Jan 2027)",
+      "url": "https://www.citizen.co.za/news/south-africa/politics/johannesburg-2027-what-mashaba-administration-get-right-next-year/"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "summary": "Under Operation Buya Mthetho the City cut water at a Fourways apartment complex over R11.5 million in debt, and the landlord made a first R800,000 payment.",
+   "items": [
+    {
+     "text": "Mashaba confirmed the first payment and warned other large defaulters. Power and water cuts were also reported at properties in Sandton, Rosebank and Dainfern.",
+     "source": {
+      "title": "SNL24 \u2014 Landlord pays R800k after water cut at flats (31 Dec 2026)",
+      "url": "https://www.snl24.com/news/landlord-pays-r800k-after-water-cut-at-flats-20261231/"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "summary": "Mashaba said fixing the City's finances is his top priority for 2027, because unpaid providers are holding up water and electricity projects.",
@@ -403,14 +429,14 @@ window.TRACKER={
     {
      "text": "He said he knows of water and electricity projects on hold because service providers are not paid, and that the City will step up debt collection under Operation Buya Mthetho. He repeated his pledge of a Financial Turnaround Plan to council within 100 days.",
      "source": {
-      "title": "IOL — Herman Mashaba vows financial crackdown as unpaid bills threaten Joburg projects (25 Dec 2026)",
+      "title": "IOL \u2014 Herman Mashaba vows financial crackdown as unpaid bills threaten Joburg projects (25 Dec 2026)",
       "url": "https://iol.co.za/news/south-africa/2026-12-25-johannesburg-mayor-herman-mashaba-vows-financial-crackdown-as-unpaid-bills-threaten-city-projects/"
      }
     },
     {
      "text": "eNCA reported he warned the City cannot keep serving customers who do not pay their municipal bills.",
      "source": {
-      "title": "eNCA — Mashaba puts Joburg financial turnaround at centre of 2027 plans (25 Dec 2026)",
+      "title": "eNCA \u2014 Mashaba puts Joburg financial turnaround at centre of 2027 plans (25 Dec 2026)",
       "url": "https://www.enca.com/news-top-stories-videos/mashaba-puts-joburg-financial-turnaround-centre-2027-plans"
      }
     }
@@ -423,7 +449,7 @@ window.TRACKER={
     {
      "text": "The City says the consulate owes R8.1 million. Mashaba defended the cut-off on SABC News, and the consul-general was due to meet him in the high commissioner's place.",
      "source": {
-      "title": "IOL — Diplomatic row erupts after Johannesburg cuts utilities at Nigerian Consulate over R8m debt (24 Dec 2026)",
+      "title": "IOL \u2014 Diplomatic row erupts after Johannesburg cuts utilities at Nigerian Consulate over R8m debt (24 Dec 2026)",
       "url": "https://iol.co.za/news/south-africa/2026-12-24-diplomatic-row-erupts-after-johannesburg-cuts-utilities-at-nigerian-consulate-over-r8m-debt/"
      }
     }
@@ -436,14 +462,14 @@ window.TRACKER={
     {
      "text": "The City says the consulate owes more than R8 million. Mashaba said it hurts him that the City cannot pay its own providers, with about R14 billion owed.",
      "source": {
-      "title": "EWN — Mashaba says Nigerian consulate disconnection is about by-law enforcement (23 Dec 2026)",
+      "title": "EWN \u2014 Mashaba says Nigerian consulate disconnection is about by-law enforcement (23 Dec 2026)",
       "url": "https://www.ewn.co.za/2026/12/23/mashaba-says-nigerian-consulate-disconnection-is-about-by-law-enforcement"
      }
     },
     {
      "text": "Mashaba also opened the reopened Jabulani pool in Soweto, which had closed in November when the City ran out of chlorine; a chlorine donation made the reopening possible.",
      "source": {
-      "title": "TimesLIVE — WATCH | Herman Mashaba takes the plunge at reopened Jabulani pool (23 Dec 2026)",
+      "title": "TimesLIVE \u2014 WATCH | Herman Mashaba takes the plunge at reopened Jabulani pool (23 Dec 2026)",
       "url": "https://www.timeslive.co.za/news/south-africa/2026-12-23-watch-herman-mashaba-takes-the-plunge-at-reopened-jabulani-pool/"
      }
     }
@@ -456,7 +482,7 @@ window.TRACKER={
     {
      "text": "He said the City owes creditors R14 billion and wants to recover R78 billion owed to it; the City says cash cover rose from 8 days to nearly 14 in under a month.",
      "source": {
-      "title": "IOL — Mashaba switches off electricity at Nigerian Consulate over R8.1m debt (22 Dec 2026)",
+      "title": "IOL \u2014 Mashaba switches off electricity at Nigerian Consulate over R8.1m debt (22 Dec 2026)",
       "url": "https://iol.co.za/news/south-africa/2026-12-22-mashaba-switches-off-electricity-at-nigerian-consulate-over-r81m-debt/"
      }
     }
@@ -469,7 +495,7 @@ window.TRACKER={
     {
      "text": "The City credits the relaunched Operation Buya Mthetho credit-control drive in part, says it still owes creditors about R14 billion, and will keep disconnecting defaulters over the festive season.",
      "source": {
-      "title": "IOL — Joburg collects R400m more than expected as Mashaba tackles City's cash crisis (21 Dec 2026)",
+      "title": "IOL \u2014 Joburg collects R400m more than expected as Mashaba tackles City's cash crisis (21 Dec 2026)",
       "url": "https://iol.co.za/news/south-africa/2026-12-21-joburg-collects-r400m-more-than-expected-as-mashaba-tackles-citys-cash-crisis/"
      }
     }
@@ -482,7 +508,7 @@ window.TRACKER={
     {
      "text": "He called the findings serious health and safety violations and said the city will enforce regulations and hold those responsible accountable.",
      "source": {
-      "title": "IOL — Herman Mashaba shocked to find seller 'locked inside' spaza shop, ablution facilities inside food container (19 Dec 2026)",
+      "title": "IOL \u2014 Herman Mashaba shocked to find seller 'locked inside' spaza shop, ablution facilities inside food container (19 Dec 2026)",
       "url": "https://iol.co.za/news/politics/2026-12-19-herman-mashaba-shocked-to-find-seller-locked-inside-spaza-shop-ablution-facilities-inside-food-container/"
      }
     }
@@ -495,14 +521,14 @@ window.TRACKER={
     {
      "text": "The idea came from talks with City Power's board after a meeting with Energy Minister Ramokgopa and Eskom executives earlier this week.",
      "source": {
-      "title": "IOL — Mashaba says Joburg exploring electricity buy-back scheme as City Power faces pressure (18 Dec 2026)",
+      "title": "IOL \u2014 Mashaba says Joburg exploring electricity buy-back scheme as City Power faces pressure (18 Dec 2026)",
       "url": "https://iol.co.za/news/politics/2026-12-18-mashaba-says-joburg-exploring-electricity-buy-back-scheme-as-city-power-faces-pressure/"
      }
     },
     {
      "text": "The city wants Eskom help with critical skills shortages at City Power and possible co-financing; its infrastructure backlog is put at R220 billion, R44 billion of it electricity.",
      "source": {
-      "title": "IOL — Mashaba says Joburg exploring electricity buy-back scheme as City Power faces pressure (18 Dec 2026)",
+      "title": "IOL \u2014 Mashaba says Joburg exploring electricity buy-back scheme as City Power faces pressure (18 Dec 2026)",
       "url": "https://iol.co.za/news/politics/2026-12-18-mashaba-says-joburg-exploring-electricity-buy-back-scheme-as-city-power-faces-pressure/"
      }
     }
@@ -515,21 +541,21 @@ window.TRACKER={
     {
      "text": "The city cut water at The Firs over a claimed R27 million debt and later said R500,000 was paid and mall services restored; the attached hotel stays disconnected.",
      "source": {
-      "title": "Financial Mail — How Mashaba’s water-cutting blitz laid bare a hotel rift (17 Dec 2026)",
+      "title": "Financial Mail \u2014 How Mashaba\u2019s water-cutting blitz laid bare a hotel rift (17 Dec 2026)",
       "url": "https://fm.co.za/news-and-fox/2026-12-17-how-mashaba-s-water-cutting-blitz-laid-bare-a-hotel-rift/"
      }
     },
     {
      "text": "The Firs says it owes nothing and the debt belongs to the neighbouring hotel, which shares a water line but has a separate account.",
      "source": {
-      "title": "Financial Mail — How Mashaba’s water-cutting blitz laid bare a hotel rift (17 Dec 2026)",
+      "title": "Financial Mail \u2014 How Mashaba\u2019s water-cutting blitz laid bare a hotel rift (17 Dec 2026)",
       "url": "https://fm.co.za/news-and-fox/2026-12-17-how-mashaba-s-water-cutting-blitz-laid-bare-a-hotel-rift/"
      }
     },
     {
      "text": "The report says the ANC secured control of the finance portfolio despite winning about 20% of the vote; the city has eight days of cash.",
      "source": {
-      "title": "CNBC Africa (Reuters) — New Johannesburg mayor’s ANC alliance complicates his campaign to fix the city (17 Dec 2026)",
+      "title": "CNBC Africa (Reuters) \u2014 New Johannesburg mayor\u2019s ANC alliance complicates his campaign to fix the city (17 Dec 2026)",
       "url": "https://www.cnbcafrica.com/2026/new-johannesburg-mayors-anc-alliance-complicates-his-campaign-to-fix-the-city"
      }
     }
@@ -542,21 +568,21 @@ window.TRACKER={
     {
      "text": "After R1 billion was paid, just over R6 billion is outstanding; the city must keep paying its current monthly bills while it prepares the repayment proposal.",
      "source": {
-      "title": "Daily Maverick — Joburg’s Eskom debt jumps from R5bn to R7.3bn as Mashaba scrambles to steady finances (16 Dec 2026)",
+      "title": "Daily Maverick \u2014 Joburg\u2019s Eskom debt jumps from R5bn to R7.3bn as Mashaba scrambles to steady finances (16 Dec 2026)",
       "url": "https://www.dailymaverick.co.za/article/2026-12-16-joburgs-eskom-debt-jumps-from-r5bn-to-r73bn-as-mashaba-scrambles-to-steady-finances/"
      }
     },
     {
      "text": "Eskom is to provide technical expertise to City Power; the city has 10 days to list the specialists it needs.",
      "source": {
-      "title": "YFM — Mashaba secures Eskom reprieve as Joburg gets until January to table R6bn debt repayment plan (15 Dec 2026)",
+      "title": "YFM \u2014 Mashaba secures Eskom reprieve as Joburg gets until January to table R6bn debt repayment plan (15 Dec 2026)",
       "url": "https://www.yfm.co.za/2026/12/15/mashaba-secures-eskom-reprieve-as-joburg-gets-until-january-to-table-r6bn-debt-repayment-plan/"
      }
     },
     {
      "text": "Two non-compliant brick structures were demolished in Kya Sands in an operation targeting unpaid bills and illegal building.",
      "source": {
-      "title": "IOL — Mashaba demolishes illegal buildings in Kya Sands (16 Dec 2026)",
+      "title": "IOL \u2014 Mashaba demolishes illegal buildings in Kya Sands (16 Dec 2026)",
       "url": "https://iol.co.za/the-star/city-watch/2026-12-16-mashaba-demolishes-illegal-buildings-in-kya-sands/"
      }
     }
@@ -569,7 +595,7 @@ window.TRACKER={
     {
      "text": "He put the city's debtors' book at R78 billion and said weekly collection targets under Operation Buya Mthetho are at least R100 million.",
      "source": {
-      "title": "IOL — Joburg collects R200m in unpaid debt in one week, says Mashaba (15 Dec 2026)",
+      "title": "IOL \u2014 Joburg collects R200m in unpaid debt in one week, says Mashaba (15 Dec 2026)",
       "url": "https://iol.co.za/news/politics/2026-12-15-joburg-collects-r200m-in-unpaid-debt-in-one-week-says-mashaba/"
      }
     }
@@ -582,28 +608,28 @@ window.TRACKER={
     {
      "text": "Businesses at a Balfour Park property said to owe over R1.5 million were shut and its water and electricity cut; a man allegedly without valid immigration documents was arrested.",
      "source": {
-      "title": "IOL — Joburg Mayor Herman Mashaba shuts down Balfour Park businesses over R1.5m municipal debt (14 Dec 2026)",
+      "title": "IOL \u2014 Joburg Mayor Herman Mashaba shuts down Balfour Park businesses over R1.5m municipal debt (14 Dec 2026)",
       "url": "https://iol.co.za/news/south-africa/2026-12-14-joburg-mayor-herman-mashaba-shuts-down-balfour-park-businesses-over-r15m-municipal-debt/"
      }
     },
     {
      "text": "Mashaba says the city has collected over R200 million since Operation Buya Mthetho restarted on 9 December.",
      "source": {
-      "title": "eNCA — Joburg Mayor Herman Mashaba leads law enforcement crackdown (14 Dec 2026)",
+      "title": "eNCA \u2014 Joburg Mayor Herman Mashaba leads law enforcement crackdown (14 Dec 2026)",
       "url": "https://www.enca.com/news/joburg-mayor-herman-mashaba-leads-law-enforcement-crackdown"
      }
     },
     {
      "text": "City Power reported 4,308 outstanding fault calls, while Joburg Water said bulk supply constraints since about 9 December were affecting several areas.",
      "source": {
-      "title": "Sowetan — Joburg residents face prolonged power and water outages (14 Dec 2026)",
+      "title": "Sowetan \u2014 Joburg residents face prolonged power and water outages (14 Dec 2026)",
       "url": "https://www.sowetan.co.za/news/2026-12-14-joburg-residents-face-prolonged-power-and-water-outages/"
      }
     },
     {
      "text": "Only 69 of Pikitup's 204 refuse vehicles are working, and Rea Vaya suspended services on 11 December over delayed payments to operators.",
      "source": {
-      "title": "Daily Maverick — It's rubbish: Joburg residents hit by service delivery failures on multiple fronts (14 Dec 2026)",
+      "title": "Daily Maverick \u2014 It's rubbish: Joburg residents hit by service delivery failures on multiple fronts (14 Dec 2026)",
       "url": "https://www.dailymaverick.co.za/article/2026-12-14-its-rubbish-joburg-residents-hit-by-service-delivery-failures-on-multiple-fronts/"
      }
     }
@@ -616,7 +642,7 @@ window.TRACKER={
     {
      "text": "The freeze covers staff at the city and entities such as City Power, Joburg Water and Pikitup, with fears of industrial action reported.",
      "source": {
-      "title": "The National — Bonus freeze to affect 35 000 city employees in Johannesburg (13 Dec 2026)",
+      "title": "The National \u2014 Bonus freeze to affect 35 000 city employees in Johannesburg (13 Dec 2026)",
       "url": "https://thenational.co.za/news/2026-12-13-bonus-freeze-to-affect-35-000-city-employees-in-johannesburg/"
      }
     }
@@ -629,28 +655,28 @@ window.TRACKER={
     {
      "text": "The free first 6 kilolitres will stay only for indigent households; the EFF backed the plan while Cosatu and Abahlali baseMjondolo objected.",
      "source": {
-      "title": "Sowetan — Mashaba's free water axe sparks working-class fury (11 Dec 2026)",
+      "title": "Sowetan \u2014 Mashaba's free water axe sparks working-class fury (11 Dec 2026)",
       "url": "https://www.sowetan.co.za/news/2026-12-11-mashabas-free-water-axe-sparks-working-class-fury/"
      }
     },
     {
      "text": "The mosque says its cut-off stems from a property rates dispute, not unpaid water, and hopes to reach agreement with the city.",
      "source": {
-      "title": "EWN — Joburg mosque disputes Mashaba's R20.5m debt claim after municipal water cut (11 Dec 2026)",
+      "title": "EWN \u2014 Joburg mosque disputes Mashaba's R20.5m debt claim after municipal water cut (11 Dec 2026)",
       "url": "https://www.ewn.co.za/joburg-mosque-disputes-mashabas-r205m-debt-claim-after-municipal-water-cut"
      }
     },
     {
      "text": "Mashaba wants to collect 90% of what is owed and about R100 million a week; analysts note the ANC still controls the finance portfolios.",
      "source": {
-      "title": "The Citizen — Mashaba's harsh medicine to fix Joburg will be hard (11 Dec 2026)",
+      "title": "The Citizen \u2014 Mashaba's harsh medicine to fix Joburg will be hard (11 Dec 2026)",
       "url": "https://www.citizen.co.za/news/mashabas-harsh-medicine-to-fix-joburg-will-be-hard-experts-say/"
      }
     },
     {
      "text": "Councillors voted 127 to 92, with 22 abstentions, for a pay rise of up to 4%; the ANC and MK supported it, while the DA, EFF and Patriotic Alliance opposed it.",
      "source": {
-      "title": "YFM — Joburg councillors approve 4% pay increase amid mounting financial pressures (11 Dec 2026)",
+      "title": "YFM \u2014 Joburg councillors approve 4% pay increase amid mounting financial pressures (11 Dec 2026)",
       "url": "https://www.yfm.co.za/2026/12/11/joburg-councillors-approve-4-pay-increase-amid-mounting-financial-pressures/"
      }
     }
@@ -663,21 +689,21 @@ window.TRACKER={
     {
      "text": "Water was cut at the Nizamiye mosque in Midrand, and water and electricity at a Jeppestown property owing R19.7m.",
      "source": {
-      "title": "IOL — Herman Mashaba disconnects water and electricity at Joburg properties as he targets millions in unpaid bills (10 Dec 2026)",
+      "title": "IOL \u2014 Herman Mashaba disconnects water and electricity at Joburg properties as he targets millions in unpaid bills (10 Dec 2026)",
       "url": "https://iol.co.za/news/crime-and-courts/2026-12-10-herman-mashaba-disconnects-water-and-electricity-at-joburg-properties-as-he-targets-millions-in-unpaid-bills/"
      }
     },
     {
      "text": "Mashaba said the city may look at expropriation to recover lost revenue at one property that switched to a generator after being cut off.",
      "source": {
-      "title": "IOL — Herman Mashaba disconnects water and electricity at Joburg properties as he targets millions in unpaid bills (10 Dec 2026)",
+      "title": "IOL \u2014 Herman Mashaba disconnects water and electricity at Joburg properties as he targets millions in unpaid bills (10 Dec 2026)",
       "url": "https://iol.co.za/news/crime-and-courts/2026-12-10-herman-mashaba-disconnects-water-and-electricity-at-joburg-properties-as-he-targets-millions-in-unpaid-bills/"
      }
     },
     {
      "text": "He said the city cannot pay bonuses with money it does not have, citing eight days of cash and about R14 billion owed to creditors.",
      "source": {
-      "title": "Sunday Independent — Johannesburg says municipal workers will not receive December bonuses (10 Dec 2026)",
+      "title": "Sunday Independent \u2014 Johannesburg says municipal workers will not receive December bonuses (10 Dec 2026)",
       "url": "https://sundayindependent.co.za/news/2026-12-10-johannesburg-says-municipal-workers-will-not-receive-december-bonuses/"
      }
     }
@@ -690,14 +716,14 @@ window.TRACKER={
     {
      "text": "Under Operation Buya Mthetho, buildings owing R13.8m and R14.9m were cut off; Mashaba said the money was not yet collected.",
      "source": {
-      "title": "EWN — Operation Buya Mthetho: Mashaba says Joburg targeting R200 million in outstanding debt (9 Dec 2026)",
+      "title": "EWN \u2014 Operation Buya Mthetho: Mashaba says Joburg targeting R200 million in outstanding debt (9 Dec 2026)",
       "url": "https://www.ewn.co.za/2026/12/09/operation-buya-mthetho-mashaba-says-joburg-targeting-r200-million-in-outstanding-debt"
      }
     },
     {
      "text": "The EFF said it will not leave the coalition but objects to unilateral decisions and says the plan neglects poorly serviced areas.",
      "source": {
-      "title": "EWN — EFF says Joburg Mayor Mashaba will be judged on delivery, not promises (9 Dec 2026)",
+      "title": "EWN \u2014 EFF says Joburg Mayor Mashaba will be judged on delivery, not promises (9 Dec 2026)",
       "url": "https://www.ewn.co.za/2026/12/09/eff-says-joburg-mayor-mashaba-will-be-judged-on-delivery-not-promises"
      }
     }
@@ -705,19 +731,19 @@ window.TRACKER={
   },
   {
    "date": "2026-12-08",
-   "summary": "Mashaba announced cuts to political posts in the mayor’s and MMCs’ offices, saving about R28 million a year.",
+   "summary": "Mashaba announced cuts to political posts in the mayor\u2019s and MMCs\u2019 offices, saving about R28 million a year.",
    "items": [
     {
-     "text": "Posts in the mayor’s office drop from 77 to 43, and those across the 10 MMC offices from 112 to 75.",
+     "text": "Posts in the mayor\u2019s office drop from 77 to 43, and those across the 10 MMC offices from 112 to 75.",
      "source": {
-      "title": "The Citizen — Mashaba to cut more than 50 positions in mayor’s and MMCs’ offices (8 Dec 2026)",
+      "title": "The Citizen \u2014 Mashaba to cut more than 50 positions in mayor\u2019s and MMCs\u2019 offices (8 Dec 2026)",
       "url": "https://www.citizen.co.za/news/south-africa/politics/mashaba-to-cut-more-than-50-positions-in-mayors-and-mmcs-offices/"
      }
     },
     {
      "text": "The savings are to go to recruiting qualified water and electricity technicians to respond faster to disruptions.",
      "source": {
-      "title": "The Citizen — Mashaba to cut more than 50 positions in mayor’s and MMCs’ offices (8 Dec 2026)",
+      "title": "The Citizen \u2014 Mashaba to cut more than 50 positions in mayor\u2019s and MMCs\u2019 offices (8 Dec 2026)",
       "url": "https://www.citizen.co.za/news/south-africa/politics/mashaba-to-cut-more-than-50-positions-in-mayors-and-mmcs-offices/"
      }
     }
@@ -730,21 +756,21 @@ window.TRACKER={
     {
      "text": "Water, electricity and infrastructure lead the plan, which includes a Water Crisis Action Plan within 100 days.",
      "source": {
-      "title": "Mail & Guardian — Water, electricity and infrastructure top Mashaba’s 100-day plan for Joburg (7 Dec 2026)",
+      "title": "Mail & Guardian \u2014 Water, electricity and infrastructure top Mashaba\u2019s 100-day plan for Joburg (7 Dec 2026)",
       "url": "https://mg.co.za/news/south-africa/2026-12-07-water-electricity-and-infrastructure-top-mashaba-s-100-day-plan-for-joburg/"
      }
     },
     {
      "text": "It also promises a hijacked-buildings report, a management skills audit, a review of city entities and more metro police recruitment, without a number of officers.",
      "source": {
-      "title": "ActionSA — Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
+      "title": "ActionSA \u2014 Operation Fix Joburg: Executive Mayor Mashaba announces 100-day action plan (7 Dec 2026)",
       "url": "https://www.actionsa.org.za/operation-fix-joburg-executive-mayor-mashaba-announces-100-day-action-plan-to-kickstart-joburgs-turnaround/"
      }
     },
     {
      "text": "The Citizen reports the city owes creditors R14 billion and has eight days of cash on hand.",
      "source": {
-      "title": "The Citizen — Joburg is R14bn in debt with eight days’ funds in the bank (7 Dec 2026)",
+      "title": "The Citizen \u2014 Joburg is R14bn in debt with eight days\u2019 funds in the bank (7 Dec 2026)",
       "url": "https://www.citizen.co.za/news/south-africa/politics/johannesburg-r14-billion-eight-days-funds-bank-mashaba-rescue-plan/"
      }
     }
@@ -757,7 +783,7 @@ window.TRACKER={
     {
      "text": "MK spokesperson Sifiso Mahlangu said the party is comfortable with its coalition arrangements with the ANC and ActionSA.",
      "source": {
-      "title": "The Citizen — In case you missed it: Mashaba fumes over JMPD’s death (5 Dec 2026)",
+      "title": "The Citizen \u2014 In case you missed it: Mashaba fumes over JMPD\u2019s death (5 Dec 2026)",
       "url": "https://www.citizen.co.za/news/in-case-you-missed-it-mashaba-fumes-over-jmpds-death-r650m-disability-delays-in-tvets-ramaphosa-wants-union-buildings-name-change/"
      }
     }
@@ -768,23 +794,23 @@ window.TRACKER={
    "summary": "The 100-day plan is now expected on Monday 7 December. Coalition tension was also reported over how cabinet posts were shared out.",
    "items": [
     {
-     "text": "The mayor’s office said he will announce the full 100-day plan in the council chambers on Monday afternoon.",
+     "text": "The mayor\u2019s office said he will announce the full 100-day plan in the council chambers on Monday afternoon.",
      "source": {
-      "title": "The Citizen — Mashaba’s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
+      "title": "The Citizen \u2014 Mashaba\u2019s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
       "url": "https://www.citizen.co.za/news/mashaba-confirms-he-wants-facilities-for-home-affairs-to-deal-with-undocumented-foreigners/"
      }
     },
     {
      "text": "He said the city will provide facilities for Home Affairs to process undocumented people for deportation, and will audit every RDP house.",
      "source": {
-      "title": "The Citizen — Mashaba’s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
+      "title": "The Citizen \u2014 Mashaba\u2019s offer to Home Affairs over undocumented foreigners (4 Dec 2026)",
       "url": "https://www.citizen.co.za/news/mashaba-confirms-he-wants-facilities-for-home-affairs-to-deal-with-undocumented-foreigners/"
      }
     },
     {
      "text": "The Patriotic Alliance says it was sidelined, and the MK Party reportedly threatened to leave the coalition.",
      "source": {
-      "title": "Mail & Guardian — Mashaba’s tough balancing act (4 Dec 2026)",
+      "title": "Mail & Guardian \u2014 Mashaba\u2019s tough balancing act (4 Dec 2026)",
       "url": "https://mg.co.za/politics/2026-12-03-mashaba-s-tough-balancing-act/"
      }
     }
@@ -797,7 +823,7 @@ window.TRACKER={
     {
      "text": "The Operation Fix Joburg crackdown in Roodepoort involved metro police and SAPS; undocumented migrants were arrested.",
      "source": {
-      "title": "Head Topics, summarising The Star — Arrests made during Operation Fix Joburg crackdown in Roodepoort (4 Dec 2026)",
+      "title": "Head Topics, summarising The Star \u2014 Arrests made during Operation Fix Joburg crackdown in Roodepoort (4 Dec 2026)",
       "url": "https://za.headtopics.com/news/arrests-made-during-operation-fix-joburg-crackdown-in-90443003"
      }
     }
@@ -810,14 +836,14 @@ window.TRACKER={
     {
      "text": "The meeting with the mayoral committee and senior officials covers water, electricity, infrastructure, waste, finances and crime; the plan was said to be due Monday.",
      "source": {
-      "title": "Bulletin — Mashaba convenes three-day meeting to develop plan to turn around Johannesburg (2 Dec 2026)",
+      "title": "Bulletin \u2014 Mashaba convenes three-day meeting to develop plan to turn around Johannesburg (2 Dec 2026)",
       "url": "https://bulletin.co.za/mashaba-convenes-three-day-meeting-to-develop-plan-to-turn-around-johannesburg/"
      }
     },
     {
      "text": "The ANC said agreements were disregarded but that it remains committed to the coalition; ActionSA defended the announcement.",
      "source": {
-      "title": "The Star — Divisions emerge within Mashaba’s coalition government just days after taking office (2 Dec 2026)",
+      "title": "The Star \u2014 Divisions emerge within Mashaba\u2019s coalition government just days after taking office (2 Dec 2026)",
       "url": "https://iol.co.za/the-star/city-watch/2026-12-02-divisions-emerge-within-mashabas-coalition-government-just-days-after-taking-office/"
      }
     }
@@ -830,14 +856,14 @@ window.TRACKER={
     {
      "text": "Daily Maverick reports the plan is due on 4 December.",
      "source": {
-      "title": "Daily Maverick — Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
+      "title": "Daily Maverick \u2014 Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
       "url": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/"
      }
     },
     {
      "text": "Three ANC MMCs were sworn in, completing the 10-member mayoral committee.",
      "source": {
-      "title": "IOL — Mashaba fills Johannesburg’s final three MMC posts, swears in ANC councillors (1 Dec 2026)",
+      "title": "IOL \u2014 Mashaba fills Johannesburg\u2019s final three MMC posts, swears in ANC councillors (1 Dec 2026)",
       "url": "https://iol.co.za/news/politics/2026-12-01-mashaba-fills-johannesburgs-final-three-mmc-posts-swears-in-anc-councillors/"
      }
     }
@@ -850,7 +876,7 @@ window.TRACKER={
     {
      "text": "Seven MMCs sworn in across ActionSA, ANC, EFF, MK and IFP.",
      "source": {
-      "title": "Daily Maverick — Mashaba hands Joburg’s purse strings to ANC as coalition executive takes shape (30 Nov 2026)",
+      "title": "Daily Maverick \u2014 Mashaba hands Joburg\u2019s purse strings to ANC as coalition executive takes shape (30 Nov 2026)",
       "url": "https://www.dailymaverick.co.za/article/2026-11-30-mashaba-hands-joburgs-purse-strings-to-anc-as-coalition-executive-takes-shape/"
      }
     }
@@ -858,12 +884,12 @@ window.TRACKER={
   },
   {
    "date": "2026-11-29",
-   "summary": "First weekend in office: he assessed the city’s water, electricity and inner-city problems on site visits.",
+   "summary": "First weekend in office: he assessed the city\u2019s water, electricity and inner-city problems on site visits.",
    "items": [
     {
      "text": "Reported visits focused on the water and electricity crises and deteriorating inner-city conditions.",
      "source": {
-      "title": "Daily Maverick — Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
+      "title": "Daily Maverick \u2014 Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
       "url": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/"
      }
     }
@@ -876,7 +902,7 @@ window.TRACKER={
     {
      "text": "He pledged to present a 100-day action plan.",
      "source": {
-      "title": "EWN — Mashaba promises to prioritise Joburg’s water crisis and electricity outages (28 Nov 2026)",
+      "title": "EWN \u2014 Mashaba promises to prioritise Joburg\u2019s water crisis and electricity outages (28 Nov 2026)",
       "url": "https://www.ewn.co.za/2026/11/28/mashaba-promises-to-prioritise-joburgs-water-crisis-and-electricity-outages"
      }
     }
@@ -884,19 +910,19 @@ window.TRACKER={
   },
   {
    "date": "2026-11-27",
-   "summary": "Elected executive mayor, 170 votes to Helen Zille’s 97. His acceptance speech promised reliable services, stronger law enforcement and action on infrastructure neglect.",
+   "summary": "Elected executive mayor, 170 votes to Helen Zille\u2019s 97. His acceptance speech promised reliable services, stronger law enforcement and action on infrastructure neglect.",
    "items": [
     {
-     "text": "He said the city’s budget is unfunded and that he would table an adjustment budget in February.",
+     "text": "He said the city\u2019s budget is unfunded and that he would table an adjustment budget in February.",
      "source": {
-      "title": "The Citizen — Mashaba faces the test of keeping his promises after winning Johannesburg mayorship (27 Nov 2026)",
+      "title": "The Citizen \u2014 Mashaba faces the test of keeping his promises after winning Johannesburg mayorship (27 Nov 2026)",
       "url": "https://www.citizen.co.za/alex-news/news-headlines/local-news/2026/11/27/mashaba-faces-the-test-of-keeping-his-promises-after-winning-johannesburg-mayorship/"
      }
     },
     {
      "text": "He said the water crisis would be one of the first priorities.",
      "source": {
-      "title": "Daily Maverick — Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
+      "title": "Daily Maverick \u2014 Mashaba targets water, power crises in first weekend back as mayor (29 Nov 2026)",
       "url": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/"
      }
     }
@@ -915,11 +941,11 @@ window.TRACKER={
    "date": "2026-12-23",
    "author": "Therapy",
    "handle": "@Mathaba2022",
-   "title": "Week 4 of the Joburg Performance Dashboard 📊",
+   "title": "Week 4 of the Joburg Performance Dashboard \ud83d\udcca",
    "url": "https://x.com/Mathaba2022/status/2135829639603830970"
   }
  ],
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "coalition": [
   {
    "key": "herman-mashaba",
